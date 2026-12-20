@@ -1,53 +1,76 @@
-import {CanvasTexture,ShaderMaterial} from 'three';
-import type {Object3D} from 'three';
-import {lamps,market,moorings,obstacles,posts,pier,SIGNAL,SWITCH} from '../simulation/harbour.ts';
-import {Shapes} from './geometry.ts';
-import {common,weather} from './materials.ts';
-import {reflected,reflection} from './water.ts';
+import { CanvasTexture, ShaderMaterial } from 'three';
+import type { Object3D } from 'three';
+import {
+  lamps,
+  market,
+  moorings,
+  obstacles,
+  posts,
+  pier,
+  SIGNAL,
+  SWITCH,
+} from '../simulation/harbour.ts';
+import { Shapes } from './geometry.ts';
+import { common, weather } from './materials.ts';
+import { reflected, reflection } from './water.ts';
 
 // Red stores ambient occlusion, green stores warm pools of light, and blue
 // stores the roof mask. The map is baked once in metres, not in screen space.
-function lightMap(){
-  const canvas=document.createElement('canvas');
-  canvas.width=1024;canvas.height=768;
-  const ctx=canvas.getContext('2d')!;
-  ctx.fillStyle='#000';ctx.fillRect(0,0,1024,768);
-  ctx.scale(1024/48,768/36);ctx.translate(24,8);
-  ctx.globalCompositeOperation='lighter';
-  function halo(x:number,z:number,w:number,h:number,c:'red'|'lime',strength:number){
-    ctx.save();ctx.translate(x,z);ctx.scale(w,h);
-    const gradient=ctx.createRadialGradient(0,0,.015,0,0,1);
-    gradient.addColorStop(0,c);gradient.addColorStop(.34,c==='red'?'#ff00007f':'#00ff009d');
-    gradient.addColorStop(1,c==='red'?'#ff000000':'#00ff0000');
-    ctx.globalAlpha=strength;ctx.fillStyle=gradient;ctx.fillRect(-1,-1,2,2);ctx.restore();
+function lightMap() {
+  const canvas = document.createElement('canvas');
+  canvas.width = 1024;
+  canvas.height = 768;
+  const ctx = canvas.getContext('2d')!;
+  ctx.fillStyle = '#000';
+  ctx.fillRect(0, 0, 1024, 768);
+  ctx.scale(1024 / 48, 768 / 36);
+  ctx.translate(24, 8);
+  ctx.globalCompositeOperation = 'lighter';
+  function halo(x: number, z: number, w: number, h: number, c: 'red' | 'lime', strength: number) {
+    ctx.save();
+    ctx.translate(x, z);
+    ctx.scale(w, h);
+    const gradient = ctx.createRadialGradient(0, 0, 0.015, 0, 0, 1);
+    gradient.addColorStop(0, c);
+    gradient.addColorStop(0.34, c === 'red' ? '#ff00007f' : '#00ff009d');
+    gradient.addColorStop(1, c === 'red' ? '#ff000000' : '#00ff0000');
+    ctx.globalAlpha = strength;
+    ctx.fillStyle = gradient;
+    ctx.fillRect(-1, -1, 2, 2);
+    ctx.restore();
   }
-  const {left,right,front,back}=market;
-  ctx.shadowBlur=30;ctx.shadowColor='blue';ctx.fillStyle='#0000ff';
-  ctx.fillRect(left,front,right-left,back-front);
-  ctx.shadowBlur=0;
-  for(const b of obstacles) {
-    ctx.shadowBlur=26;ctx.shadowColor='red';ctx.fillStyle='#ff0000';
-    ctx.fillRect(b.left,b.front,b.right-b.left,b.back-b.front);
-    ctx.shadowBlur=0;
+  const { left, right, front, back } = market;
+  ctx.shadowBlur = 30;
+  ctx.shadowColor = 'blue';
+  ctx.fillStyle = '#0000ff';
+  ctx.fillRect(left, front, right - left, back - front);
+  ctx.shadowBlur = 0;
+  for (const b of obstacles) {
+    ctx.shadowBlur = 26;
+    ctx.shadowColor = 'red';
+    ctx.fillStyle = '#ff0000';
+    ctx.fillRect(b.left, b.front, b.right - b.left, b.back - b.front);
+    ctx.shadowBlur = 0;
   }
-  for(const p of [...posts,...moorings,...lamps,SWITCH,SIGNAL]){
-    halo(p.x,p.z,.88,.65,'red',.95);
-    halo(p.x-.16,p.z+.08,1.45,.63,'red',.61);
+  for (const p of [...posts, ...moorings, ...lamps, SWITCH, SIGNAL]) {
+    halo(p.x, p.z, 0.88, 0.65, 'red', 0.95);
+    halo(p.x - 0.16, p.z + 0.08, 1.45, 0.63, 'red', 0.61);
   }
-  for(const p of lamps)halo(p.x,p.z,3.9,4.9,'lime',.91);
-  for(let x=-15;x<0;x+=4.8)halo(x,6.7,3.4,4.75,'lime',.91);
-  for(let x=-17;x<22;x+=5.5)halo(x,19,3.38,3.8,'lime',.76);
-  for(const x of [8.3,12.66,16])halo(x,7.2,2.3,4,'lime',.84);
-  halo(3.35,1.28,2.8,3.76,'lime',.97);
-  halo(-2.51,4.33,3.2,2.95,'lime',.88);
-  halo(1.63,10.7,2.5,3.4,'lime',.93);
-  const tex=new CanvasTexture(canvas);tex.flipY=false;
+  for (const p of lamps) halo(p.x, p.z, 3.9, 4.9, 'lime', 0.91);
+  for (let x = -15; x < 0; x += 4.8) halo(x, 6.7, 3.4, 4.75, 'lime', 0.91);
+  for (let x = -17; x < 22; x += 5.5) halo(x, 19, 3.38, 3.8, 'lime', 0.76);
+  for (const x of [8.3, 12.66, 16]) halo(x, 7.2, 2.3, 4, 'lime', 0.84);
+  halo(3.35, 1.28, 2.8, 3.76, 'lime', 0.97);
+  halo(-2.51, 4.33, 3.2, 2.95, 'lime', 0.88);
+  halo(1.63, 10.7, 2.5, 3.4, 'lime', 0.93);
+  const tex = new CanvasTexture(canvas);
+  tex.flipY = false;
   return tex;
 }
-function material(){
+function material() {
   return new ShaderMaterial({
-    uniforms:{...weather,...reflection,uLights:{value:lightMap()}},
-    vertexShader:`
+    uniforms: { ...weather, ...reflection, uLights: { value: lightMap() } },
+    vertexShader: `
       varying vec3 vP,vN;
       void main(){
         vP=position;
@@ -55,7 +78,10 @@ function material(){
         gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);
       }
     `,
-    fragmentShader:common+reflected+`
+    fragmentShader:
+      common +
+      reflected +
+      `
       varying vec3 vP,vN;
       uniform sampler2D uLights;
       void main(){
@@ -137,18 +163,22 @@ function material(){
         rgb*=1.-light.b*.39;
         gl_FragColor=vec4(haze(rgb,p),1.);
       }
-    `
+    `,
   });
 }
 
-export function paving(parent:Object3D) {
-  const q=new Shapes();
-  q.box([0,.265,1.21],[40,1.43,2.42],0xffffff);
-  for(let i=0;i<6;i++){
-    const y=.98+.11*(i+1);
-    q.box([0,(y-.46)/2,2.6+.4*i],[40,y+.46,.4],0xffffff);
+export function paving(parent: Object3D) {
+  const q = new Shapes();
+  q.box([0, 0.265, 1.21], [40, 1.43, 2.42], 0xffffff);
+  for (let i = 0; i < 6; i++) {
+    const y = 0.98 + 0.11 * (i + 1);
+    q.box([0, (y - 0.46) / 2, 2.6 + 0.4 * i], [40, y + 0.46, 0.4], 0xffffff);
   }
-  q.box([0,.59,15.4],[40,2.1,21.2],0xffffff);
-  q.box([(pier.left+pier.right)/2,.84,pier.front/2],[pier.right-pier.left,.28,-pier.front],0xffffff);
-  q.finish(parent,material());
+  q.box([0, 0.59, 15.4], [40, 2.1, 21.2], 0xffffff);
+  q.box(
+    [(pier.left + pier.right) / 2, 0.84, pier.front / 2],
+    [pier.right - pier.left, 0.28, -pier.front],
+    0xffffff,
+  );
+  q.finish(parent, material());
 }

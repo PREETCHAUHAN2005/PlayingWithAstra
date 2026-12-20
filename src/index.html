@@ -1,106 +1,189 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#102733">
-<meta name="description" content="Explore a rain-soaked Konkan harbour and bring the last ferry to Pier 03. An offline 3D experience.">
-<link rel="icon" href="data:,">
-<title>The Last Ferry — Konkan Coast</title>
-<!--styles-->
-</head>
-<body>
-<main id="app" data-view="walk">
-  <canvas id="world" tabindex="0" aria-label="3D harbour. Move with W A S D, look with arrow keys or drag. Press H for controls."></canvas>
-  <div id="shade"></div>
-  <header>
-    <div class="brand">
-      <svg aria-hidden="true" viewBox="0 0 48 48" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M6 27l18-6 18 6-5 8M11 35l-5-8M24 21v13M12 25V13h24v12M9 13h30M20 13V8h8v5M24 8V3l6 2-6 1M16 18h2m5 0h2m5 0h2"/>
-        <path d="M3 36q5-4 10.5 0t10.5 0q5-4 10.5 0T45 36M8 41q4-3 8 0t8 0q4-3 8 0t8 0"/>
-      </svg>
-      <div><h1>The Last Ferry</h1><div id="locale" class="small">Pier 03 · Konkan Coast</div></div>
-    </div>
-    <div id="tools">
-      <button id="sound" class="round" title="Enable sound (M)" aria-label="Enable sound" aria-pressed="false" data-icon="muted"></button>
-      <button id="settings" class="round" title="Settings" aria-label="Settings" aria-haspopup="dialog" data-icon="settings"></button>
-      <button id="help" class="round" title="Controls (H)" aria-label="Controls and guide" aria-haspopup="dialog" data-icon="help"></button>
-    </div>
-  </header>
-  <div id="labels" aria-label="Harbour landmarks">
-    <button class="marker amber" id="switch"><span class="tag">Call box</span><span class="pin" data-icon="bell"></span></button>
-    <button class="marker" data-target="F-07" hidden><span class="tag">F-07</span><span class="pin" data-icon="ferry"></span></button>
-    <button class="marker" data-target="Signal" hidden><span class="tag">Signal</span><span class="pin" data-icon="signal"></span></button>
-    <button class="marker" data-target="Lighthouse" hidden><span class="tag">Lighthouse</span><span class="pin" data-icon="lighthouse"></span></button>
-    <div id="you" hidden><span></span>You</div>
-  </div>
-  <div id="chart-info" hidden>
-    <div id="compass" aria-label="North is up">N<svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
-      <circle cx="28" cy="28" r="23" stroke="currentColor" stroke-width=".8"/>
-      <circle cx="28" cy="28" r="20" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1 4.23"/>
-      <path d="M28 7l7 30-7-6-7 6z" fill="#ffcc7c"/><path d="M28 7v24l-7 6z" fill="#fcf1d8"/>
-      <path d="M28 0v5M28 51v5M0 28h7M49 28h7" stroke="currentColor"/>
-    </svg></div>
-    <span id="scale">10 m</span>
-  </div>
-  <div id="reticle" hidden></div>
-  <div id="direction" hidden></div>
-  <div id="guidance">
-    <div id="hint"></div>
-    <button id="action" hidden></button>
-    <div id="selection" hidden>
-      <button data-icon="previous" id="prev" aria-label="Previous landmark"></button>
-      <button id="subject" aria-label="Inspect selection"></button>
-      <button data-icon="next" id="next" aria-label="Next landmark"></button>
-    </div>
-  </div>
-  <nav aria-label="View">
-    <button data-mode="map" aria-keyshortcuts="1"><span data-icon="map"></span>Map <kbd>1</kbd></button>
-    <button data-mode="walk" aria-keyshortcuts="2" aria-pressed="true"><span data-icon="walk"></span>Walk <kbd>2</kbd></button>
-    <button data-mode="inspect" aria-keyshortcuts="3"><span data-icon="inspect"></span>Inspect <kbd>3</kbd></button>
-  </nav>
-  <div id="zoom" hidden>
-    <button class="round" data-icon="add" id="plus" aria-label="Zoom in"></button>
-    <button class="round" data-icon="minus" id="minus" aria-label="Zoom out"></button>
-    <button class="round" data-icon="crosshair" id="reset" aria-label="Recenter"></button>
-  </div>
-  <div id="pad" hidden>
-    <button class="round" data-hold="KeyW" aria-label="Forward" data-icon="up"></button>
-    <button class="round" data-hold="KeyA" aria-label="Move left" data-icon="previous"></button>
-    <button class="round" data-hold="KeyS" aria-label="Backward" data-icon="down"></button>
-    <button class="round" data-hold="KeyD" aria-label="Move right" data-icon="next"></button>
-  </div>
-  <div id="status" class="sr" role="status" aria-live="polite"></div>
-  <pre id="diagnostics" hidden></pre>
-  <aside id="bench-progress" hidden><span></span><button id="stop">Stop</button></aside>
-  <div id="error" role="alert" hidden></div>
-</main>
-<dialog id="options" aria-labelledby="options-title">
-  <button class="close" data-icon="close" aria-label="Close settings"></button>
-  <h2 id="options-title">Settings</h2>
-  <label>Volume <input id="volume" type="range" min="0" max="100" value="62"></label>
-  <label>Graphics <select id="quality"><option>Balanced</option><option>Economy</option></select></label>
-  <label>Reduced motion <input type="checkbox" id="reduce"></label>
-  <label>Movement pad <input type="checkbox" id="touch"></label>
-  <label>Diagnostics <input type="checkbox" id="debug"></label>
-  <button id="lock" class="subtle">Capture mouse</button>
-  <section id="bench-panel"></section>
-</dialog>
-<dialog id="guide" aria-labelledby="guide-title">
-  <button class="close" data-icon="close" aria-label="Close controls"></button>
-  <h2 id="guide-title">Harbour guide</h2>
-  <p>Follow the amber bell to the call box at Pier 03. Stand within 2.35 m and press <kbd>E</kbd> or tap <strong>Call F-07</strong>. Watch for the green signal at arrival.</p>
-  <dl>
-    <dt>1 · Map</dt><dd>Drag to pan. Choose a marker to select it.</dd>
-    <dt>2 · Walk</dt><dd>WASD to move, Shift to run. Drag or use arrow keys to look. Click a landmark to inspect.</dd>
-    <dt>3 · Inspect</dt><dd>Drag to orbit. Use the arrows beside the name or Q to switch targets.</dd>
-    <dt>Map &amp; inspect</dt><dd>Arrow keys to pan or orbit. Scroll, pinch or use + and − to zoom.</dd>
-    <dt>Esc</dt><dd>Release the mouse or return to your last spot.</dd>
-    <dt>M / H / &#96;</dt><dd>Sound / guide / diagnostics</dd>
-  </dl>
-  <p>Settings include reduced motion, touch controls and a local graphics benchmark. The ferry keeps sailing while menus are open.</p>
-</dialog>
-<noscript>Enable JavaScript in a browser with WebGL2 to visit the harbour.</noscript>
-<!--app-->
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#102733" />
+    <meta
+      name="description"
+      content="Explore a rain-soaked Konkan harbour and bring the last ferry to Pier 03. An offline 3D experience."
+    />
+    <link rel="icon" href="data:," />
+    <title>The Last Ferry — Konkan Coast</title>
+    <!--styles-->
+  </head>
+  <body>
+    <main id="app" data-view="walk">
+      <canvas
+        id="world"
+        tabindex="0"
+        aria-label="3D harbour. Move with W A S D, look with arrow keys or drag. Press H for controls."
+      ></canvas>
+      <div id="shade"></div>
+      <header>
+        <div class="brand">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 48 48"
+            stroke="currentColor"
+            stroke-width="1.7"
+            fill="none"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M6 27l18-6 18 6-5 8M11 35l-5-8M24 21v13M12 25V13h24v12M9 13h30M20 13V8h8v5M24 8V3l6 2-6 1M16 18h2m5 0h2m5 0h2"
+            />
+            <path d="M3 36q5-4 10.5 0t10.5 0q5-4 10.5 0T45 36M8 41q4-3 8 0t8 0q4-3 8 0t8 0" />
+          </svg>
+          <div>
+            <h1>The Last Ferry</h1>
+            <div id="locale" class="small">Pier 03 · Konkan Coast</div>
+          </div>
+        </div>
+        <div id="tools">
+          <button
+            id="sound"
+            class="round"
+            title="Enable sound (M)"
+            aria-label="Enable sound"
+            aria-pressed="false"
+            data-icon="muted"
+          ></button>
+          <button
+            id="settings"
+            class="round"
+            title="Settings"
+            aria-label="Settings"
+            aria-haspopup="dialog"
+            data-icon="settings"
+          ></button>
+          <button
+            id="help"
+            class="round"
+            title="Controls (H)"
+            aria-label="Controls and guide"
+            aria-haspopup="dialog"
+            data-icon="help"
+          ></button>
+        </div>
+      </header>
+      <div id="labels" aria-label="Harbour landmarks">
+        <button class="marker amber" id="switch">
+          <span class="tag">Call box</span><span class="pin" data-icon="bell"></span>
+        </button>
+        <button class="marker" data-target="F-07" hidden>
+          <span class="tag">F-07</span><span class="pin" data-icon="ferry"></span>
+        </button>
+        <button class="marker" data-target="Signal" hidden>
+          <span class="tag">Signal</span><span class="pin" data-icon="signal"></span>
+        </button>
+        <button class="marker" data-target="Lighthouse" hidden>
+          <span class="tag">Lighthouse</span><span class="pin" data-icon="lighthouse"></span>
+        </button>
+        <div id="you" hidden><span></span>You</div>
+      </div>
+      <div id="chart-info" hidden>
+        <div id="compass" aria-label="North is up">
+          N<svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
+            <circle cx="28" cy="28" r="23" stroke="currentColor" stroke-width=".8" />
+            <circle
+              cx="28"
+              cy="28"
+              r="20"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-dasharray="1 4.23"
+            />
+            <path d="M28 7l7 30-7-6-7 6z" fill="#ffcc7c" />
+            <path d="M28 7v24l-7 6z" fill="#fcf1d8" />
+            <path d="M28 0v5M28 51v5M0 28h7M49 28h7" stroke="currentColor" />
+          </svg>
+        </div>
+        <span id="scale">10 m</span>
+      </div>
+      <div id="reticle" hidden></div>
+      <div id="direction" hidden></div>
+      <div id="guidance">
+        <div id="hint"></div>
+        <button id="action" hidden></button>
+        <div id="selection" hidden>
+          <button data-icon="previous" id="prev" aria-label="Previous landmark"></button>
+          <button id="subject" aria-label="Inspect selection"></button>
+          <button data-icon="next" id="next" aria-label="Next landmark"></button>
+        </div>
+      </div>
+      <nav aria-label="View">
+        <button data-mode="map" aria-keyshortcuts="1">
+          <span data-icon="map"></span>Map <kbd>1</kbd>
+        </button>
+        <button data-mode="walk" aria-keyshortcuts="2" aria-pressed="true">
+          <span data-icon="walk"></span>Walk <kbd>2</kbd>
+        </button>
+        <button data-mode="inspect" aria-keyshortcuts="3">
+          <span data-icon="inspect"></span>Inspect <kbd>3</kbd>
+        </button>
+      </nav>
+      <div id="zoom" hidden>
+        <button class="round" data-icon="add" id="plus" aria-label="Zoom in"></button>
+        <button class="round" data-icon="minus" id="minus" aria-label="Zoom out"></button>
+        <button class="round" data-icon="crosshair" id="reset" aria-label="Recenter"></button>
+      </div>
+      <div id="pad" hidden>
+        <button class="round" data-hold="KeyW" aria-label="Forward" data-icon="up"></button>
+        <button class="round" data-hold="KeyA" aria-label="Move left" data-icon="previous"></button>
+        <button class="round" data-hold="KeyS" aria-label="Backward" data-icon="down"></button>
+        <button class="round" data-hold="KeyD" aria-label="Move right" data-icon="next"></button>
+      </div>
+      <div id="status" class="sr" role="status" aria-live="polite"></div>
+      <pre id="diagnostics" hidden></pre>
+      <aside id="bench-progress" hidden><span></span><button id="stop">Stop</button></aside>
+      <div id="error" role="alert" hidden></div>
+    </main>
+    <dialog id="options" aria-labelledby="options-title">
+      <button class="close" data-icon="close" aria-label="Close settings"></button>
+      <h2 id="options-title">Settings</h2>
+      <label>Volume <input id="volume" type="range" min="0" max="100" value="62" /></label>
+      <label
+        >Graphics
+        <select id="quality">
+          <option>Balanced</option>
+          <option>Economy</option>
+        </select></label
+      >
+      <label>Reduced motion <input type="checkbox" id="reduce" /></label>
+      <label>Movement pad <input type="checkbox" id="touch" /></label>
+      <label>Diagnostics <input type="checkbox" id="debug" /></label>
+      <button id="lock" class="subtle">Capture mouse</button>
+      <section id="bench-panel"></section>
+    </dialog>
+    <dialog id="guide" aria-labelledby="guide-title">
+      <button class="close" data-icon="close" aria-label="Close controls"></button>
+      <h2 id="guide-title">Harbour guide</h2>
+      <p>
+        Follow the amber bell to the call box at Pier 03. Stand within 2.35 m and press <kbd>E</kbd> or
+        tap <strong>Call F-07</strong>. Watch for the green signal at arrival.
+      </p>
+      <dl>
+        <dt>1 · Map</dt>
+        <dd>Drag to pan. Choose a marker to select it.</dd>
+        <dt>2 · Walk</dt>
+        <dd>WASD to move, Shift to run. Drag or use arrow keys to look. Click a landmark to inspect.</dd>
+        <dt>3 · Inspect</dt>
+        <dd>Drag to orbit. Use the arrows beside the name or Q to switch targets.</dd>
+        <dt>Map &amp; inspect</dt>
+        <dd>Arrow keys to pan or orbit. Scroll, pinch or use + and − to zoom.</dd>
+        <dt>Esc</dt>
+        <dd>Release the mouse or return to your last spot.</dd>
+        <dt>M / H / &#96;</dt>
+        <dd>Sound / guide / diagnostics</dd>
+      </dl>
+      <p>
+        Settings include reduced motion, touch controls and a local graphics benchmark. The ferry keeps
+        sailing while menus are open.
+      </p>
+    </dialog>
+    <noscript>Enable JavaScript in a browser with WebGL2 to visit the harbour.</noscript>
+    <!--app-->
+  </body>
 </html>

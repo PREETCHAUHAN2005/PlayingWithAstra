@@ -1,42 +1,63 @@
-import {DataTexture,LinearFilter,LinearMipmapLinearFilter,RepeatWrapping,RGBAFormat,ShaderMaterial,Vector3} from 'three';
-import {mix,randomStream,smooth} from '../simulation/math.ts';
+import {
+  DataTexture,
+  LinearFilter,
+  LinearMipmapLinearFilter,
+  RepeatWrapping,
+  RGBAFormat,
+  ShaderMaterial,
+  Vector3,
+} from 'three';
+import { mix, randomStream, smooth } from '../simulation/math.ts';
 
 // Four seamless noise channels share a mip chain. The same seed is used on
 // all hardware, with no time-dependent texture uploads.
 function noiseAtlas() {
-  const n=256, pixels=new Uint8Array(n*n*4);
-  const rand=randomStream(482);
-  const grid=Float32Array.from({length:n*n},rand);
-  function sample(x:number,z:number,size:number){
-    const u=x*size/n,v=z*size/n;
-    const i=Math.floor(u),j=Math.floor(v);
-    const a=smooth(u-i),b=smooth(v-j);
-    const row=(r:number)=>mix(grid[(r%size)*n+i],grid[(r%size)*n+(i+1)%size],a);
-    return mix(row(j),row(j+1),b);
+  const n = 256,
+    pixels = new Uint8Array(n * n * 4);
+  const rand = randomStream(482);
+  const grid = Float32Array.from({ length: n * n }, rand);
+  function sample(x: number, z: number, size: number) {
+    const u = (x * size) / n,
+      v = (z * size) / n;
+    const i = Math.floor(u),
+      j = Math.floor(v);
+    const a = smooth(u - i),
+      b = smooth(v - j);
+    const row = (r: number) => mix(grid[(r % size) * n + i], grid[(r % size) * n + ((i + 1) % size)], a);
+    return mix(row(j), row(j + 1), b);
   }
-  for(let z=0;z<n;z++)for(let x=0;x<n;x++){
-    const i=4*(x+n*z);
-    const coarse=sample(x,z,8)*.53+sample(x,z,16)*.27+sample(x,z,32)*.13;
-    const detail=sample(x,z,64)*.54+sample(x,z,128)*.29+rand()*.17;
-    pixels[i]=255*(coarse+detail*.07);
-    pixels[i+1]=255*detail;
-    pixels[i+2]=rand()*255;
-    pixels[i+3]=255*sample(x,z,32);
-  }
-  const tex=new DataTexture(pixels,n,n,RGBAFormat);
-  tex.wrapS=tex.wrapT=RepeatWrapping;
-  tex.magFilter=LinearFilter;
-  tex.minFilter=LinearMipmapLinearFilter;
-  tex.generateMipmaps=true;
-  tex.needsUpdate=true;
+  for (let z = 0; z < n; z++)
+    for (let x = 0; x < n; x++) {
+      const i = 4 * (x + n * z);
+      const coarse = sample(x, z, 8) * 0.53 + sample(x, z, 16) * 0.27 + sample(x, z, 32) * 0.13;
+      const detail = sample(x, z, 64) * 0.54 + sample(x, z, 128) * 0.29 + rand() * 0.17;
+      pixels[i] = 255 * (coarse + detail * 0.07);
+      pixels[i + 1] = 255 * detail;
+      pixels[i + 2] = rand() * 255;
+      pixels[i + 3] = 255 * sample(x, z, 32);
+    }
+  const tex = new DataTexture(pixels, n, n, RGBAFormat);
+  tex.wrapS = tex.wrapT = RepeatWrapping;
+  tex.magFilter = LinearFilter;
+  tex.minFilter = LinearMipmapLinearFilter;
+  tex.generateMipmaps = true;
+  tex.needsUpdate = true;
   return tex;
 }
-export const weather={
-  uNoise:{value:noiseAtlas()},uTime:{value:0},uGust:{value:0},uChart:{value:0},
-  uSweep:{value:0},uShip:{value:new Vector3()},uSignal:{value:new Vector3(1,.55,.13)},
-  uSpeed:{value:0},uMirror:{value:0},uMotion:{value:1},uDetail:{value:1}
+export const weather = {
+  uNoise: { value: noiseAtlas() },
+  uTime: { value: 0 },
+  uGust: { value: 0 },
+  uChart: { value: 0 },
+  uSweep: { value: 0 },
+  uShip: { value: new Vector3() },
+  uSignal: { value: new Vector3(1, 0.55, 0.13) },
+  uSpeed: { value: 0 },
+  uMirror: { value: 0 },
+  uMotion: { value: 1 },
+  uDetail: { value: 1 },
 };
-export const common=`
+export const common = `
   uniform sampler2D uNoise;
   uniform float uTime, uGust, uChart, uSweep, uSpeed, uMirror, uMotion, uDetail;
   uniform vec3 uShip, uSignal;
@@ -58,11 +79,14 @@ export const common=`
     return cone*(1.-smoothstep(8.,15.,d));
   }
 `;
-function surface(mode:'paint'|'hull'|'wood'|'lit'|'cloth'|'distant') {
+function surface(mode: 'paint' | 'hull' | 'wood' | 'lit' | 'cloth' | 'distant') {
   return new ShaderMaterial({
-    uniforms:weather,vertexColors:true,
-    defines:{[mode.toUpperCase()]:1},
-    vertexShader:common+`
+    uniforms: weather,
+    vertexColors: true,
+    defines: { [mode.toUpperCase()]: 1 },
+    vertexShader:
+      common +
+      `
       varying vec3 vP,vN,vC;
       void main(){
         vec3 vertex=position;
@@ -88,7 +112,9 @@ function surface(mode:'paint'|'hull'|'wood'|'lit'|'cloth'|'distant') {
         gl_Position=projectionMatrix*viewMatrix*world;
       }
     `,
-    fragmentShader:common+`
+    fragmentShader:
+      common +
+      `
       varying vec3 vP,vN,vC;
       void main(){
         vec3 p=vP,n=normalize(vN);
@@ -108,7 +134,7 @@ function surface(mode:'paint'|'hull'|'wood'|'lit'|'cloth'|'distant') {
           float cc=falloff(p-vec3(3.65,4.1,-3.81),1.62);
           float dd=falloff(p-vec3(-11.,4.,7.1),2.5)+falloff(p-vec3(3.,4.,16.),2.8);
           vec3 warm=vec3(1.,.57,.22)*(aa*.71+bb*.92+dd*1.14+beacon(p)*.28)+uSignal*cc*.67;
-          float edge=pow(1.-abs(dot(n,eye)),4.);
+          float edge=sq(sq(sat(1.-abs(dot(n,eye)))));
           vec2 uv=vec2(p.x+p.z*.83,p.y+p.z*.28);
           #ifdef WOOD
             uv=vec2((p.x-p.z)*1.46,p.y*.16+p.z*.12);
@@ -133,8 +159,12 @@ function surface(mode:'paint'|'hull'|'wood'|'lit'|'cloth'|'distant') {
         #endif
         gl_FragColor=vec4(rgb,1.);
       }
-    `
+    `,
   });
 }
-export const paint=surface('paint'),hull=surface('hull'),wood=surface('wood'),lit=surface('lit'),
-  cloth=surface('cloth'),distant=surface('distant');
+export const paint = surface('paint'),
+  hull = surface('hull'),
+  wood = surface('wood'),
+  lit = surface('lit'),
+  cloth = surface('cloth'),
+  distant = surface('distant');
