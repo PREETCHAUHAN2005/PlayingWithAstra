@@ -1,0 +1,68 @@
+import {DT} from './clock.ts';
+import {Ferry,blendShip} from './ferry.ts';
+import type {Ship,Service} from './ferry.ts';
+import {START,SWITCH,RANGE,distance,move,neutral,blendPlayer} from './harbour.ts';
+import type {Player,Controls} from './harbour.ts';
+import {mix,randomStream,smooth,TAU} from './math.ts';
+
+export interface Frame {
+  time:number; player:Player; ship:Ship; state:Service; gust:number; sweep:number;
+}
+
+export class World {
+  readonly seed:number;
+  readonly ferry = new Ferry();
+  readonly player = {...START};
+  tick=0;
+  gust=0;
+  private oldGust=0;
+  private oldPlayer={...START};
+  private oldShip={...this.ferry.pose};
+  private random:()=>number;
+  private from=.22;
+  private to=.86;
+  private windStart=0;
+  private windEnd=225;
+  constructor(seed=731) {
+    this.seed=seed;
+    this.random=randomStream(seed);
+    this.gust=this.oldGust=this.from;
+    this.to=.65+.35*this.random();
+  }
+
+  get inReach() { return distance(this.player,SWITCH)<=RANGE }
+  call() {return this.inReach && this.ferry.call(this.tick)}
+  look(yaw:number,pitch:number) {
+    this.player.yaw+=yaw;
+    this.player.pitch=Math.max(-1.38,Math.min(1.35,this.player.pitch+pitch));
+    this.oldPlayer.yaw=this.player.yaw;
+    this.oldPlayer.pitch=this.player.pitch;
+  }
+  step(input:Controls=neutral()) {
+    Object.assign(this.oldPlayer,this.player);
+    this.oldShip=this.ferry.pose;
+    this.oldGust=this.gust;
+    this.tick++;
+    move(this.player,input,DT);
+    this.ferry.advance(this.tick);
+    if(this.tick>=this.windEnd) {
+      this.windStart=this.tick;
+      this.windEnd+=Math.round(135+210*this.random());
+      this.from=this.to;
+      this.to=this.from>.52?.1+.28*this.random():.64+.36*this.random();
+    }
+    this.gust=mix(this.from,this.to,smooth((this.tick-this.windStart)/(this.windEnd-this.windStart)));
+  }
+
+  render(alpha=1):Frame {
+    const time=Math.max(0,this.tick+alpha-1)*DT;
+    return {time,player:blendPlayer(this.oldPlayer,this.player,alpha),
+      ship:blendShip(this.oldShip,this.ferry.pose,alpha),state:this.ferry.state,
+      gust:mix(this.oldGust,this.gust,alpha), sweep:time*TAU/8.8 % TAU};
+  }
+  snapshot(){
+    const {pose,state,arrivals,lastEvent,eventId}=this.ferry;
+    return {tick:this.tick,seed:this.seed,player:{...this.player},ship:{...pose},state,arrivals,
+      eventId,lastEvent:lastEvent && {...lastEvent},gust:this.gust,sweep:this.render().sweep};
+  }
+}
