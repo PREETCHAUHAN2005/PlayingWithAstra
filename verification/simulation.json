@@ -1,0 +1,116 @@
+{
+  "comparison": {
+    "seed": 731,
+    "matchedTicks": 3600,
+    "matchedForegroundTimestamps": 3601,
+    "requests": 100,
+    "interruptions": 99,
+    "finalView": "inspect",
+    "progress": 1,
+    "maxForegroundTickDelta": 0,
+    "tolerance": 1e-9,
+    "maximumDifferences": {
+      "tick": 0,
+      "positionM": 0,
+      "velocityMps": 0,
+      "headingRad": 0,
+      "dockState": 0,
+      "eventId": 0,
+      "event": 0,
+      "gust": 0,
+      "lightPhaseRad": 0
+    },
+    "beforeAfterRequest": {
+      "positionM": 0,
+      "rotationDeg": 0.000008706816964856284,
+      "fovDeg": 0
+    },
+    "firstThreeFrames": {
+      "positionM": 0.06844353259645423,
+      "rotationDeg": 0.2207280974204705,
+      "fovDeg": 0.013786303448704018
+    },
+    "events": [
+      {
+        "id": 1,
+        "type": "Called",
+        "tick": 114
+      },
+      {
+        "id": 2,
+        "type": "Docked",
+        "tick": 663
+      },
+      {
+        "id": 3,
+        "type": "Departing",
+        "tick": 903
+      },
+      {
+        "id": 4,
+        "type": "Cruising",
+        "tick": 1335
+      },
+      {
+        "id": 5,
+        "type": "Called",
+        "tick": 1400
+      },
+      {
+        "id": 6,
+        "type": "Docked",
+        "tick": 2676
+      },
+      {
+        "id": 7,
+        "type": "Departing",
+        "tick": 2916
+      },
+      {
+        "id": 8,
+        "type": "Cruising",
+        "tick": 3348
+      }
+    ]
+  },
+  "schedules": [
+    {
+      "hz": 30,
+      "frames": 1800,
+      "seconds": 60,
+      "ticks": 3600,
+      "dropped": 0
+    },
+    {
+      "hz": 60,
+      "frames": 3600,
+      "seconds": 60,
+      "ticks": 3600,
+      "dropped": 0
+    },
+    {
+      "hz": 144,
+      "frames": 8640,
+      "seconds": 60,
+      "ticks": 3600,
+      "dropped": 0
+    }
+  ],
+  "clearance": {
+    "spacingM": 0.2,
+    "samples": 664,
+    "roundTrips": 664,
+    "maxArrivalTicks": 1569,
+    "maxArrivalSeconds": 26.15,
+    "minClearanceM": 0.15760931157010738,
+    "maxStepM": 0.10904941152164703,
+    "maxSpeedStepMps": 0.04223039902898007
+  },
+  "cameraSweep": {
+    "walkLocations": 2287,
+    "paths": 9148,
+    "crossings": 0,
+    "trackingTicks": 9000,
+    "minTowerDistanceM": 4.600000036961279
+  }
+}

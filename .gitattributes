@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.jpg binary
+*.zip binary
+dist/index.html linguist-generated=true -diff
+Last-Ferry.zip linguist-generated=true

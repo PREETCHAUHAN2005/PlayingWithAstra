@@ -1,0 +1,41 @@
+{
+  "name": "the-last-ferry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An offline, rain-soaked Konkan harbour in Three.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test tests/*.test.ts tests/*.test.mjs",
+    "test:browser": "node scripts/browser.mjs",
+    "package": "npm run build && npm test && node scripts/package.mjs",
+    "verify:zip": "node scripts/verify.mjs",
+    "format": "prettier --write src scripts tests",
+    "format:check": "prettier --check src scripts tests",
+    "results": "node scripts/results.mjs",
+    "profile": "node scripts/profile.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "benchmark:desktop": "node scripts/benchmark.mjs --headed",
+    "test:interactions": "node scripts/interactions.mjs",
+    "test:audio": "node scripts/audio.mjs",
+    "test:offline": "npm run test:browser && npm run test:interactions && npm run test:audio",
+    "report": "node scripts/report.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/three": "0.187.0",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3"
+  }
+}
