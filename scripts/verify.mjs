@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { unzipSync } from 'fflate';
@@ -59,10 +60,13 @@ try {
   });
   assert.ok(capture.length > 40_000, 'Expected a rendered harbour');
   await page.keyboard.press('1');
-  await page.locator('#chart-info').waitFor({ state: 'visible' });
+  await page.locator('#app[data-view=map] #compass').waitFor({ state: 'visible' });
   await page.locator('[data-target=Signal]').click();
+  await page.locator('#subject').filter({ hasText: 'Signal' }).waitFor({ state: 'visible' });
   await page.keyboard.press('3');
-  await page.locator('#app[data-view=inspect] #subject').waitFor({ state: 'visible' });
+  await page
+    .locator('#app[data-view=inspect] #subject[data-current=Signalinspect]')
+    .waitFor({ state: 'visible' });
   assert.match(await page.locator('#subject').textContent(), /Signal/);
   await page.keyboard.press('Escape');
   await page.locator('#app[data-view=walk] #switch').waitFor({ state: 'visible' });
@@ -80,7 +84,11 @@ try {
     views: ['walk', 'map', 'inspect', 'walk'],
     selected: 'Signal',
   };
-  const bundle = JSON.parse(await readFile('.tmp/build.json', 'utf8'));
+  // A repository checkout includes the playable page and ZIP. Build
+  // attribution is available when this machine produced the bundle.
+  const bundle = existsSync('.tmp/build.json')
+    ? JSON.parse(await readFile('.tmp/build.json', 'utf8'))
+    : null;
   await writeFile('.tmp/release.json', JSON.stringify({ ...info, smoke, bundle }, null, 2) + '\n');
   console.log('PASS offline file launch, WebGL2 drawing, map, signal inspection and walk return');
   console.log('PASS', info.filename, info.bytes, 'bytes, SHA-256', info.sha256);

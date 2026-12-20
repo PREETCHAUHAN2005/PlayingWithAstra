@@ -1,0 +1,28 @@
+{
+  "browser": "158.0.8127.0",
+  "method": "Offline file, controlled timestamps, mouse and keyboard events plus Chromium emulated touch. No AudioContext in mobile check.",
+  "checks": [
+    "Traversed the covered market, lane and quay with only keyboard input at 1366 × 768",
+    "Arrow keys pan north and east on the chart. Home restores the original view",
+    "Ray-picked F-07, the signal, the lighthouse lantern and the out-of-reach call box",
+    "390 × 844 two-finger movement, tap to call without Web Audio, landmark buttons and pinch zoom"
+  ],
+  "market": {
+    "x": -4.586329255755191,
+    "z": 7.744366656445114,
+    "yaw": 1.558666666666667,
+    "pitch": -0.084
+  },
+  "lane": {
+    "x": -4.635713084262627,
+    "z": 17.441299376518927,
+    "yaw": 4.703333333333321,
+    "pitch": -0.084
+  },
+  "quay": {
+    "x": 5.378112914916764,
+    "z": 4.998151086882102,
+    "yaw": 6.275666666666646,
+    "pitch": -0.084
+  }
+}

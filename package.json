@@ -23,7 +23,8 @@
     "benchmark:desktop": "node scripts/benchmark.mjs --headed",
     "test:interactions": "node scripts/interactions.mjs",
     "test:audio": "node scripts/audio.mjs",
-    "test:offline": "npm run test:browser && npm run test:interactions && npm run test:audio"
+    "test:offline": "npm run test:browser && npm run test:interactions && npm run test:audio",
+    "report": "node scripts/report.mjs"
   },
   "dependencies": {
     "three": "0.187.0"

@@ -1,0 +1,1742 @@
+[
+  {
+    "run": 1,
+    "seed": 731,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "vendor": "Google Inc. (Google)",
+    "softwareRendererDetected": true,
+    "refreshHz": null,
+    "logicalCores": 3,
+    "quality": "Balanced",
+    "buffer": [
+      1920,
+      1080
+    ],
+    "pixelRatio": 1,
+    "adaptiveResolution": false,
+    "foreground": true,
+    "called": true,
+    "arrivals": 1,
+    "finalTick": 2819,
+    "droppedSeconds": 24.06666666666667,
+    "audio": false,
+    "warmupSeconds": 10.416199999999996,
+    "overall": {
+      "count": 83,
+      "elapsedSeconds": 60.647600000000004,
+      "fps": 1.3685619876136894,
+      "gapTo60": 58.63143801238631,
+      "medianMs": 699.8999999999942,
+      "p95Ms": 1083.2000000000044,
+      "worstMs": 1233.4000000000015,
+      "over33_3ms": 83,
+      "meanDrawCalls": 60.21686746987952,
+      "peakDrawCalls": 83,
+      "meanTriangles": 149760.578313253,
+      "peakTriangles": 204272
+    },
+    "walking": {
+      "count": 22,
+      "elapsedSeconds": 19.099300000000003,
+      "fps": 1.1518746760352472,
+      "gapTo60": 58.84812532396475,
+      "medianMs": 791.7000000000007,
+      "p95Ms": 1099.9000000000015,
+      "worstMs": 1233.4000000000015,
+      "over33_3ms": 22,
+      "meanDrawCalls": 57.31818181818182,
+      "peakDrawCalls": 64,
+      "meanTriangles": 171521.9090909091,
+      "peakTriangles": 183786
+    },
+    "map": {
+      "count": 32,
+      "elapsedSeconds": 20.2825,
+      "fps": 1.5777147787501542,
+      "gapTo60": 58.422285221249844,
+      "medianMs": 600,
+      "p95Ms": 966.7000000000044,
+      "worstMs": 1083.199999999997,
+      "over33_3ms": 32,
+      "meanDrawCalls": 52,
+      "peakDrawCalls": 78,
+      "meanTriangles": 99469.625,
+      "peakTriangles": 173832
+    },
+    "inspection": {
+      "count": 29,
+      "elapsedSeconds": 21.265800000000002,
+      "fps": 1.3636919372889802,
+      "gapTo60": 58.63630806271102,
+      "medianMs": 700.1000000000058,
+      "p95Ms": 900,
+      "worstMs": 1016.6000000000058,
+      "over33_3ms": 29,
+      "meanDrawCalls": 71.48275862068965,
+      "peakDrawCalls": 83,
+      "meanTriangles": 188745.44827586206,
+      "peakTriangles": 204272
+    },
+    "samples": [
+      {
+        "ms": 800,
+        "calls": 63,
+        "triangles": 174452,
+        "mode": "walk"
+      },
+      {
+        "ms": 750,
+        "calls": 63,
+        "triangles": 174452,
+        "mode": "walk"
+      },
+      {
+        "ms": 783.3000000000029,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 616.5999999999985,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 733.3000000000029,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 783.4000000000015,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 766.5999999999985,
+        "calls": 64,
+        "triangles": 183786,
+        "mode": "walk"
+      },
+      {
+        "ms": 749.9000000000015,
+        "calls": 63,
+        "triangles": 182500,
+        "mode": "walk"
+      },
+      {
+        "ms": 800,
+        "calls": 63,
+        "triangles": 174452,
+        "mode": "walk"
+      },
+      {
+        "ms": 783.2999999999956,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 633.3000000000029,
+        "calls": 55,
+        "triangles": 169522,
+        "mode": "walk"
+      },
+      {
+        "ms": 483.29999999999563,
+        "calls": 48,
+        "triangles": 161048,
+        "mode": "walk"
+      },
+      {
+        "ms": 716.6000000000058,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 966.6999999999971,
+        "calls": 55,
+        "triangles": 171006,
+        "mode": "walk"
+      },
+      {
+        "ms": 1099.9000000000015,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1233.4000000000015,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1099.8999999999942,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1083.2000000000044,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1016.6999999999971,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1066.5999999999985,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1083.300000000003,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1050,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1083.199999999997,
+        "calls": 49,
+        "triangles": 161062,
+        "mode": "map"
+      },
+      {
+        "ms": 966.7000000000044,
+        "calls": 78,
+        "triangles": 173832,
+        "mode": "map"
+      },
+      {
+        "ms": 733.2999999999956,
+        "calls": 75,
+        "triangles": 134338,
+        "mode": "map"
+      },
+      {
+        "ms": 683.3000000000029,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 616.5999999999985,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 583.4000000000015,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 599.9000000000015,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 516.6999999999971,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 600.0000000000073,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 549.8999999999942,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 900,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 699.8999999999942,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 666.7000000000116,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 600,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 583.2999999999884,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 566.6000000000058,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 533.3999999999942,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 583.3000000000029,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 583.1999999999971,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 600,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 633.4000000000087,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 616.5999999999913,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 533.3000000000029,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 616.6999999999971,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 516.6000000000058,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 633.3000000000029,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 566.5999999999913,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 533.4000000000087,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 650,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 616.5999999999913,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 516.6000000000058,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 600,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 666.6999999999971,
+        "calls": 77,
+        "triangles": 173836,
+        "mode": "inspect"
+      },
+      {
+        "ms": 633.1999999999971,
+        "calls": 74,
+        "triangles": 194152,
+        "mode": "inspect"
+      },
+      {
+        "ms": 783.4000000000087,
+        "calls": 71,
+        "triangles": 193330,
+        "mode": "inspect"
+      },
+      {
+        "ms": 716.5999999999913,
+        "calls": 72,
+        "triangles": 191578,
+        "mode": "inspect"
+      },
+      {
+        "ms": 783.2000000000116,
+        "calls": 69,
+        "triangles": 185948,
+        "mode": "inspect"
+      },
+      {
+        "ms": 783.3999999999942,
+        "calls": 66,
+        "triangles": 184412,
+        "mode": "inspect"
+      },
+      {
+        "ms": 733.3000000000029,
+        "calls": 67,
+        "triangles": 184426,
+        "mode": "inspect"
+      },
+      {
+        "ms": 699.8999999999942,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 700.1000000000058,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 750,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 699.8999999999942,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 733.3000000000029,
+        "calls": 65,
+        "triangles": 181880,
+        "mode": "inspect"
+      },
+      {
+        "ms": 699.8999999999942,
+        "calls": 65,
+        "triangles": 181880,
+        "mode": "inspect"
+      },
+      {
+        "ms": 700.1000000000058,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 716.6000000000058,
+        "calls": 67,
+        "triangles": 184426,
+        "mode": "inspect"
+      },
+      {
+        "ms": 683.2999999999884,
+        "calls": 68,
+        "triangles": 184490,
+        "mode": "inspect"
+      },
+      {
+        "ms": 683.2000000000116,
+        "calls": 69,
+        "triangles": 185722,
+        "mode": "inspect"
+      },
+      {
+        "ms": 783.3999999999942,
+        "calls": 67,
+        "triangles": 184476,
+        "mode": "inspect"
+      },
+      {
+        "ms": 716.6000000000058,
+        "calls": 67,
+        "triangles": 184476,
+        "mode": "inspect"
+      },
+      {
+        "ms": 700,
+        "calls": 71,
+        "triangles": 186200,
+        "mode": "inspect"
+      },
+      {
+        "ms": 683.2999999999884,
+        "calls": 71,
+        "triangles": 187720,
+        "mode": "inspect"
+      },
+      {
+        "ms": 633.3000000000029,
+        "calls": 74,
+        "triangles": 193518,
+        "mode": "inspect"
+      },
+      {
+        "ms": 616.6999999999971,
+        "calls": 77,
+        "triangles": 194158,
+        "mode": "inspect"
+      },
+      {
+        "ms": 683.3000000000029,
+        "calls": 83,
+        "triangles": 204272,
+        "mode": "inspect"
+      },
+      {
+        "ms": 699.9000000000087,
+        "calls": 83,
+        "triangles": 204094,
+        "mode": "inspect"
+      },
+      {
+        "ms": 783.2999999999884,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 900,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 883.3000000000029,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 1016.6000000000058,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "seed": 731,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "vendor": "Google Inc. (Google)",
+    "softwareRendererDetected": true,
+    "refreshHz": null,
+    "logicalCores": 3,
+    "quality": "Balanced",
+    "buffer": [
+      1920,
+      1080
+    ],
+    "pixelRatio": 1,
+    "adaptiveResolution": false,
+    "foreground": true,
+    "called": true,
+    "arrivals": 1,
+    "finalTick": 2872,
+    "droppedSeconds": 23.95,
+    "audio": false,
+    "warmupSeconds": 10.932900000000009,
+    "overall": {
+      "count": 82,
+      "elapsedSeconds": 60.897600000000004,
+      "fps": 1.3465226872651794,
+      "gapTo60": 58.65347731273482,
+      "medianMs": 708.3499999999913,
+      "p95Ms": 1083.2999999999884,
+      "worstMs": 1233.3999999999942,
+      "over33_3ms": 82,
+      "meanDrawCalls": 60.25609756097561,
+      "peakDrawCalls": 82,
+      "meanTriangles": 149363.58536585365,
+      "peakTriangles": 204270
+    },
+    "walking": {
+      "count": 23,
+      "elapsedSeconds": 19.515899999999995,
+      "fps": 1.1785262273325856,
+      "gapTo60": 58.82147377266742,
+      "medianMs": 866.6000000000058,
+      "p95Ms": 1150,
+      "worstMs": 1199.9000000000087,
+      "over33_3ms": 23,
+      "meanDrawCalls": 57.04347826086956,
+      "peakDrawCalls": 64,
+      "meanTriangles": 171218.69565217392,
+      "peakTriangles": 183786
+    },
+    "map": {
+      "count": 32,
+      "elapsedSeconds": 20.14920000000001,
+      "fps": 1.5881523832211693,
+      "gapTo60": 58.41184761677883,
+      "medianMs": 583.3999999999942,
+      "p95Ms": 933.2000000000116,
+      "worstMs": 1233.3999999999942,
+      "over33_3ms": 32,
+      "meanDrawCalls": 51.96875,
+      "peakDrawCalls": 77,
+      "meanTriangles": 99463.75,
+      "peakTriangles": 173826
+    },
+    "inspection": {
+      "count": 27,
+      "elapsedSeconds": 21.2325,
+      "fps": 1.2716354645001766,
+      "gapTo60": 58.72836453549982,
+      "medianMs": 766.7000000000116,
+      "p95Ms": 899.9000000000233,
+      "worstMs": 916.5999999999767,
+      "over33_3ms": 27,
+      "meanDrawCalls": 72.81481481481481,
+      "peakDrawCalls": 82,
+      "meanTriangles": 189886.8148148148,
+      "peakTriangles": 204270
+    },
+    "samples": [
+      {
+        "ms": 683.3999999999942,
+        "calls": 63,
+        "triangles": 174452,
+        "mode": "walk"
+      },
+      {
+        "ms": 616.6000000000058,
+        "calls": 63,
+        "triangles": 174452,
+        "mode": "walk"
+      },
+      {
+        "ms": 666.6999999999971,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 616.5999999999913,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 616.6000000000058,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 700,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 866.6000000000058,
+        "calls": 64,
+        "triangles": 183786,
+        "mode": "walk"
+      },
+      {
+        "ms": 983.2999999999884,
+        "calls": 63,
+        "triangles": 182500,
+        "mode": "walk"
+      },
+      {
+        "ms": 866.7000000000116,
+        "calls": 63,
+        "triangles": 174452,
+        "mode": "walk"
+      },
+      {
+        "ms": 699.8999999999942,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 483.3999999999942,
+        "calls": 53,
+        "triangles": 166284,
+        "mode": "walk"
+      },
+      {
+        "ms": 566.6000000000058,
+        "calls": 48,
+        "triangles": 161048,
+        "mode": "walk"
+      },
+      {
+        "ms": 550,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 866.6000000000058,
+        "calls": 55,
+        "triangles": 171006,
+        "mode": "walk"
+      },
+      {
+        "ms": 1083.2999999999884,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1033.300000000003,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1150,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1199.9000000000087,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1149.8999999999942,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1066.699999999997,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1016.6000000000058,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 966.5999999999913,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1066.6000000000058,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1233.3999999999942,
+        "calls": 49,
+        "triangles": 161062,
+        "mode": "map"
+      },
+      {
+        "ms": 933.2000000000116,
+        "calls": 77,
+        "triangles": 173826,
+        "mode": "map"
+      },
+      {
+        "ms": 900.1000000000058,
+        "calls": 77,
+        "triangles": 134524,
+        "mode": "map"
+      },
+      {
+        "ms": 716.5999999999767,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 599.9000000000233,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 583.3999999999942,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 566.6000000000058,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 549.8999999999942,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 516.6999999999825,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 533.3000000000175,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 500,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 516.6999999999825,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 516.6000000000058,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 600,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 566.6000000000058,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 566.6000000000058,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 650,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 600,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 599.8999999999942,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 600,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 616.7000000000116,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 516.5999999999767,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 700,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 566.6000000000058,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 583.3999999999942,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 550,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 583.3000000000175,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 583.2999999999884,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 550,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 683.2000000000116,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 700.1000000000058,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 666.5,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 650.0999999999767,
+        "calls": 78,
+        "triangles": 174008,
+        "mode": "inspect"
+      },
+      {
+        "ms": 766.5,
+        "calls": 64,
+        "triangles": 176596,
+        "mode": "inspect"
+      },
+      {
+        "ms": 850.1000000000058,
+        "calls": 67,
+        "triangles": 184426,
+        "mode": "inspect"
+      },
+      {
+        "ms": 866.6000000000058,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 750,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 799.8999999999942,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 750,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 766.6000000000058,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 783.2999999999884,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 766.6000000000058,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 766.6000000000058,
+        "calls": 67,
+        "triangles": 184426,
+        "mode": "inspect"
+      },
+      {
+        "ms": 800,
+        "calls": 68,
+        "triangles": 184490,
+        "mode": "inspect"
+      },
+      {
+        "ms": 816.7000000000116,
+        "calls": 70,
+        "triangles": 185962,
+        "mode": "inspect"
+      },
+      {
+        "ms": 866.6999999999825,
+        "calls": 72,
+        "triangles": 186214,
+        "mode": "inspect"
+      },
+      {
+        "ms": 816.5,
+        "calls": 71,
+        "triangles": 186200,
+        "mode": "inspect"
+      },
+      {
+        "ms": 883.3000000000175,
+        "calls": 72,
+        "triangles": 188344,
+        "mode": "inspect"
+      },
+      {
+        "ms": 750,
+        "calls": 76,
+        "triangles": 194156,
+        "mode": "inspect"
+      },
+      {
+        "ms": 766.5999999999767,
+        "calls": 77,
+        "triangles": 194158,
+        "mode": "inspect"
+      },
+      {
+        "ms": 766.7000000000116,
+        "calls": 79,
+        "triangles": 200558,
+        "mode": "inspect"
+      },
+      {
+        "ms": 716.6000000000058,
+        "calls": 80,
+        "triangles": 200878,
+        "mode": "inspect"
+      },
+      {
+        "ms": 699.8999999999942,
+        "calls": 79,
+        "triangles": 200876,
+        "mode": "inspect"
+      },
+      {
+        "ms": 700,
+        "calls": 82,
+        "triangles": 204270,
+        "mode": "inspect"
+      },
+      {
+        "ms": 716.7000000000116,
+        "calls": 82,
+        "triangles": 203910,
+        "mode": "inspect"
+      },
+      {
+        "ms": 783.2999999999884,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 816.7000000000116,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 916.5999999999767,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 899.9000000000233,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "seed": 731,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "vendor": "Google Inc. (Google)",
+    "softwareRendererDetected": true,
+    "refreshHz": null,
+    "logicalCores": 3,
+    "quality": "Balanced",
+    "buffer": [
+      1920,
+      1080
+    ],
+    "pixelRatio": 1,
+    "adaptiveResolution": false,
+    "foreground": true,
+    "called": true,
+    "arrivals": 1,
+    "finalTick": 2938,
+    "droppedSeconds": 22.56666666666668,
+    "audio": false,
+    "warmupSeconds": 10.832899999999993,
+    "overall": {
+      "count": 84,
+      "elapsedSeconds": 60.71420000000001,
+      "fps": 1.3835313649854561,
+      "gapTo60": 58.61646863501454,
+      "medianMs": 700,
+      "p95Ms": 1083.2999999999884,
+      "worstMs": 1116.7000000000116,
+      "over33_3ms": 84,
+      "meanDrawCalls": 60.32142857142857,
+      "peakDrawCalls": 82,
+      "meanTriangles": 149017.5,
+      "peakTriangles": 204270
+    },
+    "walking": {
+      "count": 24,
+      "elapsedSeconds": 19.999200000000013,
+      "fps": 1.200048001920076,
+      "gapTo60": 58.799951998079926,
+      "medianMs": 766.6499999999942,
+      "p95Ms": 1100,
+      "worstMs": 1116.7000000000116,
+      "over33_3ms": 24,
+      "meanDrawCalls": 56.958333333333336,
+      "peakDrawCalls": 64,
+      "meanTriangles": 171210.58333333334,
+      "peakTriangles": 183786
+    },
+    "map": {
+      "count": 33,
+      "elapsedSeconds": 19.815899999999996,
+      "fps": 1.665329356728688,
+      "gapTo60": 58.33467064327131,
+      "medianMs": 583.2000000000116,
+      "p95Ms": 833.3999999999942,
+      "worstMs": 1066.6000000000058,
+      "over33_3ms": 33,
+      "meanDrawCalls": 51.93939393939394,
+      "peakDrawCalls": 81,
+      "meanTriangles": 98822.12121212122,
+      "peakTriangles": 174020
+    },
+    "inspection": {
+      "count": 27,
+      "elapsedSeconds": 20.899100000000004,
+      "fps": 1.2919216616983504,
+      "gapTo60": 58.70807833830165,
+      "medianMs": 766.7000000000116,
+      "p95Ms": 883.3000000000175,
+      "worstMs": 900,
+      "over33_3ms": 27,
+      "meanDrawCalls": 73.55555555555556,
+      "peakDrawCalls": 82,
+      "meanTriangles": 190640.22222222222,
+      "peakTriangles": 204270
+    },
+    "samples": [
+      {
+        "ms": 699.9000000000233,
+        "calls": 63,
+        "triangles": 174452,
+        "mode": "walk"
+      },
+      {
+        "ms": 616.6999999999825,
+        "calls": 63,
+        "triangles": 174452,
+        "mode": "walk"
+      },
+      {
+        "ms": 633.3000000000175,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 549.8999999999942,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 600,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 766.6999999999825,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 716.6000000000058,
+        "calls": 64,
+        "triangles": 183786,
+        "mode": "walk"
+      },
+      {
+        "ms": 733.3999999999942,
+        "calls": 63,
+        "triangles": 182500,
+        "mode": "walk"
+      },
+      {
+        "ms": 766.6000000000058,
+        "calls": 63,
+        "triangles": 174452,
+        "mode": "walk"
+      },
+      {
+        "ms": 683.3000000000175,
+        "calls": 62,
+        "triangles": 174438,
+        "mode": "walk"
+      },
+      {
+        "ms": 533.1999999999825,
+        "calls": 55,
+        "triangles": 169522,
+        "mode": "walk"
+      },
+      {
+        "ms": 516.7000000000116,
+        "calls": 48,
+        "triangles": 161048,
+        "mode": "walk"
+      },
+      {
+        "ms": 650,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 900,
+        "calls": 55,
+        "triangles": 171006,
+        "mode": "walk"
+      },
+      {
+        "ms": 1016.6000000000058,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1083.2999999999884,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1016.6000000000058,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1099.8999999999942,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 983.2999999999884,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1100,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1100,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1049.9000000000233,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1066.5999999999767,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1116.7000000000116,
+        "calls": 53,
+        "triangles": 167786,
+        "mode": "walk"
+      },
+      {
+        "ms": 1066.6000000000058,
+        "calls": 46,
+        "triangles": 145542,
+        "mode": "map"
+      },
+      {
+        "ms": 749.8999999999942,
+        "calls": 81,
+        "triangles": 174020,
+        "mode": "map"
+      },
+      {
+        "ms": 833.3999999999942,
+        "calls": 77,
+        "triangles": 134524,
+        "mode": "map"
+      },
+      {
+        "ms": 650,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 516.6000000000058,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 600,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 583.2000000000116,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 583.2999999999884,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 600.1000000000058,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 566.6000000000058,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 566.5999999999767,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 633.4000000000233,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 549.8999999999942,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 566.6999999999825,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 533.3000000000175,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 583.2999999999884,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 600,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 516.6000000000058,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 516.7000000000116,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 566.5999999999767,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 500,
+        "calls": 51,
+        "triangles": 93618,
+        "mode": "map"
+      },
+      {
+        "ms": 516.6000000000058,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 516.6000000000058,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 566.7999999999884,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 583.2000000000116,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 550,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 566.7000000000116,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 600,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 649.8999999999942,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 583.2999999999884,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 650,
+        "calls": 49,
+        "triangles": 93432,
+        "mode": "map"
+      },
+      {
+        "ms": 550,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 600,
+        "calls": 50,
+        "triangles": 93616,
+        "mode": "map"
+      },
+      {
+        "ms": 683.2000000000116,
+        "calls": 80,
+        "triangles": 174018,
+        "mode": "inspect"
+      },
+      {
+        "ms": 716.6000000000058,
+        "calls": 56,
+        "triangles": 172528,
+        "mode": "inspect"
+      },
+      {
+        "ms": 716.6999999999825,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 833.3000000000175,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 733.2999999999884,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 783.3999999999942,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 733.2000000000116,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 766.6000000000058,
+        "calls": 66,
+        "triangles": 184424,
+        "mode": "inspect"
+      },
+      {
+        "ms": 800,
+        "calls": 67,
+        "triangles": 184426,
+        "mode": "inspect"
+      },
+      {
+        "ms": 700,
+        "calls": 68,
+        "triangles": 184490,
+        "mode": "inspect"
+      },
+      {
+        "ms": 800,
+        "calls": 70,
+        "triangles": 185962,
+        "mode": "inspect"
+      },
+      {
+        "ms": 799.8999999999942,
+        "calls": 72,
+        "triangles": 186214,
+        "mode": "inspect"
+      },
+      {
+        "ms": 816.6999999999825,
+        "calls": 71,
+        "triangles": 186200,
+        "mode": "inspect"
+      },
+      {
+        "ms": 883.3000000000175,
+        "calls": 72,
+        "triangles": 188344,
+        "mode": "inspect"
+      },
+      {
+        "ms": 800,
+        "calls": 76,
+        "triangles": 194156,
+        "mode": "inspect"
+      },
+      {
+        "ms": 733.1999999999825,
+        "calls": 77,
+        "triangles": 194158,
+        "mode": "inspect"
+      },
+      {
+        "ms": 750,
+        "calls": 79,
+        "triangles": 200558,
+        "mode": "inspect"
+      },
+      {
+        "ms": 733.3000000000175,
+        "calls": 79,
+        "triangles": 200876,
+        "mode": "inspect"
+      },
+      {
+        "ms": 700,
+        "calls": 79,
+        "triangles": 200876,
+        "mode": "inspect"
+      },
+      {
+        "ms": 683.2999999999884,
+        "calls": 82,
+        "triangles": 204270,
+        "mode": "inspect"
+      },
+      {
+        "ms": 766.7000000000116,
+        "calls": 81,
+        "triangles": 200268,
+        "mode": "inspect"
+      },
+      {
+        "ms": 816.6000000000058,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 733.2999999999884,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 816.7000000000116,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 849.8999999999942,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 849.8999999999942,
+        "calls": 80,
+        "triangles": 196626,
+        "mode": "inspect"
+      },
+      {
+        "ms": 900,
+        "calls": 81,
+        "triangles": 200268,
+        "mode": "inspect"
+      }
+    ]
+  }
+]

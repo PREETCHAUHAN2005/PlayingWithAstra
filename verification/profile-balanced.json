@@ -1,0 +1,175 @@
+{
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+  "buffer": [
+    1920,
+    1080
+  ],
+  "quality": "Balanced",
+  "description": "Opening frame at fixed resolution. Seven interleaved CPU wall-time samples per condition, including one synchronous WebGL pixel readback. Omission costs can overlap. Timings measure rendering work, including the readback.",
+  "glError": 0,
+  "costs": [
+    {
+      "omit": "full",
+      "medianMs": 1060.6999999999534,
+      "differenceMs": 0,
+      "drawCalls": 71,
+      "triangles": 197988
+    },
+    {
+      "omit": "reflection",
+      "medianMs": 980.0999999998603,
+      "differenceMs": 80.60000000009313,
+      "drawCalls": 46,
+      "triangles": 139032
+    },
+    {
+      "omit": "market",
+      "medianMs": 1007.7000000001863,
+      "differenceMs": 52.99999999976717,
+      "drawCalls": 61,
+      "triangles": 157006
+    },
+    {
+      "omit": "village",
+      "medianMs": 996.6999999999534,
+      "differenceMs": 64,
+      "drawCalls": 60,
+      "triangles": 151032
+    },
+    {
+      "omit": "pier",
+      "medianMs": 937.1999999999534,
+      "differenceMs": 123.5,
+      "drawCalls": 46,
+      "triangles": 161596
+    },
+    {
+      "omit": "rain",
+      "medianMs": 1019.7000000001863,
+      "differenceMs": 40.99999999976717,
+      "drawCalls": 70,
+      "triangles": 197988
+    },
+    {
+      "omit": "sea",
+      "medianMs": 836.3000000000466,
+      "differenceMs": 224.39999999990687,
+      "drawCalls": 70,
+      "triangles": 197986
+    },
+    {
+      "omit": "paving",
+      "medianMs": 608,
+      "differenceMs": 452.69999999995343,
+      "drawCalls": 70,
+      "triangles": 197880
+    },
+    {
+      "omit": "shore",
+      "medianMs": 978.3000000000466,
+      "differenceMs": 82.39999999990687,
+      "drawCalls": 67,
+      "triangles": 158492
+    },
+    {
+      "omit": "ferry",
+      "medianMs": 931.0999999998603,
+      "differenceMs": 129.60000000009313,
+      "drawCalls": 63,
+      "triangles": 174340
+    }
+  ],
+  "raw": {
+    "full": [
+      987.1999999999534,
+      1052.6000000000931,
+      1021.3999999999069,
+      1060.6999999999534,
+      1095.3000000000466,
+      1177.3000000000466,
+      1099.3000000000466
+    ],
+    "reflection": [
+      850.1999999999534,
+      930.1999999999534,
+      993.6999999999534,
+      903.3000000000466,
+      1022.8999999999069,
+      980.0999999998603,
+      995.5
+    ],
+    "market": [
+      1079.8000000000466,
+      925.8000000000466,
+      976.2000000001863,
+      1007.7000000001863,
+      1022,
+      1027,
+      941.6999999999534
+    ],
+    "village": [
+      915.8000000000466,
+      977.8000000000466,
+      1004.8000000000466,
+      1224.6999999999534,
+      956.2000000001863,
+      1083.1999999999534,
+      996.6999999999534
+    ],
+    "pier": [
+      880.8000000000466,
+      898.5,
+      937.1999999999534,
+      1085.5,
+      1023,
+      914.6000000000931,
+      967.7000000001863
+    ],
+    "rain": [
+      982.8000000000466,
+      1006.1000000000931,
+      1071.1000000000931,
+      1019.7000000001863,
+      1080,
+      1082.3000000000466,
+      1010.4000000001397
+    ],
+    "sea": [
+      797.8999999999069,
+      858,
+      1143,
+      900.5,
+      836.3000000000466,
+      796.3000000000466,
+      815.1999999999534
+    ],
+    "paving": [
+      522.3999999999069,
+      608,
+      876.3000000000466,
+      680.1999999999534,
+      603.7999999998137,
+      602.7999999998137,
+      682.2000000001863
+    ],
+    "shore": [
+      909.8000000000466,
+      1000.1999999999534,
+      1380,
+      1025.0999999998603,
+      978.3000000000466,
+      952.6999999999534,
+      974.8000000000466
+    ],
+    "ferry": [
+      897.6999999999534,
+      904.1999999999534,
+      1234.6000000000931,
+      1244.6000000000931,
+      926.1000000000931,
+      951.5,
+      931.0999999998603
+    ]
+  }
+}

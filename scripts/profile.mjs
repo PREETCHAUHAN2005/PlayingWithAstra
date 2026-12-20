@@ -2,9 +2,15 @@ import assert from 'node:assert/strict';
 import { writeFile } from 'node:fs/promises';
 import { launch, load } from './chromium.mjs';
 
+const args = process.argv.slice(2);
+const economy = args.includes('--economy');
+const width = economy ? 1280 : args.includes('--balanced') ? 1920 : 960;
+const height = (width * 9) / 16;
+const output = args.find((s) => !s.startsWith('--')) ?? '.tmp/profile.json';
 const browser = await launch();
 try {
-  const { page, errors, network } = await load(browser, { width: 960, height: 540 });
+  const { page, errors, network } = await load(browser, { width, height });
+  if (economy) await page.selectOption('#quality', 'Economy', { force: true });
   const result = await page.evaluate(() => {
     const gl = document.querySelector('canvas').getContext('webgl2');
     const ext = gl.getExtension('WEBGL_debug_renderer_info');
@@ -26,7 +32,15 @@ try {
     const pixel = new Uint8Array(4);
     const sample = () => {
       window.drive(0);
-      gl.readPixels(480, 270, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, pixel);
+      gl.readPixels(
+        gl.drawingBufferWidth / 2,
+        gl.drawingBufferHeight / 2,
+        1,
+        1,
+        gl.RGBA,
+        gl.UNSIGNED_BYTE,
+        pixel,
+      );
     };
     for (let i = 0; i < 6; i++) sample();
     for (let rep = 0; rep < 7; rep++) {
@@ -53,18 +67,21 @@ try {
       renderer,
       browser: navigator.userAgent,
       buffer: [gl.drawingBufferWidth, gl.drawingBufferHeight],
+      quality: document.querySelector('#quality').value,
       description:
-        'Opening frame, fixed Balanced. Seven interleaved CPU wall-time samples per condition, including one synchronous WebGL pixel readback. Marginal costs overlap. This is not display FPS.',
+        'Opening frame at fixed resolution. Seven interleaved CPU wall-time samples per condition, including one synchronous WebGL pixel readback. Omission costs can overlap. Timings measure rendering work, including the readback.',
       glError: gl.getError(),
       costs,
       raw,
     };
   });
+  assert.deepEqual(result.buffer, [width, height]);
+  assert.equal(result.quality, economy ? 'Economy' : 'Balanced');
   assert.equal(result.glError, 0);
   assert.deepEqual(errors, []);
   assert.deepEqual(network, []);
   console.table(result.costs);
-  await writeFile(process.argv[2] ?? '.tmp/profile.json', JSON.stringify(result, null, 2) + '\n');
+  await writeFile(output, JSON.stringify(result, null, 2) + '\n');
 } finally {
   await browser.close();
 }
