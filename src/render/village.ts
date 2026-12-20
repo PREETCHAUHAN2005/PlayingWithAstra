@@ -109,7 +109,7 @@ function street(parent:Group,left:number,right:number,front:number,back:number,c
         [a,h+.65+Math.tan(pitch)*d*.25,z-.03],tint,true);
     }
   }
-  q.finish(parent);detail.finish(parent,wood);glow.finish(parent,lit);lamps.finish(parent);
+  q.finish(parent);detail.finish(parent,wood).layers.set(2);glow.finish(parent,lit);lamps.finish(parent);
   if(names.length)signs.finish(parent);
 }
 

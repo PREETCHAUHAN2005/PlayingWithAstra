@@ -42,16 +42,18 @@ function skyDome() {
       }`
   });
   const mesh=new Mesh(new SphereGeometry(240,36,20),m);
-  mesh.renderOrder=-100;
+  mesh.renderOrder=4;
   mesh.frustumCulled=false;
   return mesh;
 }
 
 export function palm(q:Shapes,x:number,y:number,z:number,h:number,lean:number,rand:()=>number,detail=false) {
   const point=(t:number):V=>[x+lean*(2*t-t*t),y+t*h,z+lean*t*.3];
-  for(let j=0;j<6;j++)q.rod(point(j/6),point((j+1)/6),h*(.025-j*.00165),j%2?0x593f30:0x765344,7,h*(.023-j*.00165));
+  const trunks=detail?5:2;
+  for(let j=0;j<trunks;j++)q.rod(point(j/trunks),point((j+1)/trunks),
+    h*(.025-j*.01/trunks),j%2?0x593f30:0x765344,detail?6:4,h*(.025-(j+1)*.01/trunks));
   const crown=point(1);
-  for(let j=0;j<11;j++){
+  for(let j=0;j<(detail?11:8);j++){
     const a=j*2.4+rand()*.25,span=h*(.22+.23*rand());
     const lift=.13+rand()*.13,drop=.125+.19*rand();
     const color=[0x225147,0x23463a,0x357769,0x426449][j%4];
@@ -62,10 +64,11 @@ export function palm(q:Shapes,x:number,y:number,z:number,h:number,lean:number,ra
         crown[1]+h*(lift*1.9*t-drop*1.62*t*t)-Math.abs(side)*h*.052*s,
         crown[2]+Math.cos(a)*span*t-w*Math.sin(a)];
     };
-    const steps=detail?10:4;
+    const steps=detail?7:3;
     for(let k=0;k<steps;k++){
       const t=k/steps,u=(k+1)/steps;
-      for(const side of [-1,1]){
+      if(!detail)q.quad(pos(t,-1),pos(u,-1),pos(u,1),pos(t,1),color,true);
+      else for(const side of [-1,1]){
         q.quad(pos(t,0),pos(u,0),pos(u,side),pos(t+.018,side*.7),color,true);
       }
     }

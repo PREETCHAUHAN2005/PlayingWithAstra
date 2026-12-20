@@ -1,4 +1,4 @@
-import {InstancedMesh,Object3D} from 'three';
+import {Color,InstancedMesh,Object3D} from 'three';
 import {market,posts,tables} from '../simulation/harbour.ts';
 import {randomStream} from '../simulation/math.ts';
 import {Shapes} from './geometry.ts';
@@ -50,7 +50,7 @@ function awning(parent:Object3D){
     q.rod([x,5.225,peak],[x,6.042,peak],.06,rust);
   }
   for(const z of [front,4.66,peak,12.31,back])q.rod([start,h(z)-.117,z],[end,h(z)-.117,z],.066,timber);
-  tarp.finish(parent,cloth);q.finish(parent,wood);
+  tarp.finish(parent,cloth).layers.enable(1);q.finish(parent,wood);
 }
 
 export function festoon(q:Shapes,bulbs:Shapes,lights:Lights,a:V,b:V,count:number,sag:number,size=1){
@@ -80,11 +80,20 @@ function fishStall(parent:Object3D) {
   const q=new Shapes(),rack=new Shapes(),ice=new Shapes(),signs=new Signs(),lights=new Lights();
   const rand=randomStream(7413);
   const fish=new Shapes(),models:V[]=[];
-  fish.oval([0,0,0],[.208,.053,.069],0x9dd2dc);
-  fish.oval([0,.017,-.019],[.194,.041,.047],0x458ba0);
+  const sections=[[-.202,.012],[-.087,.062],[.047,.074],[.153,.056],[.214,.007]];
+  const v=(index:number,k:number):V=>{
+    const [x,r]=sections[index],a=k*Math.PI/3;
+    return [x,.81*r*Math.sin(a),r*Math.cos(a)];
+  };
+  for(let j=0;j<6;j++){
+    for(let i=1;i<sections.length;i++)fish.quad(v(i-1,j),v(i,j),v(i,j+1),v(i-1,j+1),
+      [0xbdd6de,0x8eadbd,0x367697,0x417a94,0xabc3d3,0xcde4e5][j]);
+  }
+  fish.quad([.088,.054,-.019],[.075,.042,.038],[.043,.054,.01],[.002,.062,-.02],0x528092,true);
+  fish.quad([.077,.031,-.068],[-.067,.035,-.115],[-.081,.022,-.088],[-.159,.021,-.051],0x497994,true);
   fish.quad([-.14,0,0],[-.288,0,.073],[-.25,.043,0],[-.297,0,-.076],0x659bad,true);
-  fish.oval([.131,.044,.001],[.018,.013,.018],0x0b1720);
-  fish.oval([.135,.051,.005],[.007,.008,.008],ivory);
+  fish.spot([.131,.044,.001],[.018,.013,.018],0x0b1720);
+  fish.spot([.135,.051,.005],[.007,.008,.008],ivory);
   for(const table of tables){
     const x=(table.left+table.right)/2,z=(table.front+table.back)/2,w=table.right-table.left;
     for(let j=0;j<w;j+=1.49)for(const s of [-1,1]){
@@ -110,11 +119,12 @@ function fishStall(parent:Object3D) {
   const instances=new InstancedMesh(fish.geometry(),paint,models.length),model=new Object3D();
   models.forEach((p,i)=>{
     model.position.set(...p);
-    model.rotation.set(rand()*.24,rand()*.31+(i%2?0:Math.PI),rand()*.072);
+    model.rotation.set(rand()*.181,(rand()-.55)*.471+(i%2?0:Math.PI),rand()*.092);
+    instances.setColorAt(i,new Color([0xcfe7e1,0xffab83,0x509ad1,0xa3a6e1,0xdddfde][Math.floor(i/12)%5]));
     model.scale.setScalar(.79+rand()*.24);
     model.updateMatrix();instances.setMatrixAt(i,model.matrix);
   });
-  instances.computeBoundingSphere();parent.add(instances);
+  instances.computeBoundingSphere();instances.layers.set(3);parent.add(instances);
   // Painted boards, ropes, hanging scales and baskets mark the covered stalls.
   rack.box([-6.57,3.91,4.166],[1.98,.538,.108],timber);
   signs.add([-6.57,3.91,4.228],1.9,.51,'FISH MARKET',0,{fg:'#f8daa2',bg:'#174c53',border:'#daab69',serif:true});
@@ -159,7 +169,7 @@ function fishStall(parent:Object3D) {
   }
   // The high cable continues to the quay lamp, leaving the ferry silhouette clear.
   festoon(q,ice,lights,[-2.82,5.046,4.396],[6.4,6.36,2.1],13,.643,.79);
-  rack.finish(parent,wood);q.finish(parent);ice.finish(parent,lit);lights.finish(parent);signs.finish(parent);
+  rack.finish(parent,wood);q.finish(parent);ice.finish(parent,lit).layers.enable(1);lights.finish(parent).layers.enable(1);signs.finish(parent);
 }
 
 export function fishMarket(parent:Object3D) {

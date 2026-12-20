@@ -25,9 +25,10 @@ export class Lights {
     g.setAttribute('shade',new Float32BufferAttribute(this.rgba,4));
     g.setAttribute('corner',new Float32BufferAttribute(this.corners,3));
     const m=new ShaderMaterial({
-      transparent:true,depthWrite:false,blending:AdditiveBlending,uniforms:weather,
+      transparent:true,depthWrite:false,blending:AdditiveBlending,uniforms:{...weather,uIntensity:{value:1}},
       defines:signal?{SIGNAL:1}:{},
       vertexShader:common+`
+        uniform float uIntensity;
         attribute vec4 shade;
         attribute vec3 corner;
         varying vec4 vColor;
@@ -36,6 +37,7 @@ export class Lights {
           vec4 p=modelViewMatrix*vec4(position,1.);
           vUv=corner.xy;
           vColor=shade;
+          vColor.a*=uIntensity;
           #ifdef SIGNAL
             vColor.rgb=uSignal;
           #endif

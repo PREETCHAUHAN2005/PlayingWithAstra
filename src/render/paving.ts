@@ -69,6 +69,22 @@ function material(){
         vec4 n=texture2D(uNoise,s*.097);
         vec4 gr=texture2D(uNoise,s*.639+vec2(.7,.1));
         vec3 light=texture2D(uLights,(s+vec2(24.,8.))/vec2(48.,36.)).rgb;
+        if(uDetail<.5 || uChart>.95){
+          // The low-frequency pass keeps seam direction, lighting and the sweep.
+          vec2 uv=s/(pier?vec2(2.48,.242):stepFace?vec2(1.24,.4):vec2(.83,.477));
+          uv.x+=.5*mod(floor(uv.y),2.);
+          vec2 gap=.5-abs(fract(uv)-.5);
+          vec3 base=pier?vec3(.321,.219,.141):vec3(.149,.204,.245);
+          base*=.65+.35*smoothstep(.0,.034,min(gap.x,gap.y));
+          base+=.087*(n.r-.5)+.076*(gr.g-.5);
+          float wet=smoothstep(.39,.632,n.r)*(1.-light.b);
+          if(vN.y>.5&&uChart<.95)base=mix(base,mirrorAt(vec3(s.x,-p.y,s.y),(gr.rg-.5)*.041),.36*wet);
+          vec3 glow=vec3(1.,.514,.18);
+          base+=glow*(light.g*.174+beacon(p)*(.136+.25*wet));
+          base+=uSignal*falloff(p-vec3(3.65,1.,-3.81),2.)*.39;
+          gl_FragColor=vec4(haze(base*(1.-.69*light.r-.21*light.b),p),1.);
+          return;
+        }
         vec2 tile=pier?vec2(2.48,.242):stepFace?vec2(1.24,.4):lane?vec2(.327,.222):vec2(.83,.477);
         vec2 grid=s/tile;
         if(!stepFace)grid.y+=(gr.r-.5)*.035+(n.r-.5)*.09;

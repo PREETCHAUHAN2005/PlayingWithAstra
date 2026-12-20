@@ -140,13 +140,14 @@ function signal(parent:Object3D){
   const mat=new MeshBasicMaterial();
   lens.finish(g,mat);
   shine.add([0,4.14,0],1.49,0xffffff,1.15).add([0,4.14,0],3.15,0xffffff,.45);
-  shine.finish(g,true);
+  const glow=shine.finish(g,true);
   return (f:Frame)=>{
     const active=f.state==='Called'||f.state==='Docked';
-    const pulse=f.state==='Called'?.94+.19*Math.sin(f.time*5.1):1;
+    const pulse=f.state==='Called'?.9+.33*Math.sin(f.time*5.1):1;
+    glow.material.uniforms.uIntensity.value=(active?1.46:.57)*pulse;
 
     mat.color.setRGB(...weather.uSignal.value.toArray() as V);
-    mat.color.multiplyScalar((active?1.52:1.1)*pulse);
+    mat.color.multiplyScalar((active?1.34:.65)*pulse);
   };
 }
 

@@ -82,6 +82,9 @@ function surface(mode:'paint'|'hull'|'wood'|'lit'|'cloth'|'distant') {
         vP=world.xyz;
         vN=normalize(mat3(modelMatrix)*norm);
         vC=pow(max(color,vec3(.0001)),vec3(.454545));
+        #ifdef USE_INSTANCING_COLOR
+          vC*=pow(instanceColor,vec3(.34));
+        #endif
         gl_Position=projectionMatrix*viewMatrix*world;
       }
     `,

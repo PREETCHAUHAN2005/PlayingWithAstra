@@ -151,13 +151,14 @@ export class Water {
   private buffer=new WebGLRenderTarget(4,4);
   private direction=new Vector3();
   constructor(scene:Scene) {
+    this.mirror.layers.set(1);
     scene.add(this.surface);
     this.surface.add(this.ocean);
     reflection.uReflect.value=this.buffer.texture;
   }
 
   resize(w:number,h:number,balanced:boolean){
-    const scale=balanced?.46:.28;
+    const scale=balanced?.42:.26;
     this.buffer.setSize(Math.max(1,Math.round(w*scale)),Math.max(1,Math.round(h*scale)));
   }
   reflect(renderer:WebGLRenderer,scene:Scene,camera:PerspectiveCamera) {

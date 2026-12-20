@@ -44,6 +44,9 @@ export class Harbour {
     this.scene.add(this.vessel.group,this.stalls,this.pier,this.shops);
     this.water.surface.add(this.drops,this.pavement);
     this.backdrop=horizon(this.scene);
+    // The mirror sees the coast, sky, vessel, dock lights and canopy. It
+    // omits individual roof tiles, trays of fish and buildings behind the quay.
+    this.scene.traverse(o=>o.layers.enable(1));
     fishMarket(this.stalls);
     village(this.shops);
     paving(this.pavement);
@@ -71,6 +74,11 @@ export class Harbour {
     this.backdrop.position.y=-27*Math.pow(chart,3);
     u.uDetail.value=this.quality==='Balanced'?1:0;
     u.uSignal.value.set(...(state==='Docked'?[.17,1,.63]:state==='Called'?[1,.79,.26]:[1,.48,.12]) as [number,number,number]);
+    // Keep fine geometry off distant views, without mutating scene ownership.
+    if(camera.position.y<29)camera.layers.enable(2);
+    else camera.layers.disable(2);
+    if(camera.position.y<10 && camera.position.z> -5 && camera.position.x<7)camera.layers.enable(3);
+    else camera.layers.disable(3);
     this.signal(f);
     this.vessel.update(f,u.uMotion.value);
     this.renderer.info.reset();

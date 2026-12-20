@@ -3,7 +3,7 @@ import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {chromium} from 'playwright-core';
 
-export async function launch(){
+export async function launch({headed=false}={}){
   const executablePath=[
     process.env.CHROME_PATH, '/usr/bin/chromium','/usr/bin/google-chrome',
     '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
@@ -11,7 +11,7 @@ export async function launch(){
     chromium.executablePath(),
   ].find(p=>p&&existsSync(p));
   if(!executablePath) throw Error('Set CHROME_PATH to a local Chromium or Chrome executable.');
-  return chromium.launch({executablePath,headless:true,args:['--enable-unsafe-swiftshader','--no-first-run','--disable-dev-shm-usage']});
+  return chromium.launch({executablePath,headless:!headed,args:headed?[]:['--enable-unsafe-swiftshader','--no-first-run','--disable-dev-shm-usage']});
 }
 
 export async function load(browser,{file='dist/index.html',width=1366,height=768,controlled=true,denied=false}={}){

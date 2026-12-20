@@ -1,6 +1,6 @@
 import {
   BoxGeometry, BufferGeometry, Color, CylinderGeometry, Euler, Float32BufferAttribute,
-  TorusGeometry, Matrix3, Matrix4, Mesh, Quaternion, SphereGeometry,Vector3,
+  TorusGeometry, Matrix3, Matrix4, Mesh, Quaternion, SphereGeometry,OctahedronGeometry,Vector3,
 } from 'three';
 import type {ColorRepresentation,Material,Object3D} from 'three';
 
@@ -8,7 +8,8 @@ export type V=[number,number,number];
 export type Paint=ColorRepresentation;
 const box=new BoxGeometry();
 const cylinder=new Map<string,CylinderGeometry>();
-const ball=new SphereGeometry(1,10,7);
+const ball=new SphereGeometry(1,8,5);
+const dot=new OctahedronGeometry(1);
 import {paint} from './materials.ts';
 const up=new Vector3(0,1,0);
 export const vec=(v:V)=>new Vector3(...v);
@@ -43,20 +44,23 @@ export class Shapes {
   box(p:V,size:V,color:Paint,rot:V=[0,0,0]) {
     return this.add(box,p,size,color,rot);
   }
-  cylinder(p:V,r:number,h:number,color:Paint,segments=12,top=r,rot:V|Quaternion=[0,0,0]) {
+  cylinder(p:V,r:number,h:number,color:Paint,segments=12,top=r,rot:V|Quaternion=[0,0,0],open=false) {
     const ratio=+(top/r).toFixed(3);
-    const key=segments+'/'+ratio;
-    if(!cylinder.has(key))cylinder.set(key,new CylinderGeometry(ratio,1,1,segments));
+    const key=segments+'/'+ratio+'/'+open;
+    if(!cylinder.has(key))cylinder.set(key,new CylinderGeometry(ratio,1,1,segments,1,open));
     return this.add(cylinder.get(key)!,p,[r,h,r],color,rot);
   }
   oval(p:V,size:V,color:Paint,rot:V=[0,0,0]) {
     return this.add(ball,p,size,color,rot);
   }
+  spot(p:V,size:V,color:Paint) {
+    return this.add(dot,p,size,color,[0,0,0]);
+  }
   rod(a:V,b:V,r:number,color:Paint,n=7,top=r) {
     const d=vec(b).sub(vec(a));
     if(d.lengthSq()<1e-8)return this;
     return this.cylinder([(a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2],r,d.length(),color,
-      n,top,new Quaternion().setFromUnitVectors(up,d.normalize()));
+      n,top,new Quaternion().setFromUnitVectors(up,d.normalize()),r<.08);
   }
   ring(p:V,r:number,width:number,color:Paint,rot:V=[0,0,0],n=20) {
     const geometry=new TorusGeometry(r,width,6,n);
