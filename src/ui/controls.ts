@@ -37,7 +37,7 @@ export function controls(world:World,rig:CameraRig,harbour:Harbour,sound:Soundsc
   function unlock(){if(locked())document.exitPointerLock()}
   function resize(){
     release();
-    rig.resize(innerWidth/innerHeight);
+    rig.resize(harbour.fixedBuffer?16/9:innerWidth/innerHeight);
     harbour.resize(innerWidth,innerHeight);
   }
   function notify(message:string,duration=3.8){
@@ -50,6 +50,7 @@ export function controls(world:World,rig:CameraRig,harbour:Harbour,sound:Soundsc
     release();
     expires=0;
     rig.request(mode,frame,target);
+    el('app').dataset.view=mode;
     for(const b of modes)b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
     write(el('status'),mode==='inspect'?'Inspecting '+target:mode==='map'?'Harbour map':'Walking');
   }
@@ -136,7 +137,7 @@ export function controls(world:World,rig:CameraRig,harbour:Harbour,sound:Soundsc
     release();unlock();clock.rebase();sound.setHidden(document.hidden);
   });
   window.addEventListener('keydown',e=>{
-    if(isMenu()||e.metaKey||e.ctrlKey||e.altKey)return;
+    if(harbour.fixedBuffer||isMenu()||e.metaKey||e.ctrlKey||e.altKey)return;
     const code=e.code;
     if(code.startsWith('Arrow') || ['KeyW','KeyS','KeyA','KeyD','Equal','Minus'].includes(code))e.preventDefault();
     if(e.repeat)return;
@@ -216,9 +217,9 @@ export function controls(world:World,rig:CameraRig,harbour:Harbour,sound:Soundsc
     return {forward:walking?z:0,right:walking?x:0,yaw:walking?-right:0,pitch:walking?up:0,run:!!(down('ShiftLeft')||down('ShiftRight'))};
   }
 
-  function place(b:HTMLElement,v:Vector3,y=-100) {
+  function place(b:HTMLElement,v:Vector3,y=-100,offset=0) {
     v.project(rig.camera);
-    const x=(v.x+1)*innerWidth/2,top=(1-v.y)*innerHeight/2;
+    const x=(v.x+1)*innerWidth/2+offset,top=(1-v.y)*innerHeight/2;
     const ok=v.z<1&&v.z>-1&&x>30&&x<innerWidth-30&&top>54&&top<innerHeight-42;
     visible(b,ok);
     if(ok)b.style.transform='translate('+Math.round(x)+'px,'+Math.round(top)+'px) translate(-50%,'+y+'%)';
@@ -230,14 +231,14 @@ export function controls(world:World,rig:CameraRig,harbour:Harbour,sound:Soundsc
     const {mode,target,progress}=rig.state;
     const walk=mode==='walk',map=mode==='map',settled=progress>.965;
     const near=world.inReach;
-    const dist=Math.ceil(distance(f.player,SWITCH));
+    const dist=Math.round(distance(f.player,SWITCH));
     const free=f.state==='Cruising';
     const direction=el('direction');
     const area=walk?inBlock(f.player,market)?'Fish market':f.player.z>10?'Market lane':'Pier 03':map?'Harbour map':'Inspection';
     write(el('locale'),area+' · Konkan Coast');
     visible(el('pad'),walk&&touch.checked);
     visible(el('zoom'),!walk);
-    visible(el('selection'),!walk);
+    visible(el('selection'),!walk&&settled);
     const canCall=settled&&walk&&near&&free;
     visible(action,canCall);
     if(canCall && !lastAction) {
@@ -246,7 +247,7 @@ export function controls(world:World,rig:CameraRig,harbour:Harbour,sound:Soundsc
       write(el('status'),'Call box in reach. Press E to call F-07.');
     }else if(!canCall) lastAction='';
     const showMarker=settled&&(map||(walk&&!near&&free));
-    const onScreen=showMarker&&place(marker,project.set(SWITCH.x,3.18,SWITCH.z));
+    const onScreen=showMarker&&place(marker,project.set(SWITCH.x,map?1:4.29,SWITCH.z),map?-50:-100,map?-74:0);
     if(!showMarker)visible(marker,false);
     if(onScreen)write(marker.querySelector<HTMLElement>('.tag')!,map?'Call box':'Call box · '+dist+' m');
     if(walk&&settled&&free&&!near&&!onScreen) {
@@ -258,17 +259,24 @@ export function controls(world:World,rig:CameraRig,harbour:Harbour,sound:Soundsc
     for(const label of labels) {
       const id=label.dataset.target as Target;
       if(map&&settled){
-        place(label,targetPosition(id,f));
+        if(id==='Signal')place(label,targetPosition(id,f),-50,72);
+        else if(id==='Lighthouse')place(label,targetPosition(id,f),-50,82);
+        else place(label,targetPosition(id,f).add(project.set(0,0,-1.37)));
         label.setAttribute('aria-pressed',String(id===target));
         write(label.querySelector<HTMLElement>('.tag')!,id==='F-07'?id+' · '+f.state:id);
       }else visible(label,false);
     }
-    if(map&&settled)place(el('you'),project.set(f.player.x,2,f.player.z),-27);else visible(el('you'),false);
+    visible(el('chart-info'),map&&settled);
+    if(map&&settled){
+      place(el('you'),project.set(f.player.x,2,f.player.z),-24);
+      const len=5/(rig.camera.position.y*1.014*Math.tan(rig.camera.fov*Math.PI/360))*innerHeight;
+      el('scale').style.width=len+'px';
+    }else visible(el('you'),false);
     if(!walk) {
       const text=target==='F-07'?target+' · '+f.state:target;
       if(subject.dataset.current!==text+mode){
         subject.dataset.current=text+mode;
-        subject.innerHTML=text+(map?' <span>Inspect ↗</span>':'');
+        subject.innerHTML=text+(map?' <span>Inspect</span>':'');
         subject.setAttribute('aria-label',map?'Inspect '+target:'Next landmark. Viewing '+target);
       }
     }
@@ -278,7 +286,7 @@ export function controls(world:World,rig:CameraRig,harbour:Harbour,sound:Soundsc
     else if(walk&&!near&&!hasMoved&&!touch.checked&&f.time<22)message='WASD to move · Drag to look';
     else if(map)message='Select a marker · Drag to pan';
     else if(!walk)message='Drag to orbit · Scroll to zoom';
-    write(hint,message);
+    write(hint,settled?message:'');
     visible(el('diagnostics'),debug.checked);
     if(debug.checked){
       const {calls,triangles}=harbour.renderer.info.render;
@@ -292,5 +300,8 @@ export function controls(world:World,rig:CameraRig,harbour:Harbour,sound:Soundsc
     }
   }
   resize();
-  return {display,read,change,release,notify,resize};
+  return {display,read,change,release,notify,resize,restart(){
+    release();hasMoved=false;lastAction='';expires=0;frame=world.render();
+    change('walk','F-07');
+  }};
 }

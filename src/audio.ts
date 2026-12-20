@@ -74,6 +74,11 @@ export class Soundscape {
   volume=.62;
   bells=0;
 
+  restart(){
+    this.seen=this.bells=0;
+    this.setHidden(true);
+    this.setHidden(false);
+  }
   get nodeCount(){return this.graph?.nodes??0}
   get status(){return this.graph?.context.state??'silent'}
 

@@ -10,7 +10,7 @@
 <!--styles-->
 </head>
 <body>
-<main id="app">
+<main id="app" data-view="walk">
   <canvas id="world" tabindex="0" aria-label="3D harbour. Move with W A S D, look with arrow keys or drag. Press H for controls."></canvas>
   <div id="shade"></div>
   <header>
@@ -33,6 +33,15 @@
     <button class="marker" data-target="Signal" hidden><span class="tag">Signal</span><span class="pin" data-icon="signal"></span></button>
     <button class="marker" data-target="Lighthouse" hidden><span class="tag">Lighthouse</span><span class="pin" data-icon="lighthouse"></span></button>
     <div id="you" hidden><span></span>You</div>
+  </div>
+  <div id="chart-info" hidden>
+    <div id="compass" aria-label="North is up">N<svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="28" cy="28" r="23" stroke="currentColor" stroke-width=".8"/>
+      <circle cx="28" cy="28" r="20" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1 4.23"/>
+      <path d="M28 7l7 30-7-6-7 6z" fill="#ffcc7c"/><path d="M28 7v24l-7 6z" fill="#fcf1d8"/>
+      <path d="M28 0v5M28 51v5M0 28h7M49 28h7" stroke="currentColor"/>
+    </svg></div>
+    <span id="scale">10 m</span>
   </div>
   <div id="reticle" hidden></div>
   <div id="direction" hidden></div>

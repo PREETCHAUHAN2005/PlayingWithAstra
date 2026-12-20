@@ -101,3 +101,40 @@ dd{margin:0}
 @media(max-width:359px){.brand>svg{display:none}#tools{gap:3px}nav button{padding:0 7px}}
 @media(max-height:500px){:root{--edge:10px}#hint{display:none}#guidance{bottom:72px}nav button{height:36px}.brand>svg{width:33px}h1{font-size:23px}.round{width:35px;height:35px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#app[data-view=map] #guidance{left:var(--edge);align-items:flex-start;bottom:var(--edge);transform:none;gap:6px}
+#app[data-view=map] #hint{font-size:12px;padding:6px 10px}
+#app[data-view=map] .marker:not([data-target=F-07]){flex-direction:row-reverse;gap:0}
+#app[data-view=map] #switch{flex-direction:row}
+#app[data-view=map] .marker:not([data-target=F-07]) .pin{margin-right:-5px;z-index:1;width:31px;height:31px}
+#app[data-view=map] #switch .pin{margin-left:-5px;margin-right:0}
+#app[data-view=map] .marker:not([data-target=F-07]) .tag{padding:7px 12px}
+#app[data-view=map] .marker:not([data-target=F-07]) .pin:after{border:0;border-bottom:1px solid var(--ivory);width:29px;height:0;right:100%;bottom:50%}
+#app[data-view=map] #switch .pin:after{left:100%;border-color:var(--gold)}
+#app[data-view=map] [data-target=F-07] .pin{width:30px;height:30px}
+#app[data-view=map] [data-target=F-07]{z-index:2}
+#you{pointer-events:none;z-index:1}
+#compass,#scale{position:absolute;color:#fff2ce;font-size:11px;font-weight:bold;letter-spacing:1px;text-shadow:0 1px 6px #07121b;pointer-events:none;text-align:center}
+#compass{right:var(--edge);top:calc(var(--edge) + 80px)}
+#compass svg{width:55px;height:55px;filter:drop-shadow(0 1px 4px #031521cc)}
+#scale{top:calc(var(--edge) + 86px);left:var(--edge);height:10px;line-height:0;padding-bottom:11px;border:solid currentColor;border-width:0 1px 2px;white-space:nowrap}
+@media(max-width:1010px){
+  #app[data-view=map] #guidance{bottom:calc(var(--edge) + 67px)}
+}
+@media(max-width:700px){
+  #app[data-view=map] #guidance{left:50%;transform:translateX(-50%);align-items:center}
+  #app[data-view=map] #hint{display:none}
+  #compass{top:65px}#scale{top:83px}
+  #compass svg{width:41px;height:41px}
+}
+#bench-panel{border-top:1px solid #ffffff24;margin-top:16px;padding-top:11px;font-size:13px}
+#bench-panel h3{margin:0;color:var(--ivory);font:normal 21px Georgia,serif}
+#bench-panel p{margin:7px 0}
+#bench-panel label{border-top:none;min-height:30px}
+#refresh{width:82px;border:1px solid var(--line);border-radius:5px;background:#122f40;padding:4px}
+.benchmark #world{object-fit:contain;pointer-events:none}
+.benchmark #diagnostics{display:none}
+#bench-progress{white-space:nowrap}
+@media(min-width:921px){
+  #app[data-view=inspect] #guidance{left:var(--edge);align-items:flex-start;bottom:var(--edge);transform:none;gap:6px}
+  #app[data-view=inspect] #hint{font-size:12px;padding:6px 10px}
+}

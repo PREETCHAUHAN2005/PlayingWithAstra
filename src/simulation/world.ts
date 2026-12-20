@@ -30,6 +30,19 @@ export class World {
     this.to=.65+.35*this.random();
   }
 
+  // Explicit restart only for a user-requested repeatable benchmark.
+  // Object identity, the renderer, scheduler and audio graph persist.
+  restart(){
+    this.tick=this.windStart=0;
+    this.windEnd=225;
+    this.random=randomStream(this.seed);
+    this.gust=this.oldGust=this.from=.22;
+    this.to=.65+.35*this.random();
+    Object.assign(this.player,START);
+    Object.assign(this.oldPlayer,START);
+    this.ferry.restart();
+    this.oldShip=this.ferry.pose;
+  }
   get inReach() { return distance(this.player,SWITCH)<=RANGE }
   call() {return this.inReach && this.ferry.call(this.tick)}
   look(yaw:number,pitch:number) {

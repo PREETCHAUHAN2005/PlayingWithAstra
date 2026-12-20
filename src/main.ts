@@ -1,3 +1,4 @@
+import {benchmarkPanel} from './ui/benchmark-panel.ts';
 import {Soundscape} from './audio.ts';
 import {CameraRig} from './camera.ts';
 import {Harbour} from './render/scene.ts';
@@ -13,9 +14,10 @@ function boot(){
   const harbour=new Harbour(canvas);
   const sound=new Soundscape();
   const ui=controls(world,rig,harbour,sound,clock);
+  const benchmark=benchmarkPanel(world,clock,rig,harbour,sound,ui);
   let lastTime=0;
   const step=()=>{
-    world.step(ui.read());
+    world.step(benchmark.input());
     const event=world.ferry.lastEvent;
     if(event && event.tick===world.tick && event.type==='Docked'){
       sound.arrival(event.id);
@@ -24,24 +26,27 @@ function boot(){
   };
   function animate(ms:number){
     if(!document.hidden) {
+      benchmark.before(ms);
       const alpha=clock.frame(ms,step);
       const f=world.render(alpha);
       rig.update(f,Math.max(0,Math.min(DT*12,f.time-lastTime)));
       lastTime=f.time;
-      harbour.draw(f,rig.camera);
+      harbour.draw(f,rig.camera,rig.reduceMotion,rig.chart);
       sound.update(f,rig.camera);
       ui.display(f);
+      benchmark.after(ms);
     }
     requestAnimationFrame(animate);
   }
   if(location.hash==='#test') {
     Object.assign(window,{ferryTest:{
+      isolateCost:(layer:string)=>harbour.isolateCost(layer),
       snapshot:()=>({...world.snapshot(),mode:rig.state.mode,target:rig.state.target,progress:rig.state.progress,
         camera:rig.camera.matrixWorld.toArray(),fov:rig.camera.fov,near:world.inReach,
         sounds:{enabled:sound.enabled,state:sound.status,nodes:sound.nodeCount,bells:sound.bells},
         memory:{...harbour.renderer.info.memory},programs:harbour.renderer.info.programs?.length,
         calls:harbour.renderer.info.render.calls,triangles:harbour.renderer.info.render.triangles,
-        background:clock.background,dropped:clock.dropped}),
+        benchmark:benchmark.status(),background:clock.background,dropped:clock.dropped}),
     }});
   }
   requestAnimationFrame(animate);

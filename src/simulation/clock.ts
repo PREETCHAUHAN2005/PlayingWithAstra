@@ -12,6 +12,11 @@ export class FixedClock {
   interval = 0;
   private suspendedAt: number | undefined;
 
+  restart(){
+    this.last=this.suspendedAt=undefined;
+    this.fraction=this.background=this.interval=this.dropped=0;
+  }
+
   rebase() {
     this.suspendedAt ??= this.last;
     this.last = undefined;

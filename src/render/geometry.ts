@@ -1,6 +1,6 @@
 import {
   BoxGeometry, BufferGeometry, Color, CylinderGeometry, Euler, Float32BufferAttribute,
-  Matrix3, Matrix4, Mesh, MeshLambertMaterial, Quaternion, SphereGeometry,Vector3,
+  TorusGeometry, Matrix3, Matrix4, Mesh, Quaternion, SphereGeometry,Vector3,
 } from 'three';
 import type {ColorRepresentation,Material,Object3D} from 'three';
 
@@ -9,7 +9,7 @@ export type Paint=ColorRepresentation;
 const box=new BoxGeometry();
 const cylinder=new Map<string,CylinderGeometry>();
 const ball=new SphereGeometry(1,10,7);
-const paint=new MeshLambertMaterial({vertexColors:true});
+import {paint} from './materials.ts';
 const up=new Vector3(0,1,0);
 export const vec=(v:V)=>new Vector3(...v);
 
@@ -58,9 +58,26 @@ export class Shapes {
     return this.cylinder([(a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2],r,d.length(),color,
       n,top,new Quaternion().setFromUnitVectors(up,d.normalize()));
   }
+  ring(p:V,r:number,width:number,color:Paint,rot:V=[0,0,0],n=20) {
+    const geometry=new TorusGeometry(r,width,6,n);
+    this.add(geometry,p,[1,1,1],color,rot);
+    geometry.dispose();
+    return this;
+  }
+  wire(a:V,b:V,sag:number,r:number,color:Paint,n=12) {
+    let p=a;
+    for(let i=1;i<=n;i++){
+      const t=i/n,q:V=[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t-4*sag*t*(1-t),a[2]+(b[2]-a[2])*t];
+      this.rod(p,q,r,color,5);
+      p=q;
+    }
+    return this;
+  }
   quad(a:V,b:V,c:V,d:V,color:Paint,both=false) {
     const i=this.positions.length/3;
     const n=vec(b).sub(vec(a)).cross(vec(c).sub(vec(a))).normalize(),col=new Color(color);
+    if(n.lengthSq()<.5)n.copy(vec(c).sub(vec(a))).cross(vec(d).sub(vec(a))).normalize();
+    if(n.lengthSq()<.5)return this;
     this.positions.push(...a,...b,...c,...d);
     for(let j=0;j<4;j++){
       this.normals.push(n.x,n.y,n.z);

@@ -16,7 +16,9 @@ const TIE_UP_TICKS = 240;
 // western turn. Both berth diversions meet the circuit with the same tangent.
 export function route(station:number,offset=0,slope=0) {
   const s = mod(station,LAP);
-  if(s<LINE) return {x:WEST+s,z:NEAR+offset,heading:-Math.atan(slope)};
+  // Stern and bow thrusters let the boat crab sideways beside the berth.
+  // Limit yaw so the ends and fenders stay clear of the pier.
+  if(s<LINE) return {x:WEST+s,z:NEAR+offset,heading:-Math.atan(slope*.44)};
   if(s<LINE+ARC) {
     const a=(s-LINE)/RADIUS;
     return {x:EAST+RADIUS*Math.sin(a),z:NEAR-RADIUS+RADIUS*Math.cos(a),heading:a};
@@ -38,7 +40,9 @@ interface Journey {start:number; length:number; elapsed:number; duration:number;
 // duration satisfies the distance constraint even for a call just past cutoff.
 function plan(start:number,length:number,from:number,to:number):Journey {
   const cruise = Math.min(6.35,Math.max(1.95,length*.165));
-  const up = to > 0 ? 2.7 : 3.25, down=to > 0 ? 3.1 : 4.55;
+  const rise = to > 0 ? 2.7 : 3.25, fall=to > 0 ? 3.1 : 4.55;
+  const scale=Math.min(1,1.94*length/((from+cruise)*rise+(to+cruise)*fall));
+  const up=rise*scale,down=fall*scale;
   const ramps = .5*((from+cruise)*up+(to+cruise)*down);
   const duration = up+down+(length-ramps)/cruise;
   return {start,length,elapsed:0,duration,from,to,cruise,up,down};
@@ -66,6 +70,15 @@ export class Ferry {
   lastEvent?:HarbourEvent;
   private trip?:Journey;
   private tied = 0;
+
+  restart(){
+    this.station=-5.65-WEST;
+    this.pose={...route(this.station),speed:.86};
+    this.state='Cruising';
+    this.trip=undefined;
+    this.tied=this.eventId=this.arrivals=0;
+    this.lastEvent=undefined;
+  }
 
   private emit(type:Service,tick:number) {
     this.state=type;

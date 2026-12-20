@@ -4,11 +4,11 @@ export interface Point {x:number; z:number}
 export interface Player extends Point {yaw:number; pitch:number}
 export interface Controls {forward:number; right:number; yaw:number; pitch:number; run:boolean}
 export const neutral = ():Controls => ({forward:0,right:0,yaw:0,pitch:0,run:false});
-export const START: Player = {x:0, z:7.8, yaw:.105, pitch:-.118};
+export const START: Player = {x:0, z:7.8, yaw:.105, pitch:-.084};
 export const SWITCH = {x:3.35,z:1.28};
-export const SIGNAL = {x:11.9,z:-4.1};
-export const LIGHTHOUSE = {x:28,z:-46};
-export const BERTH = {x:7.6,z:-7.05};
+export const SIGNAL = {x:3.65,z:-3.81};
+export const LIGHTHOUSE = {x:12.7,z:-46};
+export const BERTH = {x:7.6,z:-7.18};
 export const RANGE = 2.35;
 export const distance = (p:Point,q:Point) => Math.hypot(q.x-p.x,q.z-p.z);
 export const floor = (z:number) => .98 + .66 * clamp((z-2.4)/2.4,0,1);
@@ -30,8 +30,8 @@ export const tables: Block[] = [
 ];
 export const posts = [-16.35,-11.8,-7.25,-2.8].flatMap(x=>[4.66,12.31].map(z=>({x,z})));
 export const moorings = [
-  {x:3,z:4.85},{x:-2.7,z:.49},{x:-10.3,z:.49},{x:-17,z:.49},
-  {x:3.72,z:-4.22},{x:8.75,z:-4.22},{x:15.1,z:.48},{x:19,z:.48}
+  {x:2.61,z:4.16},{x:-4.85,z:.49},{x:-10.3,z:.49},{x:-17,z:.49},
+  {x:6.37,z:-4.22},{x:11.97,z:-4.22},{x:15.1,z:.48},{x:19,z:.48}
 ];
 export const lamps = [{x:-6.4,z:1.1},{x:6.4,z:2.1},{x:15.7,z:5.5},{x:-14.9,z:2.05},{x:4.3,z:16.3}];
 export const obstacles = [
