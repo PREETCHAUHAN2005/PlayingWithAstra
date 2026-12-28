@@ -1,0 +1,130 @@
+{
+  "log": {
+    "requests": [],
+    "errors": [],
+    "warnings": [],
+    "version": "159.0.4402.78",
+    "initialNetwork": {
+      "startOnline": false,
+      "onlineEvents": 0,
+      "online": false
+    },
+    "finalNetwork": {
+      "startOnline": false,
+      "onlineEvents": 0,
+      "online": false
+    }
+  },
+  "environment": {
+    "netGuard": {
+      "startOnline": false,
+      "onlineEvents": 0
+    },
+    "online": false,
+    "visibility": "visible",
+    "protocol": "file:",
+    "hash": "#test",
+    "buffer": [
+      960,
+      540
+    ],
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "reduced": false
+  },
+  "inputs": [
+    {
+      "event": "start",
+      "tick": 120,
+      "id": 0,
+      "state": "Cruising",
+      "hidden": false
+    },
+    {
+      "event": "E",
+      "tick": 120,
+      "id": 1,
+      "state": "Called",
+      "hidden": true
+    },
+    {
+      "event": "programmatic button click",
+      "tick": 120,
+      "id": 1,
+      "state": "Called",
+      "hidden": true
+    },
+    {
+      "event": "released E",
+      "tick": 240,
+      "id": 1,
+      "state": "Called",
+      "hidden": true
+    }
+  ],
+  "repeats": 39,
+  "events": [
+    {
+      "id": 1,
+      "type": "Called",
+      "tick": 120
+    },
+    {
+      "id": 2,
+      "type": "Docked",
+      "tick": 666
+    },
+    {
+      "id": 3,
+      "type": "Departing",
+      "tick": 906
+    },
+    {
+      "id": 4,
+      "type": "Cruising",
+      "tick": 1338
+    }
+  ],
+  "peaks": [
+    {
+      "time": 0.008,
+      "tick": 666,
+      "event": 2
+    },
+    {
+      "time": 0.008,
+      "tick": 666,
+      "event": 2
+    },
+    {
+      "time": 0.008,
+      "tick": 666,
+      "event": 2
+    },
+    {
+      "time": 0.008,
+      "tick": 666,
+      "event": 2
+    },
+    {
+      "time": 0.008,
+      "tick": 666,
+      "event": 2
+    },
+    {
+      "time": 0.008,
+      "tick": 666,
+      "event": 2
+    },
+    {
+      "time": 0.008,
+      "tick": 666,
+      "event": 2
+    }
+  ],
+  "sounds": {
+    "enabled": true,
+    "state": "running",
+    "nodes": 43,
+    "bells": 1
+  }
+}
