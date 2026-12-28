@@ -1,0 +1,489 @@
+{
+  "requests": [],
+  "errors": [],
+  "contexts": [
+    "realtime"
+  ],
+  "events": [
+    {
+      "type": "keydown",
+      "now": 5500.5,
+      "visible": "visible",
+      "focus": true,
+      "element": "world",
+      "outline": "solid",
+      "keyboard": true,
+      "online": false,
+      "tick": 270,
+      "background": 0.33279999999999993,
+      "dropped": 0.11666666666666667,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "service": "Cruising",
+      "target": "F-07",
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "master": 0,
+      "partial": 0,
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "now": 7498,
+      "visible": "visible",
+      "focus": true,
+      "element": "world",
+      "outline": "solid",
+      "keyboard": true,
+      "online": false,
+      "tick": 390,
+      "background": 0.33279999999999993,
+      "dropped": 0.11666666666666667,
+      "player": {
+        "x": 1.4037523291793932,
+        "z": 2.049115555938139,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "service": "Cruising",
+      "target": "F-07",
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "master": 0.6200000047683716,
+      "partial": 0,
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "now": 33289.299999952316,
+      "visible": "visible",
+      "focus": true,
+      "element": "world",
+      "outline": "solid",
+      "keyboard": true,
+      "online": false,
+      "tick": 1938,
+      "background": 0.33279999999999993,
+      "dropped": 0.11666666666666667,
+      "player": {
+        "x": 1.4037523291793932,
+        "z": 2.049115555938139,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "service": "Docked",
+      "target": "F-07",
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "master": 0.6200000047683716,
+      "partial": 0.27972543239593506,
+      "trusted": true
+    },
+    {
+      "type": "blur",
+      "now": 33485.5,
+      "visible": "visible",
+      "focus": false,
+      "element": "world",
+      "outline": "none",
+      "keyboard": false,
+      "online": false,
+      "tick": 1950,
+      "background": 0.33279999999999993,
+      "dropped": 0.11666666666666667,
+      "player": {
+        "x": 1.3366757411289083,
+        "z": 1.4126403157791008,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "service": "Docked",
+      "target": "F-07",
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "master": 0.6200000047683716,
+      "partial": 0.1674657016992569,
+      "trusted": true
+    },
+    {
+      "type": "visibilitychange",
+      "now": 33522.799999952316,
+      "visible": "hidden",
+      "focus": false,
+      "element": "world",
+      "outline": "none",
+      "keyboard": false,
+      "online": false,
+      "tick": 1950,
+      "background": 0.33279999999999993,
+      "dropped": 0.11666666666666667,
+      "player": {
+        "x": 1.3366757411289083,
+        "z": 1.4126403157791008,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "service": "Docked",
+      "target": "F-07",
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "master": 0.6200000047683716,
+      "partial": 0.1387825459241867,
+      "trusted": true
+    },
+    {
+      "type": "visibilitychange",
+      "now": 38815.199999928474,
+      "visible": "visible",
+      "focus": false,
+      "element": "world",
+      "outline": "none",
+      "keyboard": false,
+      "online": false,
+      "tick": 1950,
+      "background": 0.33279999999999993,
+      "dropped": 0.11666666666666667,
+      "player": {
+        "x": 1.3366757411289083,
+        "z": 1.4126403157791008,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "service": "Docked",
+      "target": "F-07",
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "master": 0,
+      "partial": 0,
+      "trusted": true
+    },
+    {
+      "type": "first rAF on return",
+      "now": 38818,
+      "visible": "visible",
+      "focus": false,
+      "element": "world",
+      "outline": "none",
+      "keyboard": false,
+      "online": false,
+      "tick": 1950,
+      "background": 5.660700000000001,
+      "dropped": 0.11666666666666667,
+      "player": {
+        "x": 1.3366757411289083,
+        "z": 1.4126403157791008,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "service": "Docked",
+      "target": "F-07",
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "master": 0.237848162651062,
+      "partial": 0
+    },
+    {
+      "type": "focus",
+      "now": 38819,
+      "visible": "visible",
+      "focus": true,
+      "element": "world",
+      "outline": "none",
+      "keyboard": false,
+      "online": false,
+      "tick": 1950,
+      "background": 5.660700000000001,
+      "dropped": 0.11666666666666667,
+      "player": {
+        "x": 1.3366757411289083,
+        "z": 1.4126403157791008,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "service": "Docked",
+      "target": "F-07",
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "master": 0.237848162651062,
+      "partial": 0,
+      "trusted": true
+    }
+  ],
+  "version": "Edg/159.0.4402.78",
+  "before": {
+    "type": "initial focus",
+    "now": 1871.6999999284744,
+    "visible": "visible",
+    "focus": true,
+    "element": "world",
+    "outline": "solid",
+    "keyboard": true,
+    "online": false,
+    "tick": 52,
+    "background": 0.33279999999999993,
+    "dropped": 0.11666666666666667,
+    "player": {
+      "x": 0,
+      "z": 7.8,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "service": "Cruising",
+    "target": "F-07",
+    "sounds": {
+      "enabled": false,
+      "state": "silent",
+      "nodes": 0,
+      "bells": 0
+    },
+    "partial": null
+  },
+  "beforeW": {
+    "type": "before hold",
+    "now": 33285.299999952316,
+    "visible": "visible",
+    "focus": true,
+    "element": "world",
+    "outline": "solid",
+    "keyboard": true,
+    "online": false,
+    "tick": 1938,
+    "background": 0.33279999999999993,
+    "dropped": 0.11666666666666667,
+    "player": {
+      "x": 1.4037523291793932,
+      "z": 2.049115555938139,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "service": "Docked",
+    "target": "F-07",
+    "sounds": {
+      "enabled": true,
+      "state": "running",
+      "nodes": 43,
+      "bells": 1
+    },
+    "master": 0.6200000047683716,
+    "partial": 0.2879283130168915
+  },
+  "held": {
+    "type": "holding W",
+    "now": 33473.299999952316,
+    "visible": "visible",
+    "focus": true,
+    "element": "world",
+    "outline": "solid",
+    "keyboard": true,
+    "online": false,
+    "tick": 1949,
+    "background": 0.33279999999999993,
+    "dropped": 0.11666666666666667,
+    "player": {
+      "x": 1.342265456799782,
+      "z": 1.4656799191256873,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "service": "Docked",
+    "target": "F-07",
+    "sounds": {
+      "enabled": true,
+      "state": "running",
+      "nodes": 43,
+      "bells": 1
+    },
+    "master": 0.6200000047683716,
+    "partial": 0.1723765879869461
+  },
+  "hidden": {
+    "type": "background",
+    "now": 33738.5,
+    "visible": "hidden",
+    "focus": false,
+    "element": "world",
+    "outline": "none",
+    "keyboard": false,
+    "online": false,
+    "tick": 1950,
+    "background": 0.33279999999999993,
+    "dropped": 0.11666666666666667,
+    "player": {
+      "x": 1.3366757411289083,
+      "z": 1.4126403157791008,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "service": "Docked",
+    "target": "F-07",
+    "sounds": {
+      "enabled": true,
+      "state": "running",
+      "nodes": 43,
+      "bells": 1
+    },
+    "master": 0.00010059955820906907,
+    "partial": 0
+  },
+  "released": [
+    {
+      "code": "KeyW",
+      "trusted": true,
+      "focused": true,
+      "at": 33846.10000002384
+    }
+  ],
+  "endHidden": {
+    "type": "end of wait",
+    "now": 38802.699999928474,
+    "visible": "hidden",
+    "focus": false,
+    "element": "world",
+    "outline": "none",
+    "keyboard": false,
+    "online": false,
+    "tick": 1950,
+    "background": 0.33279999999999993,
+    "dropped": 0.11666666666666667,
+    "player": {
+      "x": 1.3366757411289083,
+      "z": 1.4126403157791008,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "service": "Docked",
+    "target": "F-07",
+    "sounds": {
+      "enabled": true,
+      "state": "running",
+      "nodes": 43,
+      "bells": 1
+    },
+    "master": 0,
+    "partial": 0
+  },
+  "return": {
+    "type": "back",
+    "now": 38934.89999997616,
+    "visible": "visible",
+    "focus": true,
+    "element": "world",
+    "outline": "solid",
+    "keyboard": true,
+    "online": false,
+    "tick": 1957,
+    "background": 5.660700000000001,
+    "dropped": 0.11666666666666667,
+    "player": {
+      "x": 1.3366757411289083,
+      "z": 1.4126403157791008,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "service": "Docked",
+    "target": "F-07",
+    "sounds": {
+      "enabled": true,
+      "state": "running",
+      "nodes": 43,
+      "bells": 1
+    },
+    "master": 0.6173456907272339,
+    "partial": 0
+  },
+  "idle": {
+    "type": "idle",
+    "now": 39888.299999952316,
+    "visible": "visible",
+    "focus": true,
+    "element": "world",
+    "outline": "solid",
+    "keyboard": true,
+    "online": false,
+    "tick": 2015,
+    "background": 5.660700000000001,
+    "dropped": 0.11666666666666667,
+    "player": {
+      "x": 1.3366757411289083,
+      "z": 1.4126403157791008,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "service": "Docked",
+    "target": "F-07",
+    "sounds": {
+      "enabled": true,
+      "state": "running",
+      "nodes": 43,
+      "bells": 1
+    },
+    "master": 0.6200000047683716,
+    "partial": 0
+  },
+  "after": {
+    "type": "input after return",
+    "now": 40123.09999990463,
+    "visible": "visible",
+    "focus": true,
+    "element": "world",
+    "outline": "solid",
+    "keyboard": true,
+    "online": false,
+    "tick": 2029,
+    "background": 5.660700000000001,
+    "dropped": 0.11666666666666667,
+    "player": {
+      "x": 1.3366757411289083,
+      "z": 1.4126403157791008,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "service": "Docked",
+    "target": "F-07",
+    "sounds": {
+      "enabled": true,
+      "state": "running",
+      "nodes": 43,
+      "bells": 1
+    },
+    "master": 0.6200000047683716,
+    "partial": 0
+  },
+  "mode": "map"
+}

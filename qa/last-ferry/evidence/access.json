@@ -1,0 +1,308 @@
+{
+  "log": {
+    "requests": [],
+    "errors": [],
+    "warnings": [
+      "Blocked pointer lock on an element because the element's frame is sandboxed and the 'allow-pointer-lock' permission is not set."
+    ],
+    "version": "159.0.4402.78"
+  },
+  "denied": {
+    "element": "world",
+    "focusVisible": false,
+    "outline": "none",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 118,
+    "player": {
+      "x": 0,
+      "z": 7.8,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "walk",
+    "state": "Cruising",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": "Drag to look · Pointer capture unavailable",
+    "events": [
+      [
+        "pointerlockerror",
+        true
+      ]
+    ]
+  },
+  "drag": {
+    "element": "world",
+    "focusVisible": false,
+    "outline": "none",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 154,
+    "player": {
+      "x": 0,
+      "z": 7.8,
+      "yaw": -0.24060000000000004,
+      "pitch": -0.19560000000000002
+    },
+    "mode": "walk",
+    "state": "Cruising",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": "Drag to look · Pointer capture unavailable"
+  },
+  "keys": {
+    "element": "world",
+    "focusVisible": true,
+    "outline": "solid",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 169,
+    "player": {
+      "x": 0,
+      "z": 7.8,
+      "yaw": 0.1450666666666667,
+      "pitch": -0.19560000000000002
+    },
+    "mode": "walk",
+    "state": "Cruising",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": "Drag to look · Pointer capture unavailable"
+  },
+  "environment": {
+    "online": false,
+    "visibility": "visible",
+    "protocol": "file:",
+    "hash": "#test",
+    "buffer": [
+      1366,
+      768
+    ],
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "reduced": false
+  },
+  "focusInitial": {
+    "element": "world",
+    "focusVisible": true,
+    "outline": "solid",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 122,
+    "player": {
+      "x": 0,
+      "z": 7.8,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "walk",
+    "state": "Cruising",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": "WASD to move · Drag to look"
+  },
+  "callKeyboard": {
+    "element": "action",
+    "focusVisible": true,
+    "outline": "solid",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 250,
+    "player": {
+      "x": 1.6553725942694753,
+      "z": 2.2777288517358483,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "walk",
+    "state": "Cruising",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": ""
+  },
+  "afterCall": {
+    "element": "BODY",
+    "focusVisible": false,
+    "outline": "none",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 272,
+    "player": {
+      "x": 1.6553725942694753,
+      "z": 2.2777288517358483,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "walk",
+    "state": "Called",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": "Called · F-07 is on the way"
+  },
+  "tabAfterCall": {
+    "element": "map",
+    "focusVisible": true,
+    "outline": "solid",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 279,
+    "player": {
+      "x": 1.6553725942694753,
+      "z": 2.2777288517358483,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "walk",
+    "state": "Called",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": "Called · F-07 is on the way"
+  },
+  "marker": {
+    "element": "BUTTON",
+    "focusVisible": true,
+    "outline": "solid",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 388,
+    "player": {
+      "x": 1.6553725942694753,
+      "z": 2.2777288517358483,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "map",
+    "state": "Called",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": "Select a marker · Drag to pan"
+  },
+  "markerInBlend": {
+    "element": "BODY",
+    "focusVisible": false,
+    "outline": "none",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 408,
+    "player": {
+      "x": 1.6553725942694753,
+      "z": 2.2777288517358483,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "inspect",
+    "state": "Called",
+    "progress": 0.22475762566733334,
+    "target": "F-07",
+    "lock": null,
+    "hint": ""
+  },
+  "markerSettled": {
+    "element": "BODY",
+    "focusVisible": false,
+    "outline": "none",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 477,
+    "player": {
+      "x": 1.6553725942694753,
+      "z": 2.2777288517358483,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "inspect",
+    "state": "Called",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": "Drag to orbit · Scroll to zoom"
+  },
+  "markerTab": {
+    "element": "prev",
+    "focusVisible": true,
+    "outline": "solid",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 478,
+    "player": {
+      "x": 1.6553725942694753,
+      "z": 2.2777288517358483,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "inspect",
+    "state": "Called",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": "Drag to orbit · Scroll to zoom"
+  },
+  "subject": {
+    "element": "subject",
+    "focusVisible": true,
+    "outline": "solid",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 479,
+    "player": {
+      "x": 1.6553725942694753,
+      "z": 2.2777288517358483,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "inspect",
+    "state": "Called",
+    "progress": 1,
+    "target": "F-07",
+    "lock": null,
+    "hint": "Drag to orbit · Scroll to zoom"
+  },
+  "subjectInBlend": {
+    "element": "BODY",
+    "focusVisible": false,
+    "outline": "none",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 493,
+    "player": {
+      "x": 1.6553725942694753,
+      "z": 2.2777288517358483,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "inspect",
+    "state": "Called",
+    "progress": 0.25045259513565915,
+    "target": "Signal",
+    "lock": null,
+    "hint": ""
+  },
+  "subjectSettled": {
+    "element": "BODY",
+    "focusVisible": false,
+    "outline": "none",
+    "visible": true,
+    "hasFocus": true,
+    "tick": 532,
+    "player": {
+      "x": 1.6553725942694753,
+      "z": 2.2777288517358483,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "mode": "inspect",
+    "state": "Called",
+    "progress": 1,
+    "target": "Signal",
+    "lock": null,
+    "hint": "Drag to orbit · Scroll to zoom"
+  }
+}

@@ -1,0 +1,31 @@
+
+> the-last-ferry@1.0.0 test
+> node --test tests/*.test.ts tests/*.test.mjs
+
+✔ 3,600 shared ticks and 100 rapid view changes including reversals (256.0742ms)
+✔ Pier clearance, bounded speed changes and service time across the full route (895.5317ms)
+✔ Rebase on foreground return and record long-frame debt separately (0.6565ms)
+✔ Bounded map and live orbit stay finite throughout a voyage (35.1633ms)
+✔ Cover, wall, pier and lane constrain physical movement and allow the market loop (8.2164ms)
+✔ Map transitions clear the market fabric and nearby building volumes (11.9736ms)
+✔ Weather varies by seed without changing ferry motion, reduced motion resolves immediately (6.3683ms)
+✔ Map selection and orbit reset use the default framing for each landmark (0.7784ms)
+✔ Market and shop transitions across the walkable grid and tower clearance on a full orbit (1815.2074ms)
+✔ Release limit uses decimal bytes and rejects even a one-byte overrun (6.5866ms)
+✔ The ZIP directory reports actual compressed entry sizes and stable bytes (143.7244ms)
+✔ Walk from the starting position to the call box, serve once, depart, and serve again (95.258ms)
+✔ 60 s at 30 Hz (98.6586ms)
+✔ 60 s at 60 Hz (7.0399ms)
+✔ 60 s at 144 Hz (5.2073ms)
+✔ Retarget starts at displayed pose, returns to the player and tracks a moving ship (27.1016ms)
+✔ Frame interval statistics use actual rendering intervals, with nearest-rank p95 (1.9955ms)
+✔ One reusable benchmark route warms up, calls once, walks, pans and inspects for 20 s each (430.8977ms)
+✔ Slow foreground frames still complete a voyage while excessive time is dropped (10.0247ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4513.8195

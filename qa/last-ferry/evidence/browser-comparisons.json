@@ -1,0 +1,343 @@
+{
+  "baseline": "Edge 60 Hz quiet by tick. Pair runs by identical frame number and schedule.",
+  "columns": [
+    "tick",
+    "x",
+    "z",
+    "heading",
+    "speed",
+    "service",
+    "eventId",
+    "eventTick",
+    "arrivals",
+    "gust",
+    "windStart",
+    "windEnd",
+    "sweep",
+    "playerX",
+    "playerZ",
+    "yaw",
+    "pitch",
+    "seed"
+  ],
+  "comparisons": [
+    {
+      "hz": 30,
+      "cycling": false,
+      "traceSha256": "866ea50dc5016206ddc477552910304c171cbb03f69d725cffe1554e13b1f582",
+      "paired": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      },
+      "across": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "hz": 30,
+      "cycling": true,
+      "traceSha256": "866ea50dc5016206ddc477552910304c171cbb03f69d725cffe1554e13b1f582",
+      "paired": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      },
+      "across": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "hz": 60,
+      "cycling": false,
+      "traceSha256": "3fb6f8419693fc73c7f166784af9636db2a8799eb1690136a80fd290e0a22d3e",
+      "paired": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      },
+      "across": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "hz": 60,
+      "cycling": true,
+      "traceSha256": "3fb6f8419693fc73c7f166784af9636db2a8799eb1690136a80fd290e0a22d3e",
+      "paired": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      },
+      "across": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "hz": 144,
+      "cycling": false,
+      "traceSha256": "ad1fb956885ebe6fc96dbaa6967f9f05c453153c1639f2dbcdc86495ba5f910f",
+      "paired": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      },
+      "across": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "hz": 144,
+      "cycling": true,
+      "traceSha256": "ad1fb956885ebe6fc96dbaa6967f9f05c453153c1639f2dbcdc86495ba5f910f",
+      "paired": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      },
+      "across": {
+        "first": null,
+        "firstAboveTolerance": null,
+        "maximum": {
+          "tick": 0,
+          "x": 0,
+          "z": 0,
+          "heading": 0,
+          "speed": 0,
+          "service": 0,
+          "eventId": 0,
+          "eventTick": 0,
+          "arrivals": 0,
+          "gust": 0,
+          "windStart": 0,
+          "windEnd": 0,
+          "sweep": 0,
+          "playerX": 0,
+          "playerZ": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "seed": 0
+        }
+      }
+    }
+  ]
+}

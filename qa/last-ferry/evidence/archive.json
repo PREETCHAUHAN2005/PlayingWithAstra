@@ -1,0 +1,65 @@
+{
+  "filename": "Last-Ferry.zip",
+  "bytes": 2215657,
+  "limit": 10000000,
+  "sha256": "ec5c2862b5a28b0265adccff04343456441ef1031210a1449cde6ff6bf5454b5",
+  "count": 77,
+  "largestEntries": [
+    {
+      "name": "verification/opening.jpg",
+      "compressedBytes": 249685,
+      "originalBytes": 250008
+    },
+    {
+      "name": "verification/docked.jpg",
+      "compressedBytes": 245675,
+      "originalBytes": 245886
+    },
+    {
+      "name": "verification/quay.jpg",
+      "compressedBytes": 244117,
+      "originalBytes": 244361
+    }
+  ],
+  "uniqueEntries": 77,
+  "extractedCount": 77,
+  "missing": [],
+  "unwanted": [],
+  "changed": [],
+  "bundleSha256": "fa1c638da68ec10ed83f92eecfdf4d3f055fd23722e9e83fd4017457d950c65e",
+  "node": "v24.10.0",
+  "dependencies": {
+    "three": {
+      "expected": "0.187.0",
+      "installed": "0.187.0"
+    },
+    "@types/node": {
+      "expected": "24.19.5",
+      "installed": "24.19.5"
+    },
+    "@types/three": {
+      "expected": "0.187.0",
+      "installed": "0.187.0"
+    },
+    "esbuild": {
+      "expected": "0.28.2",
+      "installed": "0.28.2"
+    },
+    "fflate": {
+      "expected": "0.8.4",
+      "installed": "0.8.4"
+    },
+    "playwright-core": {
+      "expected": "1.66.1",
+      "installed": "1.66.1"
+    },
+    "prettier": {
+      "expected": "3.10.3",
+      "installed": "3.10.3"
+    },
+    "typescript": {
+      "expected": "5.9.3",
+      "installed": "5.9.3"
+    }
+  }
+}

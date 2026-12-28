@@ -1,0 +1,2231 @@
+{
+  "environment": {
+    "netGuard": {
+      "startOnline": false,
+      "onlineEvents": 0
+    },
+    "online": false,
+    "visibility": "visible",
+    "protocol": "file:",
+    "hash": "#test",
+    "buffer": [
+      1024,
+      768
+    ],
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "reduced": false
+  },
+  "log": {
+    "requests": [],
+    "errors": [],
+    "warnings": [],
+    "version": "159.0.4402.78",
+    "initialNetwork": {
+      "startOnline": false,
+      "onlineEvents": 0,
+      "online": false
+    },
+    "finalNetwork": {
+      "startOnline": false,
+      "onlineEvents": 0,
+      "online": false
+    }
+  },
+  "frames": 3477,
+  "hidden": 0,
+  "elapsed": 60007.899999999994,
+  "hitch": 1798.1000000000001,
+  "maxResidual": 77,
+  "issues": [],
+  "called": {
+    "tick": 120,
+    "state": "Called",
+    "ship": {
+      "x": -3.930000000000888,
+      "z": -10.4,
+      "heading": 0,
+      "speed": 0.86
+    },
+    "gust": 0.606493954140257,
+    "mode": "inspect",
+    "progress": 0.16280487804878016,
+    "eventId": 1,
+    "dropped": 1.2833333333333332,
+    "calls": 58
+  },
+  "changes": [
+    {
+      "due": 137,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "map"
+    },
+    {
+      "due": 274,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "inspect"
+    },
+    {
+      "due": 411,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "walk"
+    },
+    {
+      "due": 548,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "map"
+    },
+    {
+      "due": 685,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "inspect"
+    },
+    {
+      "due": 822,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "walk"
+    },
+    {
+      "due": 959,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "map"
+    },
+    {
+      "due": 1096,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "inspect"
+    },
+    {
+      "due": 1233,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "walk"
+    },
+    {
+      "due": 1370,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "map"
+    },
+    {
+      "due": 1507,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "inspect"
+    },
+    {
+      "due": 1644,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "walk"
+    },
+    {
+      "due": 1781,
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "mode": "map"
+    },
+    {
+      "due": 1918,
+      "elapsed": 1931.3999999999999,
+      "tick": 38,
+      "mode": "inspect"
+    },
+    {
+      "due": 2055,
+      "elapsed": 2064.5,
+      "tick": 46,
+      "mode": "walk"
+    },
+    {
+      "due": 2192,
+      "elapsed": 2197.7,
+      "tick": 54,
+      "mode": "map"
+    },
+    {
+      "due": 2329,
+      "elapsed": 2331,
+      "tick": 62,
+      "mode": "inspect"
+    },
+    {
+      "due": 2466,
+      "elapsed": 2481,
+      "tick": 71,
+      "mode": "walk"
+    },
+    {
+      "due": 2603,
+      "elapsed": 2614.3,
+      "tick": 79,
+      "mode": "map"
+    },
+    {
+      "due": 2740,
+      "elapsed": 2747.2,
+      "tick": 87,
+      "mode": "inspect"
+    },
+    {
+      "due": 2877,
+      "elapsed": 2880.3,
+      "tick": 95,
+      "mode": "walk"
+    },
+    {
+      "due": 3014,
+      "elapsed": 3030.0999999999995,
+      "tick": 104,
+      "mode": "map"
+    },
+    {
+      "due": 3151,
+      "elapsed": 3164.0999999999995,
+      "tick": 112,
+      "mode": "inspect"
+    },
+    {
+      "due": 3288,
+      "elapsed": 3297.5999999999995,
+      "tick": 120,
+      "mode": "walk"
+    },
+    {
+      "due": 3425,
+      "elapsed": 3430.0999999999995,
+      "tick": 128,
+      "mode": "map"
+    },
+    {
+      "due": 3562,
+      "elapsed": 3563,
+      "tick": 136,
+      "mode": "inspect"
+    },
+    {
+      "due": 3699,
+      "elapsed": 3712.8999999999996,
+      "tick": 145,
+      "mode": "walk"
+    },
+    {
+      "due": 3836,
+      "elapsed": 3846.0999999999995,
+      "tick": 153,
+      "mode": "map"
+    },
+    {
+      "due": 3973,
+      "elapsed": 3979.3,
+      "tick": 161,
+      "mode": "inspect"
+    },
+    {
+      "due": 4110,
+      "elapsed": 4112.4,
+      "tick": 169,
+      "mode": "walk"
+    },
+    {
+      "due": 4247,
+      "elapsed": 4262.3,
+      "tick": 178,
+      "mode": "map"
+    },
+    {
+      "due": 4384,
+      "elapsed": 4395.5,
+      "tick": 186,
+      "mode": "inspect"
+    },
+    {
+      "due": 4521,
+      "elapsed": 4528.7,
+      "tick": 194,
+      "mode": "walk"
+    },
+    {
+      "due": 4658,
+      "elapsed": 4661.9,
+      "tick": 202,
+      "mode": "map"
+    },
+    {
+      "due": 4795,
+      "elapsed": 4795.099999999999,
+      "tick": 210,
+      "mode": "inspect"
+    },
+    {
+      "due": 4932,
+      "elapsed": 4945,
+      "tick": 219,
+      "mode": "walk"
+    },
+    {
+      "due": 5069,
+      "elapsed": 5078.3,
+      "tick": 227,
+      "mode": "map"
+    },
+    {
+      "due": 5206,
+      "elapsed": 5211.4,
+      "tick": 235,
+      "mode": "inspect"
+    },
+    {
+      "due": 5343,
+      "elapsed": 5344.599999999999,
+      "tick": 243,
+      "mode": "walk"
+    },
+    {
+      "due": 5480,
+      "elapsed": 5494.4,
+      "tick": 252,
+      "mode": "map"
+    },
+    {
+      "due": 5617,
+      "elapsed": 5627.7,
+      "tick": 260,
+      "mode": "inspect"
+    },
+    {
+      "due": 5754,
+      "elapsed": 5760.9,
+      "tick": 268,
+      "mode": "walk"
+    },
+    {
+      "due": 5891,
+      "elapsed": 5894,
+      "tick": 276,
+      "mode": "map"
+    },
+    {
+      "due": 6028,
+      "elapsed": 6043.9,
+      "tick": 285,
+      "mode": "inspect"
+    },
+    {
+      "due": 6165,
+      "elapsed": 6177.099999999999,
+      "tick": 293,
+      "mode": "walk"
+    },
+    {
+      "due": 6302,
+      "elapsed": 6310.3,
+      "tick": 301,
+      "mode": "map"
+    },
+    {
+      "due": 6439,
+      "elapsed": 6443.599999999999,
+      "tick": 309,
+      "mode": "inspect"
+    },
+    {
+      "due": 6576,
+      "elapsed": 6576.7,
+      "tick": 317,
+      "mode": "walk"
+    },
+    {
+      "due": 6713,
+      "elapsed": 6726.599999999999,
+      "tick": 326,
+      "mode": "map"
+    },
+    {
+      "due": 6850,
+      "elapsed": 6859.7,
+      "tick": 334,
+      "mode": "inspect"
+    },
+    {
+      "due": 6987,
+      "elapsed": 6993.3,
+      "tick": 342,
+      "mode": "walk"
+    },
+    {
+      "due": 7124,
+      "elapsed": 7126.2,
+      "tick": 350,
+      "mode": "map"
+    },
+    {
+      "due": 7261,
+      "elapsed": 7275.999999999999,
+      "tick": 359,
+      "mode": "inspect"
+    },
+    {
+      "due": 7398,
+      "elapsed": 7409.400000000001,
+      "tick": 367,
+      "mode": "walk"
+    },
+    {
+      "due": 7535,
+      "elapsed": 7542.400000000001,
+      "tick": 375,
+      "mode": "map"
+    },
+    {
+      "due": 7672,
+      "elapsed": 7675.7,
+      "tick": 383,
+      "mode": "inspect"
+    },
+    {
+      "due": 7809,
+      "elapsed": 7825.499999999999,
+      "tick": 392,
+      "mode": "walk"
+    },
+    {
+      "due": 7946,
+      "elapsed": 7958.8,
+      "tick": 400,
+      "mode": "map"
+    },
+    {
+      "due": 8083,
+      "elapsed": 8091.900000000001,
+      "tick": 408,
+      "mode": "inspect"
+    },
+    {
+      "due": 8220,
+      "elapsed": 8225.1,
+      "tick": 416,
+      "mode": "walk"
+    },
+    {
+      "due": 8357,
+      "elapsed": 8358.5,
+      "tick": 424,
+      "mode": "map"
+    },
+    {
+      "due": 8494,
+      "elapsed": 8508.7,
+      "tick": 433,
+      "mode": "inspect"
+    },
+    {
+      "due": 8631,
+      "elapsed": 8641.5,
+      "tick": 441,
+      "mode": "walk"
+    },
+    {
+      "due": 8768,
+      "elapsed": 8774.6,
+      "tick": 449,
+      "mode": "map"
+    },
+    {
+      "due": 8905,
+      "elapsed": 8907.7,
+      "tick": 457,
+      "mode": "inspect"
+    },
+    {
+      "due": 9042,
+      "elapsed": 9057.7,
+      "tick": 466,
+      "mode": "walk"
+    },
+    {
+      "due": 9179,
+      "elapsed": 9190.800000000001,
+      "tick": 474,
+      "mode": "map"
+    },
+    {
+      "due": 9316,
+      "elapsed": 9324.1,
+      "tick": 482,
+      "mode": "inspect"
+    },
+    {
+      "due": 9453,
+      "elapsed": 9457.2,
+      "tick": 490,
+      "mode": "walk"
+    },
+    {
+      "due": 9590,
+      "elapsed": 9590.400000000001,
+      "tick": 498,
+      "mode": "map"
+    },
+    {
+      "due": 9727,
+      "elapsed": 9740.300000000001,
+      "tick": 507,
+      "mode": "inspect"
+    },
+    {
+      "due": 9864,
+      "elapsed": 9873.5,
+      "tick": 515,
+      "mode": "walk"
+    },
+    {
+      "due": 10001,
+      "elapsed": 10006.7,
+      "tick": 523,
+      "mode": "map"
+    },
+    {
+      "due": 10138,
+      "elapsed": 10139.800000000001,
+      "tick": 531,
+      "mode": "inspect"
+    },
+    {
+      "due": 10275,
+      "elapsed": 10289.7,
+      "tick": 540,
+      "mode": "walk"
+    },
+    {
+      "due": 10412,
+      "elapsed": 10422.900000000001,
+      "tick": 548,
+      "mode": "map"
+    },
+    {
+      "due": 10549,
+      "elapsed": 10556.2,
+      "tick": 556,
+      "mode": "inspect"
+    },
+    {
+      "due": 10686,
+      "elapsed": 10689.400000000001,
+      "tick": 564,
+      "mode": "walk"
+    },
+    {
+      "due": 10823,
+      "elapsed": 10839.2,
+      "tick": 573,
+      "mode": "map"
+    },
+    {
+      "due": 10960,
+      "elapsed": 10972.400000000001,
+      "tick": 581,
+      "mode": "inspect"
+    },
+    {
+      "due": 11097,
+      "elapsed": 11105.6,
+      "tick": 589,
+      "mode": "walk"
+    },
+    {
+      "due": 11234,
+      "elapsed": 11238.900000000001,
+      "tick": 597,
+      "mode": "map"
+    },
+    {
+      "due": 11371,
+      "elapsed": 11372.300000000001,
+      "tick": 605,
+      "mode": "inspect"
+    },
+    {
+      "due": 11508,
+      "elapsed": 11521.900000000001,
+      "tick": 614,
+      "mode": "walk"
+    },
+    {
+      "due": 11645,
+      "elapsed": 11655.1,
+      "tick": 622,
+      "mode": "map"
+    },
+    {
+      "due": 11782,
+      "elapsed": 11788.300000000001,
+      "tick": 630,
+      "mode": "inspect"
+    },
+    {
+      "due": 11919,
+      "elapsed": 11921.5,
+      "tick": 638,
+      "mode": "walk"
+    },
+    {
+      "due": 12056,
+      "elapsed": 12071.300000000001,
+      "tick": 647,
+      "mode": "map"
+    },
+    {
+      "due": 12193,
+      "elapsed": 12204.5,
+      "tick": 655,
+      "mode": "inspect"
+    },
+    {
+      "due": 12330,
+      "elapsed": 12337.7,
+      "tick": 663,
+      "mode": "walk"
+    },
+    {
+      "due": 12467,
+      "elapsed": 12471,
+      "tick": 671,
+      "mode": "map"
+    },
+    {
+      "due": 12604,
+      "elapsed": 12604.1,
+      "tick": 679,
+      "mode": "inspect"
+    },
+    {
+      "due": 12741,
+      "elapsed": 12754.1,
+      "tick": 688,
+      "mode": "walk"
+    },
+    {
+      "due": 12878,
+      "elapsed": 12887.2,
+      "tick": 696,
+      "mode": "map"
+    },
+    {
+      "due": 13015,
+      "elapsed": 13020.400000000001,
+      "tick": 704,
+      "mode": "inspect"
+    },
+    {
+      "due": 13152,
+      "elapsed": 13153.6,
+      "tick": 712,
+      "mode": "walk"
+    },
+    {
+      "due": 13289,
+      "elapsed": 13303.6,
+      "tick": 721,
+      "mode": "map"
+    },
+    {
+      "due": 13426,
+      "elapsed": 13437.2,
+      "tick": 729,
+      "mode": "inspect"
+    },
+    {
+      "due": 13563,
+      "elapsed": 13569.900000000001,
+      "tick": 737,
+      "mode": "walk"
+    },
+    {
+      "due": 13700,
+      "elapsed": 13703.300000000001,
+      "tick": 745,
+      "mode": "map"
+    },
+    {
+      "due": 13837,
+      "elapsed": 13852.900000000001,
+      "tick": 754,
+      "mode": "inspect"
+    },
+    {
+      "due": 13974,
+      "elapsed": 13986.1,
+      "tick": 762,
+      "mode": "walk"
+    },
+    {
+      "due": 14111,
+      "elapsed": 14119.400000000001,
+      "tick": 770,
+      "mode": "map"
+    },
+    {
+      "due": 14248,
+      "elapsed": 14252.800000000001,
+      "tick": 778,
+      "mode": "inspect"
+    },
+    {
+      "due": 14385,
+      "elapsed": 14385.7,
+      "tick": 786,
+      "mode": "walk"
+    },
+    {
+      "due": 14522,
+      "elapsed": 14536.1,
+      "tick": 795,
+      "mode": "map"
+    },
+    {
+      "due": 14659,
+      "elapsed": 14669.300000000001,
+      "tick": 803,
+      "mode": "inspect"
+    },
+    {
+      "due": 14796,
+      "elapsed": 14802,
+      "tick": 811,
+      "mode": "walk"
+    },
+    {
+      "due": 14933,
+      "elapsed": 14935.2,
+      "tick": 819,
+      "mode": "map"
+    },
+    {
+      "due": 15070,
+      "elapsed": 15085.100000000002,
+      "tick": 828,
+      "mode": "inspect"
+    },
+    {
+      "due": 15207,
+      "elapsed": 15218.3,
+      "tick": 836,
+      "mode": "walk"
+    },
+    {
+      "due": 15344,
+      "elapsed": 15351.5,
+      "tick": 844,
+      "mode": "map"
+    },
+    {
+      "due": 15481,
+      "elapsed": 15484.7,
+      "tick": 852,
+      "mode": "inspect"
+    },
+    {
+      "due": 15618,
+      "elapsed": 15634.8,
+      "tick": 861,
+      "mode": "walk"
+    },
+    {
+      "due": 15755,
+      "elapsed": 15767.7,
+      "tick": 869,
+      "mode": "map"
+    },
+    {
+      "due": 15892,
+      "elapsed": 15900.900000000001,
+      "tick": 877,
+      "mode": "inspect"
+    },
+    {
+      "due": 16029,
+      "elapsed": 16034.100000000002,
+      "tick": 885,
+      "mode": "walk"
+    },
+    {
+      "due": 16166,
+      "elapsed": 16167.3,
+      "tick": 893,
+      "mode": "map"
+    },
+    {
+      "due": 16303,
+      "elapsed": 16317.2,
+      "tick": 902,
+      "mode": "inspect"
+    },
+    {
+      "due": 16440,
+      "elapsed": 16450.3,
+      "tick": 910,
+      "mode": "walk"
+    },
+    {
+      "due": 16577,
+      "elapsed": 16583.600000000002,
+      "tick": 918,
+      "mode": "map"
+    },
+    {
+      "due": 16714,
+      "elapsed": 16716.8,
+      "tick": 926,
+      "mode": "inspect"
+    },
+    {
+      "due": 16851,
+      "elapsed": 16866.7,
+      "tick": 935,
+      "mode": "walk"
+    },
+    {
+      "due": 16988,
+      "elapsed": 16999.9,
+      "tick": 942,
+      "mode": "map"
+    },
+    {
+      "due": 17125,
+      "elapsed": 17133,
+      "tick": 950,
+      "mode": "inspect"
+    },
+    {
+      "due": 17262,
+      "elapsed": 17266.3,
+      "tick": 958,
+      "mode": "walk"
+    },
+    {
+      "due": 17399,
+      "elapsed": 17399.5,
+      "tick": 966,
+      "mode": "map"
+    },
+    {
+      "due": 17536,
+      "elapsed": 17549.5,
+      "tick": 975,
+      "mode": "inspect"
+    },
+    {
+      "due": 17673,
+      "elapsed": 17682.5,
+      "tick": 983,
+      "mode": "walk"
+    },
+    {
+      "due": 17810,
+      "elapsed": 17815.9,
+      "tick": 991,
+      "mode": "map"
+    },
+    {
+      "due": 17947,
+      "elapsed": 17949,
+      "tick": 999,
+      "mode": "inspect"
+    },
+    {
+      "due": 18084,
+      "elapsed": 18099,
+      "tick": 1008,
+      "mode": "walk"
+    },
+    {
+      "due": 18221,
+      "elapsed": 18232,
+      "tick": 1016,
+      "mode": "map"
+    },
+    {
+      "due": 18358,
+      "elapsed": 18365.2,
+      "tick": 1024,
+      "mode": "inspect"
+    },
+    {
+      "due": 18495,
+      "elapsed": 18498.8,
+      "tick": 1032,
+      "mode": "walk"
+    },
+    {
+      "due": 18632,
+      "elapsed": 18648.3,
+      "tick": 1041,
+      "mode": "map"
+    },
+    {
+      "due": 18769,
+      "elapsed": 18781.4,
+      "tick": 1049,
+      "mode": "inspect"
+    },
+    {
+      "due": 18906,
+      "elapsed": 18915,
+      "tick": 1057,
+      "mode": "walk"
+    },
+    {
+      "due": 19043,
+      "elapsed": 19048,
+      "tick": 1065,
+      "mode": "map"
+    },
+    {
+      "due": 19180,
+      "elapsed": 19181.3,
+      "tick": 1073,
+      "mode": "inspect"
+    },
+    {
+      "due": 19317,
+      "elapsed": 19331,
+      "tick": 1082,
+      "mode": "walk"
+    },
+    {
+      "due": 19454,
+      "elapsed": 19464.2,
+      "tick": 1090,
+      "mode": "map"
+    },
+    {
+      "due": 19591,
+      "elapsed": 19597.4,
+      "tick": 1098,
+      "mode": "inspect"
+    },
+    {
+      "due": 19728,
+      "elapsed": 19730.5,
+      "tick": 1106,
+      "mode": "walk"
+    },
+    {
+      "due": 19865,
+      "elapsed": 19880.8,
+      "tick": 1115,
+      "mode": "map"
+    },
+    {
+      "due": 20002,
+      "elapsed": 20013.600000000002,
+      "tick": 1123,
+      "mode": "inspect"
+    },
+    {
+      "due": 20139,
+      "elapsed": 20146.7,
+      "tick": 1131,
+      "mode": "walk"
+    },
+    {
+      "due": 20276,
+      "elapsed": 20280,
+      "tick": 1139,
+      "mode": "map"
+    },
+    {
+      "due": 20413,
+      "elapsed": 20413.100000000002,
+      "tick": 1147,
+      "mode": "inspect"
+    },
+    {
+      "due": 20550,
+      "elapsed": 20563.2,
+      "tick": 1156,
+      "mode": "walk"
+    },
+    {
+      "due": 20687,
+      "elapsed": 20696.3,
+      "tick": 1164,
+      "mode": "map"
+    },
+    {
+      "due": 20824,
+      "elapsed": 20829.8,
+      "tick": 1172,
+      "mode": "inspect"
+    },
+    {
+      "due": 20961,
+      "elapsed": 20962.600000000002,
+      "tick": 1180,
+      "mode": "walk"
+    },
+    {
+      "due": 21098,
+      "elapsed": 21112.5,
+      "tick": 1189,
+      "mode": "map"
+    },
+    {
+      "due": 21235,
+      "elapsed": 21245.8,
+      "tick": 1197,
+      "mode": "inspect"
+    },
+    {
+      "due": 21372,
+      "elapsed": 21379,
+      "tick": 1205,
+      "mode": "walk"
+    },
+    {
+      "due": 21509,
+      "elapsed": 21512.100000000002,
+      "tick": 1213,
+      "mode": "map"
+    },
+    {
+      "due": 21646,
+      "elapsed": 21662,
+      "tick": 1222,
+      "mode": "inspect"
+    },
+    {
+      "due": 21783,
+      "elapsed": 21795.2,
+      "tick": 1230,
+      "mode": "walk"
+    },
+    {
+      "due": 21920,
+      "elapsed": 21928.7,
+      "tick": 1238,
+      "mode": "map"
+    },
+    {
+      "due": 22057,
+      "elapsed": 22061.600000000002,
+      "tick": 1246,
+      "mode": "inspect"
+    },
+    {
+      "due": 22194,
+      "elapsed": 22194.8,
+      "tick": 1254,
+      "mode": "walk"
+    },
+    {
+      "due": 22331,
+      "elapsed": 22344.7,
+      "tick": 1263,
+      "mode": "map"
+    },
+    {
+      "due": 22468,
+      "elapsed": 22477.8,
+      "tick": 1271,
+      "mode": "inspect"
+    },
+    {
+      "due": 22605,
+      "elapsed": 22611,
+      "tick": 1279,
+      "mode": "walk"
+    },
+    {
+      "due": 22742,
+      "elapsed": 22744.2,
+      "tick": 1287,
+      "mode": "map"
+    },
+    {
+      "due": 22879,
+      "elapsed": 22894.100000000002,
+      "tick": 1296,
+      "mode": "inspect"
+    },
+    {
+      "due": 23016,
+      "elapsed": 23027.4,
+      "tick": 1304,
+      "mode": "walk"
+    },
+    {
+      "due": 23153,
+      "elapsed": 23160.5,
+      "tick": 1312,
+      "mode": "map"
+    },
+    {
+      "due": 23290,
+      "elapsed": 23294,
+      "tick": 1320,
+      "mode": "inspect"
+    },
+    {
+      "due": 23427,
+      "elapsed": 23427,
+      "tick": 1328,
+      "mode": "walk"
+    },
+    {
+      "due": 23564,
+      "elapsed": 23576.8,
+      "tick": 1337,
+      "mode": "map"
+    },
+    {
+      "due": 23701,
+      "elapsed": 23710,
+      "tick": 1345,
+      "mode": "inspect"
+    },
+    {
+      "due": 23838,
+      "elapsed": 23843.2,
+      "tick": 1353,
+      "mode": "walk"
+    },
+    {
+      "due": 23975,
+      "elapsed": 23976.3,
+      "tick": 1361,
+      "mode": "map"
+    },
+    {
+      "due": 24112,
+      "elapsed": 24126.3,
+      "tick": 1370,
+      "mode": "inspect"
+    },
+    {
+      "due": 24249,
+      "elapsed": 24259.4,
+      "tick": 1378,
+      "mode": "walk"
+    },
+    {
+      "due": 24386,
+      "elapsed": 24392.600000000002,
+      "tick": 1386,
+      "mode": "map"
+    },
+    {
+      "due": 24523,
+      "elapsed": 24525.9,
+      "tick": 1394,
+      "mode": "inspect"
+    },
+    {
+      "due": 24660,
+      "elapsed": 24675.7,
+      "tick": 1403,
+      "mode": "walk"
+    },
+    {
+      "due": 24797,
+      "elapsed": 24808.9,
+      "tick": 1411,
+      "mode": "map"
+    },
+    {
+      "due": 24934,
+      "elapsed": 24942,
+      "tick": 1419,
+      "mode": "inspect"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "type": "Called",
+      "tick": 120,
+      "observedMs": 3297.5999999999995
+    },
+    {
+      "id": 2,
+      "type": "Docked",
+      "tick": 666,
+      "observedMs": 12387.800000000001
+    },
+    {
+      "id": 3,
+      "type": "Departing",
+      "tick": 906,
+      "observedMs": 16383.8
+    },
+    {
+      "id": 4,
+      "type": "Cruising",
+      "tick": 1338,
+      "observedMs": 23593.7
+    }
+  ],
+  "samples": [
+    {
+      "elapsed": 0,
+      "tick": 0,
+      "state": "Cruising",
+      "ship": {
+        "x": -5.650000000000006,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 0.86
+      },
+      "gust": 0.22,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 0,
+      "dropped": 0,
+      "calls": 62
+    },
+    {
+      "elapsed": 1798.1000000000001,
+      "tick": 30,
+      "state": "Cruising",
+      "ship": {
+        "x": -5.220000000000226,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 0.86
+      },
+      "gust": 0.25415140543049686,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 0,
+      "dropped": 1.2833333333333332,
+      "calls": 62
+    },
+    {
+      "elapsed": 2014.7,
+      "tick": 43,
+      "state": "Cruising",
+      "ship": {
+        "x": -5.0336666666669885,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 0.86
+      },
+      "gust": 0.2871959598004378,
+      "mode": "inspect",
+      "progress": 0.10095293053586643,
+      "eventId": 0,
+      "dropped": 1.2833333333333332,
+      "calls": 62
+    },
+    {
+      "elapsed": 3013.7,
+      "tick": 103,
+      "state": "Cruising",
+      "ship": {
+        "x": -4.17366666666743,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 0.86
+      },
+      "gust": 0.5269999097371167,
+      "mode": "walk",
+      "progress": 0.16268292682926772,
+      "eventId": 0,
+      "dropped": 1.2833333333333332,
+      "calls": 58
+    },
+    {
+      "elapsed": 4012.5999999999995,
+      "tick": 163,
+      "state": "Called",
+      "ship": {
+        "x": -3.279869813933459,
+        "z": -10.351284456002652,
+        "heading": -0.06417007922809585,
+        "speed": 1.0061928313427715
+      },
+      "gust": 0.792125877358847,
+      "mode": "inspect",
+      "progress": 0.040609756097560026,
+      "eventId": 1,
+      "dropped": 1.2833333333333332,
+      "calls": 54
+    },
+    {
+      "elapsed": 5011.599999999999,
+      "tick": 223,
+      "state": "Called",
+      "ship": {
+        "x": -2.0694864575046665,
+        "z": -10.038926658350645,
+        "heading": -0.15573812369923953,
+        "speed": 1.5406846352019505
+      },
+      "gust": 0.9226453299179361,
+      "mode": "walk",
+      "progress": 0.07685912387406237,
+      "eventId": 1,
+      "dropped": 1.2833333333333332,
+      "calls": 52
+    },
+    {
+      "elapsed": 6010.599999999999,
+      "tick": 283,
+      "state": "Called",
+      "ship": {
+        "x": -0.389379417264621,
+        "z": -9.282829267012524,
+        "heading": -0.22396288595827094,
+        "speed": 2.1074989049655413
+      },
+      "gust": 0.8199031121052442,
+      "mode": "map",
+      "progress": 0.08285000172299348,
+      "eventId": 1,
+      "dropped": 1.2833333333333332,
+      "calls": 45
+    },
+    {
+      "elapsed": 7009.599999999999,
+      "tick": 343,
+      "state": "Called",
+      "ship": {
+        "x": 1.5462499999991053,
+        "z": -8.252393769236646,
+        "heading": -0.22205382352183548,
+        "speed": 2.191735630433325
+      },
+      "gust": 0.5748993425588709,
+      "mode": "walk",
+      "progress": 0.017572597294970002,
+      "eventId": 1,
+      "dropped": 1.2833333333333332,
+      "calls": 43
+    },
+    {
+      "elapsed": 8008.599999999999,
+      "tick": 403,
+      "state": "Called",
+      "ship": {
+        "x": 3.495791786310974,
+        "z": -7.423309001670686,
+        "heading": -0.13255678375811153,
+        "speed": 2.0292022317486222
+      },
+      "gust": 0.30871078371600913,
+      "mode": "map",
+      "progress": 0.03698961751187796,
+      "eventId": 1,
+      "dropped": 1.2833333333333332,
+      "calls": 39
+    },
+    {
+      "elapsed": 9007.6,
+      "tick": 463,
+      "state": "Called",
+      "ship": {
+        "x": 5.314623282343376,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 1.6292431125990525
+      },
+      "gust": 0.142393374413736,
+      "mode": "inspect",
+      "progress": 0.10535162100223217,
+      "eventId": 1,
+      "dropped": 1.2833333333333332,
+      "calls": 39
+    },
+    {
+      "elapsed": 10006.7,
+      "tick": 523,
+      "state": "Called",
+      "ship": {
+        "x": 6.662820139589854,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 1.0421230995086326
+      },
+      "gust": 0.2684625864671535,
+      "mode": "walk",
+      "progress": 0.13082130017203342,
+      "eventId": 1,
+      "dropped": 1.2833333333333332,
+      "calls": 39
+    },
+    {
+      "elapsed": 11005.7,
+      "tick": 583,
+      "state": "Called",
+      "ship": {
+        "x": 7.390217343738527,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0.4290466735518895
+      },
+      "gust": 0.7129169158971189,
+      "mode": "inspect",
+      "progress": 0.03314000334952625,
+      "eventId": 1,
+      "dropped": 1.2833333333333332,
+      "calls": 39
+    },
+    {
+      "elapsed": 12004.7,
+      "tick": 643,
+      "state": "Called",
+      "ship": {
+        "x": 7.595067083368633,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0.038431037620113656
+      },
+      "gust": 0.9584395302152052,
+      "mode": "walk",
+      "progress": 0.07789394257170916,
+      "eventId": 1,
+      "dropped": 1.2833333333333332,
+      "calls": 39
+    },
+    {
+      "elapsed": 13003.800000000001,
+      "tick": 703,
+      "state": "Docked",
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      },
+      "gust": 0.8863416175512652,
+      "mode": "map",
+      "progress": 0.0957527240617976,
+      "eventId": 2,
+      "dropped": 1.2833333333333332,
+      "calls": 40
+    },
+    {
+      "elapsed": 14002.7,
+      "tick": 763,
+      "state": "Docked",
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      },
+      "gust": 0.7209670303783529,
+      "mode": "walk",
+      "progress": 0.014917330607898023,
+      "eventId": 2,
+      "dropped": 1.2833333333333332,
+      "calls": 44
+    },
+    {
+      "elapsed": 15001.800000000001,
+      "tick": 823,
+      "state": "Docked",
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      },
+      "gust": 0.516389203194423,
+      "mode": "map",
+      "progress": 0.05661053757984063,
+      "eventId": 2,
+      "dropped": 1.2833333333333332,
+      "calls": 45
+    },
+    {
+      "elapsed": 16000.8,
+      "tick": 883,
+      "state": "Docked",
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      },
+      "gust": 0.32668157049743096,
+      "mode": "inspect",
+      "progress": 0.09047973951690484,
+      "eventId": 2,
+      "dropped": 1.2833333333333332,
+      "calls": 50
+    },
+    {
+      "elapsed": 17016.5,
+      "tick": 943,
+      "state": "Departing",
+      "ship": {
+        "x": 7.6700536860776936,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0.326156346141905
+      },
+      "gust": 0.20591756678533157,
+      "mode": "map",
+      "progress": 0.01461200415012158,
+      "eventId": 3,
+      "dropped": 1.2833333333333332,
+      "calls": 50
+    },
+    {
+      "elapsed": 18015.5,
+      "tick": 1003,
+      "state": "Departing",
+      "ship": {
+        "x": 8.598354966934835,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 1.5887350943002128
+      },
+      "gust": 0.2698918445289212,
+      "mode": "inspect",
+      "progress": 0.05813259477670854,
+      "eventId": 3,
+      "dropped": 1.2833333333333332,
+      "calls": 58
+    },
+    {
+      "elapsed": 19014.600000000002,
+      "tick": 1063,
+      "state": "Departing",
+      "ship": {
+        "x": 10.714292151871632,
+        "z": -7.196417568924357,
+        "heading": 0.02768210296023221,
+        "speed": 2.456468300665732
+      },
+      "gust": 0.6799374481108532,
+      "mode": "walk",
+      "progress": 0.08277282372979594,
+      "eventId": 3,
+      "dropped": 1.2833333333333332,
+      "calls": 58
+    },
+    {
+      "elapsed": 20013.600000000002,
+      "tick": 1123,
+      "state": "Departing",
+      "ship": {
+        "x": 13.172599999999989,
+        "z": -7.653305429688514,
+        "heading": 0.12598971081775945,
+        "speed": 2.5583362421555016
+      },
+      "gust": 0.8866782915636325,
+      "mode": "map",
+      "progress": 0.12171993557651449,
+      "eventId": 3,
+      "dropped": 1.2833333333333332,
+      "calls": 71
+    },
+    {
+      "elapsed": 21012.7,
+      "tick": 1183,
+      "state": "Departing",
+      "ship": {
+        "x": 15.635712584811898,
+        "z": -8.51077274337177,
+        "heading": 0.1688272573830579,
+        "speed": 2.6641174732556925
+      },
+      "gust": 0.7961409509720715,
+      "mode": "walk",
+      "progress": 0.04067630339381565,
+      "eventId": 3,
+      "dropped": 1.2833333333333332,
+      "calls": 71
+    },
+    {
+      "elapsed": 22011.600000000002,
+      "tick": 1243,
+      "state": "Departing",
+      "ship": {
+        "x": 18.184026695983505,
+        "z": -9.488841481506483,
+        "heading": 0.1561334496993728,
+        "speed": 2.7874226174320724
+      },
+      "gust": 0.614616624802079,
+      "mode": "map",
+      "progress": 0.07818155570191353,
+      "eventId": 3,
+      "dropped": 1.2833333333333332,
+      "calls": 72
+    },
+    {
+      "elapsed": 23011.2,
+      "tick": 1303,
+      "state": "Departing",
+      "ship": {
+        "x": 20.886063151308065,
+        "z": -10.248230622162115,
+        "heading": 0.0786235335024242,
+        "speed": 2.8127832037468936
+      },
+      "gust": 0.40558460531767737,
+      "mode": "inspect",
+      "progress": 0.09320853945755378,
+      "eventId": 3,
+      "dropped": 1.2833333333333332,
+      "calls": 75
+    },
+    {
+      "elapsed": 24009.600000000002,
+      "tick": 1363,
+      "state": "Cruising",
+      "ship": {
+        "x": 23.663736350979754,
+        "z": -10.471547438449491,
+        "heading": 0.12280701754389456,
+        "speed": 2.8
+      },
+      "gust": 0.23252418478288772,
+      "mode": "map",
+      "progress": 0.03230061652657813,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 75
+    },
+    {
+      "elapsed": 25008.7,
+      "tick": 1423,
+      "state": "Cruising",
+      "ship": {
+        "x": 26.35240723252299,
+        "z": -11.21616683055204,
+        "heading": 0.41754385964924867,
+        "speed": 2.8
+      },
+      "gust": 0.15891465546173245,
+      "mode": "inspect",
+      "progress": 0.05116649727560736,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 78
+    },
+    {
+      "elapsed": 26007.7,
+      "tick": 1483,
+      "state": "Cruising",
+      "ship": {
+        "x": 28.708835879198595,
+        "z": -12.709703968182103,
+        "heading": 0.7122807017546028,
+        "speed": 2.8
+      },
+      "gust": 0.19894014186660225,
+      "mode": "inspect",
+      "progress": 0.8175132855563888,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 56
+    },
+    {
+      "elapsed": 27006.8,
+      "tick": 1543,
+      "state": "Cruising",
+      "ship": {
+        "x": 30.529797379250596,
+        "z": -14.823352085462272,
+        "heading": 1.007017543859957,
+        "speed": 2.8
+      },
+      "gust": 0.30013698692054946,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 28005.8,
+      "tick": 1603,
+      "state": "Cruising",
+      "ship": {
+        "x": 31.658246985883373,
+        "z": -17.374824333722866,
+        "heading": 1.301754385965311,
+        "speed": 2.8
+      },
+      "gust": 0.4294351383736146,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 29004.8,
+      "tick": 1663,
+      "state": "Cruising",
+      "ship": {
+        "x": 31.996864089770362,
+        "z": -20.144074702560765,
+        "heading": 1.5964912280706651,
+        "speed": 2.8
+      },
+      "gust": 0.5537742357562471,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 30003.8,
+      "tick": 1723,
+      "state": "Cruising",
+      "ship": {
+        "x": 31.516445417070212,
+        "z": -22.892275395245825,
+        "heading": 1.8912280701760191,
+        "speed": 2.8
+      },
+      "gust": 0.6400939185988967,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 31002.8,
+      "tick": 1783,
+      "state": "Cruising",
+      "ship": {
+        "x": 30.25842360038274,
+        "z": -25.38241399723006,
+        "heading": 2.1859649122813734,
+        "speed": 2.8
+      },
+      "gust": 0.6510548109125142,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 32001.8,
+      "tick": 1843,
+      "state": "Cruising",
+      "ship": {
+        "x": 28.3312939141327,
+        "z": -27.399734081085736,
+        "heading": 2.4807017543867276,
+        "speed": 2.8
+      },
+      "gust": 0.5342398747613062,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 33000.899999999994,
+      "tick": 1903,
+      "state": "Cruising",
+      "ship": {
+        "x": 25.901257342586273,
+        "z": -28.77025639367335,
+        "heading": 2.7754385964920814,
+        "speed": 2.8
+      },
+      "gust": 0.3700172854771146,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 64
+    },
+    {
+      "elapsed": 34016.5,
+      "tick": 1963,
+      "state": "Cruising",
+      "ship": {
+        "x": 23.17788694814576,
+        "z": -29.37578330722762,
+        "heading": 3.0701754385974356,
+        "speed": 2.8
+      },
+      "gust": 0.26993446219637146,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 52
+    },
+    {
+      "elapsed": 35015.5,
+      "tick": 2023,
+      "state": "Cruising",
+      "ship": {
+        "x": 20.37846354242653,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.48058410511115895,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 52
+    },
+    {
+      "elapsed": 36014.6,
+      "tick": 2083,
+      "state": "Cruising",
+      "ship": {
+        "x": 17.578463542425666,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.9124394197804642,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 52
+    },
+    {
+      "elapsed": 37013.6,
+      "tick": 2143,
+      "state": "Cruising",
+      "ship": {
+        "x": 14.778463542424802,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.9480841927736701,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 52
+    },
+    {
+      "elapsed": 38012.7,
+      "tick": 2203,
+      "state": "Cruising",
+      "ship": {
+        "x": 11.978463542423938,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.6460321935815876,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 59
+    },
+    {
+      "elapsed": 39011.7,
+      "tick": 2263,
+      "state": "Cruising",
+      "ship": {
+        "x": 9.178463542423074,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.3070883471599378,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 73
+    },
+    {
+      "elapsed": 40010.899999999994,
+      "tick": 2323,
+      "state": "Cruising",
+      "ship": {
+        "x": 6.37846354242221,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.20005099461460182,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 77
+    },
+    {
+      "elapsed": 41009.799999999996,
+      "tick": 2383,
+      "state": "Cruising",
+      "ship": {
+        "x": 3.5784635424213462,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.3100428769829837,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 42008.799999999996,
+      "tick": 2443,
+      "state": "Cruising",
+      "ship": {
+        "x": 0.7784635424204822,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.49131079505399905,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 81
+    },
+    {
+      "elapsed": 43007.7,
+      "tick": 2503,
+      "state": "Cruising",
+      "ship": {
+        "x": -2.021536457580382,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.6466601546876931,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 81
+    },
+    {
+      "elapsed": 44006.7,
+      "tick": 2563,
+      "state": "Cruising",
+      "ship": {
+        "x": -4.821536457581246,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.6798303978415128,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 45005.799999999996,
+      "tick": 2623,
+      "state": "Cruising",
+      "ship": {
+        "x": -7.62153645758211,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.5627973172248993,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 46005.1,
+      "tick": 2683,
+      "state": "Cruising",
+      "ship": {
+        "x": -10.421536457582974,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.3809237473473714,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 47003.899999999994,
+      "tick": 2743,
+      "state": "Cruising",
+      "ship": {
+        "x": -13.221536457583838,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.23026967229917256,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 48002.899999999994,
+      "tick": 2803,
+      "state": "Cruising",
+      "ship": {
+        "x": -16.00631476467533,
+        "z": -29.18572566173725,
+        "heading": 3.3543859649144987,
+        "speed": 2.8
+      },
+      "gust": 0.20173673489930105,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 49001.799999999996,
+      "tick": 2863,
+      "state": "Cruising",
+      "ship": {
+        "x": -18.617192043176964,
+        "z": -28.202501890178844,
+        "heading": 3.649122807019853,
+        "speed": 2.8
+      },
+      "gust": 0.2870815799674841,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 80
+    },
+    {
+      "elapsed": 50000.899999999994,
+      "tick": 2923,
+      "state": "Cruising",
+      "ship": {
+        "x": -20.829869933439603,
+        "z": -26.503247435337983,
+        "heading": 3.9438596491252067,
+        "speed": 2.8
+      },
+      "gust": 0.4328711037253826,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 79
+    },
+    {
+      "elapsed": 51016.6,
+      "tick": 2983,
+      "state": "Cruising",
+      "ship": {
+        "x": -22.453520985785353,
+        "z": -24.23451069244114,
+        "heading": 4.238596491230561,
+        "speed": 2.8
+      },
+      "gust": 0.5934866807467961,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 69
+    },
+    {
+      "elapsed": 52015.6,
+      "tick": 3043,
+      "state": "Cruising",
+      "ship": {
+        "x": -23.348117051133197,
+        "z": -21.591953781376066,
+        "heading": 4.533333333335915,
+        "speed": 2.8
+      },
+      "gust": 0.7233096856055246,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 46
+    },
+    {
+      "elapsed": 53014.799999999996,
+      "tick": 3103,
+      "state": "Cruising",
+      "ship": {
+        "x": -23.436505695143968,
+        "z": -18.8034781053187,
+        "heading": 4.828070175441269,
+        "speed": 2.8
+      },
+      "gust": 0.7767214928753674,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 43
+    },
+    {
+      "elapsed": 54013.899999999994,
+      "tick": 3163,
+      "state": "Cruising",
+      "ship": {
+        "x": -22.71106403714837,
+        "z": -16.109569504568068,
+        "heading": 5.122807017546624,
+        "speed": 2.8
+      },
+      "gust": 0.7216914606099861,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 43
+    },
+    {
+      "elapsed": 55012.7,
+      "tick": 3223,
+      "state": "Cruising",
+      "ship": {
+        "x": -21.23435616841997,
+        "z": -13.74255809378246,
+        "heading": 5.417543859651977,
+        "speed": 2.8
+      },
+      "gust": 0.5916802688435674,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 43
+    },
+    {
+      "elapsed": 56011.799999999996,
+      "tick": 3283,
+      "state": "Cruising",
+      "ship": {
+        "x": -19.13373745222644,
+        "z": -11.906581471509977,
+        "heading": 5.712280701757331,
+        "speed": 2.8
+      },
+      "gust": 0.43930627512069875,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 46
+    },
+    {
+      "elapsed": 57010.7,
+      "tick": 3343,
+      "state": "Cruising",
+      "ship": {
+        "x": -16.590371045720577,
+        "z": -10.75997933013866,
+        "heading": 6.007017543862423,
+        "speed": 2.8
+      },
+      "gust": 0.31718783698596825,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 55
+    },
+    {
+      "elapsed": 58009.799999999996,
+      "tick": 3403,
+      "state": "Cruising",
+      "ship": {
+        "x": -13.82420830102376,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 2.7814537668882497
+      },
+      "gust": 0.2779187903369974,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 53
+    },
+    {
+      "elapsed": 59008.7,
+      "tick": 3463,
+      "state": "Cruising",
+      "ship": {
+        "x": -11.299320577568267,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 2.2284016054693114
+      },
+      "gust": 0.3510414924779677,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 53
+    },
+    {
+      "elapsed": 60007.899999999994,
+      "tick": 3523,
+      "state": "Cruising",
+      "ship": {
+        "x": -9.405104176331946,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 1.5894019585404817
+      },
+      "gust": 0.5017591163890214,
+      "mode": "inspect",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 1.2833333333333332,
+      "calls": 54
+    }
+  ],
+  "end": {
+    "tick": 3523,
+    "state": "Cruising",
+    "ship": {
+      "x": -9.405104176331946,
+      "z": -10.4,
+      "heading": 0,
+      "speed": 1.5894019585404817
+    },
+    "gust": 0.5017591163890214,
+    "mode": "inspect",
+    "progress": 1,
+    "eventId": 4,
+    "dropped": 1.2833333333333332,
+    "calls": 54
+  }
+}
