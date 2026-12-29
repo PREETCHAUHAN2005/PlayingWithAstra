@@ -1,0 +1,8 @@
+node_modules/
+dist/*
+!dist/index.html
+*.zip
+!Last-Ferry.zip
+.tmp/
+*.log
+.DS_Store
