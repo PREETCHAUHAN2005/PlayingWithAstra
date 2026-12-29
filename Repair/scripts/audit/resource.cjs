@@ -27,7 +27,7 @@ const { launch } = require('./browser.cjs'),
     await c.send('WebAudio.enable');
     await c.send('Performance.enable');
     await go('#test');
-    await refs(p, ctx);
+    await refs(p, ctx, c);
     result.environment = await env(p);
     await p.evaluate(() => {
       const oldStart = AudioScheduledSourceNode.prototype.start,

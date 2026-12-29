@@ -201,16 +201,24 @@ function check(name) {
       for (const s of r.series) {
         assert.ok(s.sameObjects && s.reduced && s.canvases === 1 && s.contexts === 1);
         assert.equal(s.glError, 0);
+        // The page-wide metric can fall when Edge collects a detached listener.
+        // Match each monitored target and event type, and forbid overall growth.
+        assert.deepEqual(s.targets, r.series[0].targets);
+        assert.ok(s.allListeners <= r.series[0].allListeners, 'listener count grew');
       }
-      for (const k of ['textures', 'programs', 'cdpAudioNodes', 'allListeners']) {
+      for (const k of ['textures', 'programs', 'cdpAudioNodes']) {
         assert.equal(new Set(r.series.map((s) => s[k])).size, 1, k);
       }
+      assert.equal(r.series.at(-2).allListeners, r.series.at(-1).allListeners);
       assert.equal(r.series.at(-2).geometries, r.series.at(-1).geometries);
       break;
     }
     case 'native3': {
       const a = read('recovery');
       assert.equal(a.hidden.visible, 'hidden');
+      assert.equal(a.endHidden.visible, 'hidden', 'Tab returned early. Keep the test window in front.');
+      assert.equal(a.hidden.online, false);
+      assert.equal(a.idle.online, false);
       assert.equal(a.endHidden.tick, a.hidden.tick);
       const back = a.events.findLast((e) => e.type === 'first rAF on return');
       assert.equal(back.tick, a.hidden.tick);

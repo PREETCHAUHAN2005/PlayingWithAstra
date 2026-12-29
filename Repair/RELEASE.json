@@ -1,0 +1,66 @@
+{
+  "filename": "Last-Ferry.zip",
+  "bytes": 6428008,
+  "limit": 10000000,
+  "sha256": "48c6edaca7adafd1ae3c45549702225a24ee1c0135c3f493e74cc27832718e37",
+  "count": 152,
+  "largestEntries": [
+    {
+      "name": "verification/docked.jpg",
+      "compressedBytes": 255008,
+      "originalBytes": 255363
+    },
+    {
+      "name": "verification/opening.jpg",
+      "compressedBytes": 251673,
+      "originalBytes": 252013
+    },
+    {
+      "name": "verification/quay.jpg",
+      "compressedBytes": 245817,
+      "originalBytes": 246098
+    }
+  ],
+  "smoke": {
+    "browser": "159.0.4402.78",
+    "environment": {
+      "scheme": "file:",
+      "fragment": "",
+      "offline": true,
+      "webGL2": true,
+      "debug": false,
+      "size": [
+        1366,
+        768
+      ]
+    },
+    "network": [],
+    "errors": [],
+    "views": [
+      "walk",
+      "map",
+      "inspect",
+      "walk"
+    ],
+    "selected": "Signal"
+  },
+  "gameSha256": "4cd7001fd8fccb05a50d752b9b7ed967e4fdd2fbad6d287719d674c6cffbb319",
+  "htmlBytes": 666991,
+  "largestMinifiedScriptInputs": [
+    {
+      "name": "node_modules/three/build/three.module.js",
+      "bytes": 355382
+    },
+    {
+      "name": "node_modules/three/build/three.core.js",
+      "bytes": 190922
+    },
+    {
+      "name": "src/ui/controls.ts",
+      "bytes": 9686
+    }
+  ],
+  "originalBytes": 2215657,
+  "deltaBytes": 4212351,
+  "remainingBytes": 3571992
+}

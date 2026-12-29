@@ -19,8 +19,8 @@ function schedule() {
 }
 // Read the objects closed over by the shipped #test snapshot in Chromium DevTools.
 // No assumptions about identifier mangling. Seed and pose are test fixtures only.
-async function refs(p, ctx) {
-  const session = await ctx.newCDPSession(p);
+async function refs(p, ctx, existing) {
+  const session = existing ?? (await ctx.newCDPSession(p));
   const props = (o) =>
     session.send('Runtime.getProperties', { objectId: o.objectId, ownProperties: true });
   const fn = (await session.send('Runtime.evaluate', { expression: 'ferryTest.snapshot' })).result;
@@ -38,7 +38,16 @@ async function refs(p, ctx) {
  }`,
   });
   if (!result.result.value) throw Error('No test closure');
-  await session.detach();
+  // Edge resets navigator.onLine when an auxiliary CDP session detaches.
+  // The disposable context will close this session with the page.
+  await ctx.setOffline(true);
+  await session.send('Network.emulateNetworkConditions', {
+    offline: true,
+    latency: 0,
+    downloadThroughput: 0,
+    uploadThroughput: 0,
+  });
+  if (await p.evaluate(() => navigator.onLine)) throw Error('Offline fixture unavailable');
 }
 async function env(p) {
   return p.evaluate(() => {

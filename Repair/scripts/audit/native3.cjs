@@ -106,6 +106,9 @@ const connect = async (targetId) => {
     connect((await send('Target.createTarget', { url: 'about:blank', background: true })).targetId);
   const game = await newTab(),
     other = await newTab();
+  await other.evaluate(`document.title = 'The Last Ferry · Tab recovery test';
+    document.body.style.cssText = 'background:#112638;color:#faf3d6;padding:10vw;font:22px system-ui';
+    document.body.textContent = 'Checking The Last Ferry while the game tab is hidden. This test window will close automatically.';`);
   const { c, evaluate, key, press } = game;
   const until = async (expr, n = 5000) => {
     const t = Date.now();
@@ -132,6 +135,7 @@ const connect = async (targetId) => {
     ),
   );
   await until('!!window.ferryTest && ferryTest.snapshot().tick>0', 13000);
+  await evaluate("document.title = 'The Last Ferry · Automated game test'");
   await evaluate(`window.samples=[];window.read=type=>{const s=ferryTest.snapshot(),a=document.activeElement;return {type,now:performance.now(),visible:document.visibilityState,focus:document.hasFocus(),element:a.id||a.tagName,outline:getComputedStyle(a).outlineStyle,keyboard:a.matches(':focus-visible'),online:navigator.onLine,tick:s.tick,background:s.background,dropped:s.dropped,player:s.player,service:s.state,target:s.target,sounds:s.sounds,master:window.g?.master.gain.value,partial:window.g?Math.max(...g.partials.map(p=>p.envelope.gain.value)):null}};
  for(const name of ['blur','focus','visibilitychange','keydown','keyup'])window.addEventListener(name,e=>{if(e.target===window||name==='visibilitychange'||e.code==='KeyW'){samples.push({...read(name),trusted:e.isTrusted});if(name==='visibilitychange'&&!document.hidden)requestAnimationFrame(()=>samples.push(read('first rAF on return')))}},true);
  true`);

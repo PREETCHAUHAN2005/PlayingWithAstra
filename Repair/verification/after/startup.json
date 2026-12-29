@@ -1,0 +1,383 @@
+[
+  {
+    "hash": "",
+    "environment": {
+      "online": false,
+      "visibility": "visible",
+      "protocol": "file:",
+      "hash": "",
+      "buffer": [
+        1024,
+        768
+      ],
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "reduced": false
+    },
+    "log": {
+      "requests": [],
+      "errors": [],
+      "warnings": [],
+      "version": "159.0.4402.78"
+    },
+    "additionalChanges": 0,
+    "first": [
+      {
+        "elapsed": 0,
+        "gap": 0
+      },
+      {
+        "elapsed": 16.799999999999955,
+        "gap": 16.799999999999955
+      },
+      {
+        "elapsed": 166.5,
+        "gap": 149.70000000000005
+      },
+      {
+        "elapsed": 299.8000000000002,
+        "gap": 133.30000000000018
+      },
+      {
+        "elapsed": 316.6999999999998,
+        "gap": 16.899999999999636
+      },
+      {
+        "elapsed": 333,
+        "gap": 16.300000000000182
+      },
+      {
+        "elapsed": 349.8000000000002,
+        "gap": 16.800000000000182
+      },
+      {
+        "elapsed": 366.5999999999999,
+        "gap": 16.799999999999727
+      }
+    ],
+    "gaps": [
+      {
+        "elapsed": 166.5,
+        "gap": 149.70000000000005
+      },
+      {
+        "elapsed": 299.8000000000002,
+        "gap": 133.30000000000018
+      },
+      {
+        "elapsed": 1132.1999999999998,
+        "gap": 182.89999999999964
+      }
+    ],
+    "hidden": 0,
+    "n": 217,
+    "end": {
+      "elapsed": 4012.8,
+      "gap": 16.600000000000364
+    },
+    "warm": {
+      "elapsed": 4012.8,
+      "gap": 16.600000000000364,
+      "n": 217
+    }
+  },
+  {
+    "hash": "#test",
+    "environment": {
+      "online": false,
+      "visibility": "visible",
+      "protocol": "file:",
+      "hash": "#test",
+      "buffer": [
+        1024,
+        768
+      ],
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "reduced": false
+    },
+    "log": {
+      "requests": [],
+      "errors": [],
+      "warnings": [],
+      "version": "159.0.4402.78"
+    },
+    "additionalChanges": 0,
+    "first": [
+      {
+        "elapsed": 0,
+        "gap": 0,
+        "tick": 0,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 216.39999999999986,
+        "gap": 216.39999999999986,
+        "tick": 12,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 249.79999999999973,
+        "gap": 33.399999999999864,
+        "tick": 14,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 266.7999999999997,
+        "gap": 17,
+        "tick": 16,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 283.0999999999999,
+        "gap": 16.300000000000182,
+        "tick": 16,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 299.6999999999998,
+        "gap": 16.59999999999991,
+        "tick": 17,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 316.4000000000001,
+        "gap": 16.700000000000273,
+        "tick": 18,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 333,
+        "gap": 16.59999999999991,
+        "tick": 19,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      }
+    ],
+    "gaps": [
+      {
+        "elapsed": 216.39999999999986,
+        "gap": 216.39999999999986,
+        "tick": 12,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      }
+    ],
+    "hidden": 0,
+    "n": 230,
+    "end": {
+      "elapsed": 4029.4,
+      "gap": 16.600000000000364,
+      "tick": 241,
+      "dropped": 0,
+      "calls": 63,
+      "mode": "walk",
+      "geometries": 42,
+      "textures": 7,
+      "programs": 26
+    },
+    "warm": {
+      "elapsed": 4012.7999999999997,
+      "gap": 16.699999999999818,
+      "tick": 240,
+      "dropped": 0,
+      "calls": 63,
+      "mode": "walk",
+      "geometries": 42,
+      "textures": 7,
+      "programs": 26,
+      "n": 229
+    }
+  },
+  {
+    "hash": "#test",
+    "environment": {
+      "online": false,
+      "visibility": "visible",
+      "protocol": "file:",
+      "hash": "#test",
+      "buffer": [
+        1024,
+        768
+      ],
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "reduced": false
+    },
+    "log": {
+      "requests": [],
+      "errors": [],
+      "warnings": [],
+      "version": "159.0.4402.78"
+    },
+    "additionalChanges": 50,
+    "first": [
+      {
+        "elapsed": 0,
+        "gap": 0,
+        "tick": 0,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 16.700000000000045,
+        "gap": 16.700000000000045,
+        "tick": 1,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 216.4000000000001,
+        "gap": 199.70000000000005,
+        "tick": 12,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 233.20000000000005,
+        "gap": 16.799999999999955,
+        "tick": 13,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 249.9000000000001,
+        "gap": 16.700000000000045,
+        "tick": 14,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 266.4000000000001,
+        "gap": 16.5,
+        "tick": 15,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 283.0999999999999,
+        "gap": 16.699999999999818,
+        "tick": 16,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      },
+      {
+        "elapsed": 299.5999999999999,
+        "gap": 16.5,
+        "tick": 17,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      }
+    ],
+    "gaps": [
+      {
+        "elapsed": 216.4000000000001,
+        "gap": 199.70000000000005,
+        "tick": 12,
+        "dropped": 0,
+        "calls": 63,
+        "mode": "walk",
+        "geometries": 42,
+        "textures": 7,
+        "programs": 26
+      }
+    ],
+    "hidden": 0,
+    "n": 3825,
+    "end": {
+      "elapsed": 64020.7,
+      "gap": 16.59999999999127,
+      "tick": 3841,
+      "dropped": 0,
+      "calls": 54,
+      "mode": "inspect",
+      "geometries": 60,
+      "textures": 12,
+      "programs": 26
+    },
+    "warm": {
+      "elapsed": 4012.7,
+      "gap": 16.599999999999454,
+      "tick": 240,
+      "dropped": 0,
+      "calls": 63,
+      "mode": "walk",
+      "geometries": 42,
+      "textures": 7,
+      "programs": 26,
+      "n": 222
+    }
+  }
+]

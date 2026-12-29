@@ -1,0 +1,1124 @@
+{
+  "environment": {
+    "online": false,
+    "visibility": "visible",
+    "protocol": "file:",
+    "hash": "#test",
+    "buffer": [
+      1024,
+      768
+    ],
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "reduced": false
+  },
+  "log": {
+    "requests": [],
+    "errors": [],
+    "warnings": [],
+    "version": "159.0.4402.78"
+  },
+  "frames": 3524,
+  "hidden": 0,
+  "elapsed": 60007.8,
+  "hitch": 1349,
+  "maxResidual": 51,
+  "issues": [],
+  "called": {
+    "tick": 120,
+    "state": "Called",
+    "ship": {
+      "x": -3.930000000000888,
+      "z": -10.4,
+      "heading": 0,
+      "speed": 0.86
+    },
+    "gust": 0.606493954140257,
+    "mode": "walk",
+    "progress": 1,
+    "eventId": 1,
+    "dropped": 0.85,
+    "calls": 54
+  },
+  "changes": [],
+  "events": [
+    {
+      "id": 1,
+      "type": "Called",
+      "tick": 120,
+      "observedMs": 2863.6
+    },
+    {
+      "id": 2,
+      "type": "Docked",
+      "tick": 666,
+      "observedMs": 11954.699999999999
+    },
+    {
+      "id": 3,
+      "type": "Departing",
+      "tick": 906,
+      "observedMs": 15950.800000000001
+    },
+    {
+      "id": 4,
+      "type": "Cruising",
+      "tick": 1338,
+      "observedMs": 23160.4
+    }
+  ],
+  "samples": [
+    {
+      "elapsed": 0,
+      "tick": 0,
+      "state": "Cruising",
+      "ship": {
+        "x": -5.650000000000006,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 0.86
+      },
+      "gust": 0.22,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 0,
+      "dropped": 0,
+      "calls": 54
+    },
+    {
+      "elapsed": 1948.1,
+      "tick": 65,
+      "state": "Cruising",
+      "ship": {
+        "x": -4.718333333333817,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 0.86
+      },
+      "gust": 0.36207385714435014,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 0,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 2014.4,
+      "tick": 69,
+      "state": "Cruising",
+      "ship": {
+        "x": -4.661000000000513,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 0.86
+      },
+      "gust": 0.3777478405667891,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 0,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 3013.5000000000005,
+      "tick": 129,
+      "state": "Called",
+      "ship": {
+        "x": -3.8006597533008346,
+        "z": -10.397993090842412,
+        "heading": -0.013587126271670056,
+        "speed": 0.8671645556814963
+      },
+      "gust": 0.6481603346876792,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 1,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 4012.7999999999997,
+      "tick": 189,
+      "state": "Called",
+      "ship": {
+        "x": -2.8118204633600214,
+        "z": -10.261183696429756,
+        "heading": -0.10389690107640255,
+        "speed": 1.2053284587249717
+      },
+      "gust": 0.8745924823029538,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 1,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 5011.5,
+      "tick": 249,
+      "state": "Called",
+      "ship": {
+        "x": -1.3946414374155438,
+        "z": -9.768714589235831,
+        "heading": -0.1911721961728693,
+        "speed": 1.8134047047614252
+      },
+      "gust": 0.9033612807532262,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 1,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 6010.5,
+      "tick": 309,
+      "state": "Called",
+      "ship": {
+        "x": 0.44135160764588477,
+        "z": -8.840644502693115,
+        "heading": -0.23353913199581475,
+        "speed": 2.2132893006659824
+      },
+      "gust": 0.7240976113253212,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 1,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 7009.5,
+      "tick": 369,
+      "state": "Called",
+      "ship": {
+        "x": 2.391249999999104,
+        "z": -7.843845318380762,
+        "heading": -0.1943672571524435,
+        "speed": 2.136259990137479
+      },
+      "gust": 0.4550507872599174,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 1,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 8008.5,
+      "tick": 429,
+      "state": "Called",
+      "ship": {
+        "x": 4.3218870418427,
+        "z": -7.232883037382304,
+        "heading": -0.06669849839315041,
+        "speed": 1.8773476868681462
+      },
+      "gust": 0.21727674739409175,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 1,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 9007.6,
+      "tick": 489,
+      "state": "Called",
+      "ship": {
+        "x": 5.971141624161049,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 1.3939391472866798
+      },
+      "gust": 0.13477000488680113,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 1,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 10006.6,
+      "tick": 549,
+      "state": "Called",
+      "ship": {
+        "x": 7.054189949358914,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0.7650712431547549
+      },
+      "gust": 0.45066003960331724,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 1,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 11005.6,
+      "tick": 609,
+      "state": "Called",
+      "ship": {
+        "x": 7.528514457710543,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0.21789438074273257
+      },
+      "gust": 0.8754515945476963,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 1,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 12004.6,
+      "tick": 669,
+      "state": "Docked",
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      },
+      "gust": 0.9421164459627677,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 2,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 13003.6,
+      "tick": 729,
+      "state": "Docked",
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      },
+      "gust": 0.8229596248871351,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 2,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 14002.8,
+      "tick": 789,
+      "state": "Docked",
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      },
+      "gust": 0.6339579509183109,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 2,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 15001.9,
+      "tick": 849,
+      "state": "Docked",
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      },
+      "gust": 0.4291848585542498,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 2,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 16000.699999999999,
+      "tick": 909,
+      "state": "Departing",
+      "ship": {
+        "x": 7.600041765022496,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0.0024980948026215514
+      },
+      "gust": 0.26271378229290665,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 3,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 17016.4,
+      "tick": 969,
+      "state": "Departing",
+      "ship": {
+        "x": 7.914489448302476,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0.8262448559670796
+      },
+      "gust": 0.18861815663223658,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 3,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 18015.4,
+      "tick": 1029,
+      "state": "Departing",
+      "ship": {
+        "x": 9.402417165113917,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 2.099648681603412
+      },
+      "gust": 0.43190082253868406,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 3,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 19014.5,
+      "tick": 1089,
+      "state": "Departing",
+      "ship": {
+        "x": 11.779449999999997,
+        "z": -7.3256503520627305,
+        "heading": 0.07719754531600738,
+        "speed": 2.496200963585832
+      },
+      "gust": 0.8302565295272715,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 3,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 20013.5,
+      "tick": 1149,
+      "state": "Departing",
+      "ship": {
+        "x": 14.237949999999984,
+        "z": -7.9932389428953385,
+        "heading": 0.1512391358878643,
+        "speed": 2.601799697535742
+      },
+      "gust": 0.8626867436770511,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 3,
+      "dropped": 0.85,
+      "calls": 52
+    },
+    {
+      "elapsed": 21012.5,
+      "tick": 1209,
+      "state": "Departing",
+      "ship": {
+        "x": 16.722610386123563,
+        "z": -8.93613870303661,
+        "heading": 0.17047537707563803,
+        "speed": 2.7228814873507496
+      },
+      "gust": 0.7249278628957538,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 3,
+      "dropped": 0.85,
+      "calls": 51
+    },
+    {
+      "elapsed": 22011.5,
+      "tick": 1269,
+      "state": "Departing",
+      "ship": {
+        "x": 19.336678574261555,
+        "z": -9.870616607405598,
+        "heading": 0.13127179563356428,
+        "speed": 2.813303302058771
+      },
+      "gust": 0.5236896898504346,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 3,
+      "dropped": 0.85,
+      "calls": 48
+    },
+    {
+      "elapsed": 23010.600000000002,
+      "tick": 1329,
+      "state": "Departing",
+      "ship": {
+        "x": 22.093260821570567,
+        "z": -10.389669589624345,
+        "heading": 0.02209483358541892,
+        "speed": 2.8013459740993336
+      },
+      "gust": 0.3224515168051154,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 3,
+      "dropped": 0.85,
+      "calls": 48
+    },
+    {
+      "elapsed": 24009.5,
+      "tick": 1389,
+      "state": "Cruising",
+      "ship": {
+        "x": 24.85518184927202,
+        "z": -10.696570288372946,
+        "heading": 0.250526315789548,
+        "speed": 2.8
+      },
+      "gust": 0.18469263602381814,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 48
+    },
+    {
+      "elapsed": 25008.600000000002,
+      "tick": 1449,
+      "state": "Cruising",
+      "ship": {
+        "x": 27.427109507464266,
+        "z": -11.777587064088943,
+        "heading": 0.5452631578949021,
+        "speed": 2.8
+      },
+      "gust": 0.16662450683188837,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 48
+    },
+    {
+      "elapsed": 26007.600000000002,
+      "tick": 1509,
+      "state": "Cruising",
+      "ship": {
+        "x": 29.57410963972479,
+        "z": -13.559103154509383,
+        "heading": 0.8400000000002562,
+        "speed": 2.8
+      },
+      "gust": 0.23722215158457402,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 48
+    },
+    {
+      "elapsed": 27006.600000000002,
+      "tick": 1569,
+      "state": "Cruising",
+      "ship": {
+        "x": 31.11101902753888,
+        "z": -15.887475693860111,
+        "heading": 1.1347368421056103,
+        "speed": 2.8
+      },
+      "gust": 0.354655307002456,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 48
+    },
+    {
+      "elapsed": 28005.600000000002,
+      "tick": 1629,
+      "state": "Cruising",
+      "ship": {
+        "x": 31.90529036243781,
+        "z": -18.561899406533836,
+        "heading": 1.4294736842109643,
+        "speed": 2.8
+      },
+      "gust": 0.48586361261598393,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 48
+    },
+    {
+      "elapsed": 29004.7,
+      "tick": 1689,
+      "state": "Cruising",
+      "ship": {
+        "x": 31.888423491797447,
+        "z": -21.35172460841091,
+        "heading": 1.7242105263163185,
+        "speed": 2.8
+      },
+      "gust": 0.5977867079556076,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 48
+    },
+    {
+      "elapsed": 30003.7,
+      "tick": 1749,
+      "state": "Cruising",
+      "ship": {
+        "x": 31.061873061105295,
+        "z": -24.01634907236005,
+        "heading": 2.0189473684216726,
+        "speed": 2.8
+      },
+      "gust": 0.6573642325517763,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 48
+    },
+    {
+      "elapsed": 31002.800000000003,
+      "tick": 1809,
+      "state": "Cruising",
+      "ship": {
+        "x": 29.496923061317855,
+        "z": -26.325968228523884,
+        "heading": 2.3136842105270268,
+        "speed": 2.8
+      },
+      "gust": 0.6134077290950473,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 48
+    },
+    {
+      "elapsed": 32001.800000000003,
+      "tick": 1869,
+      "state": "Cruising",
+      "ship": {
+        "x": 27.32853910069066,
+        "z": -28.081394144832615,
+        "heading": 2.608421052632381,
+        "speed": 2.8
+      },
+      "gust": 0.46235393234779565,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 52
+    },
+    {
+      "elapsed": 33000.8,
+      "tick": 1929,
+      "state": "Cruising",
+      "ship": {
+        "x": 24.743728598129962,
+        "z": -29.13123404415324,
+        "heading": 2.903157894737735,
+        "speed": 2.8
+      },
+      "gust": 0.31222969742668083,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 34016.4,
+      "tick": 1989,
+      "state": "Cruising",
+      "ship": {
+        "x": 21.965130209093687,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.2938008168148803,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 35015.6,
+      "tick": 2049,
+      "state": "Cruising",
+      "ship": {
+        "x": 19.165130209092823,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.6799754359769434,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 36014.5,
+      "tick": 2109,
+      "state": "Cruising",
+      "ship": {
+        "x": 16.36513020909196,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.9970532047919177,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 37013.6,
+      "tick": 2169,
+      "state": "Cruising",
+      "ship": {
+        "x": 13.565130209091095,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.8394650299768385,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 38012.5,
+      "tick": 2229,
+      "state": "Cruising",
+      "ship": {
+        "x": 10.76513020909023,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.4874553209947169,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 39011.5,
+      "tick": 2289,
+      "state": "Cruising",
+      "ship": {
+        "x": 7.9651302090893665,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.2184522682791218,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 40010.5,
+      "tick": 2349,
+      "state": "Cruising",
+      "ship": {
+        "x": 5.1651302090885025,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.23273117697758533,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 41009.700000000004,
+      "tick": 2409,
+      "state": "Cruising",
+      "ship": {
+        "x": 2.3651302090876385,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.38554267776429163,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 42008.5,
+      "tick": 2469,
+      "state": "Cruising",
+      "ship": {
+        "x": -0.43486979091322553,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.5675125567929844,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 43007.6,
+      "tick": 2529,
+      "state": "Cruising",
+      "ship": {
+        "x": -3.2348697909140895,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.6814462199237089,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 44006.9,
+      "tick": 2589,
+      "state": "Cruising",
+      "ship": {
+        "x": -6.034869790914954,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.6432361393653319,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 45005.6,
+      "tick": 2649,
+      "state": "Cruising",
+      "ship": {
+        "x": -8.834869790915818,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.4863114820223532,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 46004.8,
+      "tick": 2709,
+      "state": "Cruising",
+      "ship": {
+        "x": -11.634869790916682,
+        "z": -29.4,
+        "heading": 3.141592653589793,
+        "speed": 2.8
+      },
+      "gust": 0.30617232852423254,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 47003.8,
+      "tick": 2769,
+      "state": "Cruising",
+      "ship": {
+        "x": -14.434717934288093,
+        "z": -29.390048488685835,
+        "heading": 3.187368421054798,
+        "speed": 2.8
+      },
+      "gust": 0.1988786629612131,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 48002.8,
+      "tick": 2829,
+      "state": "Cruising",
+      "ship": {
+        "x": -17.17271797700301,
+        "z": -28.854544133477813,
+        "heading": 3.482105263160152,
+        "speed": 2.8
+      },
+      "gust": 0.22837329540761014,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 49001.8,
+      "tick": 2889,
+      "state": "Cruising",
+      "ship": {
+        "x": -19.637094062628158,
+        "z": -27.546775171867047,
+        "heading": 3.776842105265506,
+        "speed": 2.8
+      },
+      "gust": 0.34551178802977556,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 50000.8,
+      "tick": 2949,
+      "state": "Cruising",
+      "ship": {
+        "x": -21.615311594267826,
+        "z": -25.57952720939076,
+        "heading": 4.071578947370861,
+        "speed": 2.8
+      },
+      "gust": 0.5033268883236363,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 51016.6,
+      "tick": 3009,
+      "state": "Cruising",
+      "ship": {
+        "x": -22.936763630833944,
+        "z": -23.12246114120926,
+        "heading": 4.366315789476214,
+        "speed": 2.8
+      },
+      "gust": 0.656199970862992,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 52015.700000000004,
+      "tick": 3069,
+      "state": "Cruising",
+      "ship": {
+        "x": -23.48748450063101,
+        "z": -20.387481128133555,
+        "heading": 4.661052631581568,
+        "speed": 2.8
+      },
+      "gust": 0.7585124102216423,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 52
+    },
+    {
+      "elapsed": 53014.5,
+      "tick": 3129,
+      "state": "Cruising",
+      "ship": {
+        "x": -23.21997851550204,
+        "z": -17.610459396804497,
+        "heading": 4.955789473686923,
+        "speed": 2.8
+      },
+      "gust": 0.7654549118708087,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 51
+    },
+    {
+      "elapsed": 54013.6,
+      "tick": 3189,
+      "state": "Cruising",
+      "ship": {
+        "x": -22.15731613009404,
+        "z": -15.030893967707456,
+        "heading": 5.250526315792277,
+        "speed": 2.8
+      },
+      "gust": 0.6714726788120036,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 50
+    },
+    {
+      "elapsed": 55012.6,
+      "tick": 3249,
+      "state": "Cruising",
+      "ship": {
+        "x": -20.391144282159868,
+        "z": -12.871253684716226,
+        "heading": 5.545263157897631,
+        "speed": 2.8
+      },
+      "gust": 0.5253105745214821,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 49
+    },
+    {
+      "elapsed": 56011.700000000004,
+      "tick": 3309,
+      "state": "Cruising",
+      "ship": {
+        "x": -18.073782507642157,
+        "z": -11.317791887839773,
+        "heading": 5.8400000000029255,
+        "speed": 2.8
+      },
+      "gust": 0.3795869565438323,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 50
+    },
+    {
+      "elapsed": 57010.6,
+      "tick": 3369,
+      "state": "Cruising",
+      "ship": {
+        "x": -15.405086483394598,
+        "z": -10.504483410999594,
+        "heading": 6.13473684210792,
+        "speed": 2.8
+      },
+      "gust": 0.2869201824236418,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 51
+    },
+    {
+      "elapsed": 58009.700000000004,
+      "tick": 3429,
+      "state": "Cruising",
+      "ship": {
+        "x": -12.66177445347273,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 2.5792857657999595
+      },
+      "gust": 0.29713737201478113,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 59008.6,
+      "tick": 3489,
+      "state": "Cruising",
+      "ship": {
+        "x": -10.3990556440572,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 1.9383702840276706
+      },
+      "gust": 0.40951622423352263,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    },
+    {
+      "elapsed": 60007.8,
+      "tick": 3549,
+      "state": "Cruising",
+      "ship": {
+        "x": -8.767579508141864,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 1.3691611103287156
+      },
+      "gust": 0.5796134665374001,
+      "mode": "walk",
+      "progress": 1,
+      "eventId": 4,
+      "dropped": 0.85,
+      "calls": 54
+    }
+  ],
+  "end": {
+    "tick": 3549,
+    "state": "Cruising",
+    "ship": {
+      "x": -8.767579508141864,
+      "z": -10.4,
+      "heading": 0,
+      "speed": 1.3691611103287156
+    },
+    "gust": 0.5796134665374001,
+    "mode": "walk",
+    "progress": 1,
+    "eventId": 4,
+    "dropped": 0.85,
+    "calls": 54
+  }
+}
