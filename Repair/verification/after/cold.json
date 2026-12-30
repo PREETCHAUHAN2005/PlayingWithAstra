@@ -1,0 +1,308 @@
+[
+  {
+    "hash": "",
+    "browser": "159.0.4402.78",
+    "errors": [],
+    "first": [
+      {
+        "ms": 1445.7,
+        "gap": 0,
+        "observedMs": 1473.2000000476837
+      },
+      {
+        "ms": 1462,
+        "gap": 16.299999999999955,
+        "observedMs": 1649.2000000476837
+      },
+      {
+        "ms": 1645.3,
+        "gap": 183.29999999999995,
+        "observedMs": 1668
+      },
+      {
+        "ms": 1662.1,
+        "gap": 16.799999999999955,
+        "observedMs": 1675
+      },
+      {
+        "ms": 1678.8,
+        "gap": 16.700000000000045,
+        "observedMs": 1686.9000000953674
+      },
+      {
+        "ms": 1695.2,
+        "gap": 16.40000000000009,
+        "observedMs": 1702.2000000476837
+      }
+    ],
+    "gaps": [
+      {
+        "ms": 1645.3,
+        "gap": 183.29999999999995,
+        "observedMs": 1668
+      }
+    ],
+    "hidden": 0,
+    "gl": {},
+    "n": 232,
+    "domMs": 1459,
+    "maxGap": 183.29999999999995,
+    "end": {
+      "ms": 5458.1,
+      "gap": 16.600000000000364,
+      "observedMs": 5460.700000047684
+    },
+    "paint": [
+      [
+        "first-paint",
+        1648
+      ],
+      [
+        "first-contentful-paint",
+        1648
+      ]
+    ]
+  },
+  {
+    "hash": "#test",
+    "browser": "159.0.4402.78",
+    "errors": [],
+    "first": [
+      {
+        "ms": 1289.1,
+        "gap": 0,
+        "observedMs": 1318.3999999761581,
+        "tick": 0,
+        "dropped": 0,
+        "draws": 63
+      },
+      {
+        "ms": 1305.4,
+        "gap": 16.300000000000182,
+        "observedMs": 1525.1999999284744,
+        "tick": 0,
+        "dropped": 0,
+        "draws": 63
+      },
+      {
+        "ms": 1521.8,
+        "gap": 216.39999999999986,
+        "observedMs": 1540.7999999523163,
+        "tick": 13,
+        "dropped": 0,
+        "draws": 63
+      },
+      {
+        "ms": 1538.4,
+        "gap": 16.600000000000136,
+        "observedMs": 1548.5999999046326,
+        "tick": 14,
+        "dropped": 0,
+        "draws": 63
+      },
+      {
+        "ms": 1555,
+        "gap": 16.59999999999991,
+        "observedMs": 1560.0999999046326,
+        "tick": 15,
+        "dropped": 0,
+        "draws": 63
+      },
+      {
+        "ms": 1571.8,
+        "gap": 16.799999999999955,
+        "observedMs": 1577.0999999046326,
+        "tick": 16,
+        "dropped": 0,
+        "draws": 63
+      }
+    ],
+    "gaps": [
+      {
+        "ms": 1521.8,
+        "gap": 216.39999999999986,
+        "observedMs": 1540.7999999523163,
+        "tick": 13,
+        "dropped": 0,
+        "draws": 63
+      }
+    ],
+    "hidden": 0,
+    "gl": {},
+    "n": 230,
+    "domMs": 1303.6999999284744,
+    "maxGap": 216.39999999999986,
+    "end": {
+      "ms": 5301.5,
+      "gap": 16.699999999999818,
+      "observedMs": 5304.599999904633,
+      "tick": 240,
+      "dropped": 0,
+      "draws": 63
+    },
+    "paint": [
+      [
+        "first-paint",
+        1524
+      ],
+      [
+        "first-contentful-paint",
+        1524
+      ]
+    ]
+  },
+  {
+    "hash": "#test",
+    "browser": "159.0.4402.78",
+    "errors": [],
+    "first": [
+      {
+        "ms": 1720.8,
+        "gap": 0,
+        "observedMs": 1749.6000000238419,
+        "tick": 0,
+        "dropped": 0,
+        "draws": 63
+      },
+      {
+        "ms": 1737.5,
+        "gap": 16.700000000000045,
+        "observedMs": 2027.1999999284744,
+        "tick": 1,
+        "dropped": 0,
+        "draws": 63
+      },
+      {
+        "ms": 2020.5,
+        "gap": 283,
+        "observedMs": 2048.7999999523163,
+        "tick": 17,
+        "dropped": 0,
+        "draws": 63
+      },
+      {
+        "ms": 2037.3,
+        "gap": 16.799999999999955,
+        "observedMs": 2057.899999976158,
+        "tick": 18,
+        "dropped": 0,
+        "draws": 63
+      },
+      {
+        "ms": 2053.9,
+        "gap": 16.600000000000136,
+        "observedMs": 2069.100000023842,
+        "tick": 19,
+        "dropped": 0,
+        "draws": 63
+      },
+      {
+        "ms": 2070.5,
+        "gap": 16.59999999999991,
+        "observedMs": 2080.5,
+        "tick": 20,
+        "dropped": 0,
+        "draws": 63
+      }
+    ],
+    "gaps": [
+      {
+        "ms": 2020.5,
+        "gap": 283,
+        "observedMs": 2048.7999999523163,
+        "tick": 17,
+        "dropped": 0,
+        "draws": 63
+      }
+    ],
+    "hidden": 0,
+    "gl": {
+      "compileShader": {
+        "n": 52,
+        "totalMs": 0.19999992847442627,
+        "worstMs": 0.10000002384185791
+      },
+      "linkProgram": {
+        "n": 26,
+        "totalMs": 0.7999999523162842,
+        "worstMs": 0.2999999523162842
+      },
+      "getProgramParameter": {
+        "n": 78,
+        "totalMs": 10.600000023841858,
+        "worstMs": 1.2999999523162842
+      },
+      "getShaderParameter": {
+        "n": 0,
+        "totalMs": 0,
+        "worstMs": 0
+      },
+      "getUniformLocation": {
+        "n": 192,
+        "totalMs": 0.30000007152557373,
+        "worstMs": 0.10000002384185791
+      },
+      "getActiveUniform": {
+        "n": 192,
+        "totalMs": 1.100000023841858,
+        "worstMs": 0.10000002384185791
+      },
+      "getAttribLocation": {
+        "n": 66,
+        "totalMs": 0.29999983310699463,
+        "worstMs": 0.10000002384185791
+      },
+      "bufferData": {
+        "n": 149,
+        "totalMs": 5.900000214576721,
+        "worstMs": 0.5999999046325684
+      },
+      "texImage2D": {
+        "n": 8,
+        "totalMs": 0.20000004768371582,
+        "worstMs": 0.10000002384185791
+      },
+      "texSubImage2D": {
+        "n": 6,
+        "totalMs": 1.2000000476837158,
+        "worstMs": 0.3999999761581421
+      },
+      "drawArrays": {
+        "n": 96,
+        "totalMs": 0.20000004768371582,
+        "worstMs": 0.10000002384185791
+      },
+      "drawElements": {
+        "n": 152,
+        "totalMs": 0.5000001192092896,
+        "worstMs": 0.10000002384185791
+      },
+      "readPixels": {
+        "n": 0,
+        "totalMs": 0,
+        "worstMs": 0
+      }
+    },
+    "n": 226,
+    "domMs": 1731.2999999523163,
+    "maxGap": 283,
+    "end": {
+      "ms": 5733.6,
+      "gap": 16.700000000000728,
+      "observedMs": 5735.699999928474,
+      "tick": 240,
+      "dropped": 0,
+      "draws": 63
+    },
+    "paint": [
+      [
+        "first-paint",
+        2024
+      ],
+      [
+        "first-contentful-paint",
+        2024
+      ]
+    ]
+  }
+]

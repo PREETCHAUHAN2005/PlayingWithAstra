@@ -1,0 +1,45 @@
+{
+  "browser": "159.0.4402.78",
+  "method": "Real-time Web Audio analyser at the master gain. Bell bin near 392 Hz. Browser gesture, fixed scene snapshots, independent node creation counters. No human listening test.",
+  "sampleRate": 48000,
+  "contexts": 1,
+  "startNodes": 43,
+  "endNodes": 43,
+  "open": {
+    "rms": 0.0014424234695968525,
+    "bellDb": -91.30406188964844
+  },
+  "bell": {
+    "rms": 0.043904607261426684,
+    "bellDb": -40.983497619628906
+  },
+  "decay": {
+    "rms": 0.01661251686857993,
+    "bellDb": -71.70394134521484
+  },
+  "muted": {
+    "rms": 0,
+    "bellDb": null
+  },
+  "unmuted": {
+    "rms": 0.016420370177504483,
+    "bellDb": -65.72730255126953
+  },
+  "zeroVolume": {
+    "rms": 0,
+    "bellDb": null
+  },
+  "underRoof": {
+    "rms": 0.008450041018841968,
+    "bellDb": -69.5962905883789
+  },
+  "openLowpass": 8134.53564453125,
+  "shelteredLowpass": 1302.82666015625,
+  "moving": 307.0078125,
+  "idle": 38.00274658203125,
+  "port": -0.09927752614021301,
+  "starboard": 0.17998534440994263,
+  "bellsBeforeNewArrival": 1,
+  "bells": 2,
+  "errors": []
+}

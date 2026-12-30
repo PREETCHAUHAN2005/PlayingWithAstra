@@ -1,0 +1,4104 @@
+{
+  "log": {
+    "requests": [],
+    "errors": [],
+    "warnings": [],
+    "version": "159.0.4402.78"
+  },
+  "series": [
+    {
+      "n": 0,
+      "tick": 1800,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 63,
+      "triangles": 157046,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 3465,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 10,
+      "tick": 1886,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 51,
+      "triangles": 92578,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 3603,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 20,
+      "tick": 1969,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 48,
+      "triangles": 123480,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 3744,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 30,
+      "tick": 2067,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 63,
+      "triangles": 157046,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 3915,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 40,
+      "tick": 2165,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 51,
+      "triangles": 92578,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 4073,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 50,
+      "tick": 2272,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 69,
+      "triangles": 159188,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 4250,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 60,
+      "tick": 2387,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 63,
+      "triangles": 157046,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 4446,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 70,
+      "tick": 2487,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 51,
+      "triangles": 92578,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 4609,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 80,
+      "tick": 2609,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 70,
+      "triangles": 152230,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 4813,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 90,
+      "tick": 2711,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 63,
+      "triangles": 157046,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 4986,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 100,
+      "tick": 2817,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 51,
+      "triangles": 92578,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 5159,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 110,
+      "tick": 2912,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 72,
+      "triangles": 157696,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 5321,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 120,
+      "tick": 3010,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 63,
+      "triangles": 157046,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 5485,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 130,
+      "tick": 3101,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 51,
+      "triangles": 92578,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 5631,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 140,
+      "tick": 3193,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 42,
+      "triangles": 108000,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 5782,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 150,
+      "tick": 3282,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 63,
+      "triangles": 157046,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 5935,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 160,
+      "tick": 3368,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 51,
+      "triangles": 92578,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 6074,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 170,
+      "tick": 3463,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 49,
+      "triangles": 148828,
+      "geometries": 57,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 6230,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 180,
+      "tick": 3552,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 63,
+      "triangles": 157046,
+      "geometries": 58,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 6381,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 190,
+      "tick": 3637,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 51,
+      "triangles": 92578,
+      "geometries": 58,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 6520,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": 200,
+      "tick": 3716,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 53,
+      "triangles": 137626,
+      "geometries": 58,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 6653,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    },
+    {
+      "n": "idle",
+      "tick": 3772,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "drawCalls": 52,
+      "triangles": 135066,
+      "geometries": 58,
+      "textures": 12,
+      "programs": 26,
+      "canvases": 1,
+      "sameObjects": true,
+      "player": {
+        "x": 0,
+        "z": 7.8,
+        "yaw": 0.105,
+        "pitch": -0.084
+      },
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "sources": {
+        "started": 10,
+        "stopped": 0
+      },
+      "glError": 0,
+      "reduced": true,
+      "focus": "settings",
+      "focusVisible": true,
+      "frame": 6765,
+      "targets": {
+        "window": {
+          "total": 17,
+          "types": {
+            "mousemove": 1,
+            "pointerdown": 1,
+            "pointerup": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "click": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1,
+            "resize": 1,
+            "blur": 1,
+            "keydown": 1,
+            "keyup": 1,
+            "__playwright_global_listeners_check__": 1
+          }
+        },
+        "document": {
+          "total": 57,
+          "types": {
+            "pointerlockerror": 1,
+            "pointerlockchange": 1,
+            "visibilitychange": 2,
+            "keydown": 1,
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 5,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 5,
+            "click": 31,
+            "close": 2,
+            "input": 1,
+            "change": 2
+          }
+        },
+        "document.getElementById(\"world\")": {
+          "total": 8,
+          "types": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 1,
+            "webglcontextcreationerror": 1,
+            "wheel": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "pointerup": 1,
+            "lostpointercapture": 1
+          }
+        }
+      },
+      "allListeners": 87,
+      "contexts": 1,
+      "cdpAudioNodes": 44,
+      "created": 1,
+      "destroyed": 0
+    }
+  ],
+  "checks": [
+    {
+      "i": -12,
+      "key": "1",
+      "tick": 168,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 288
+    },
+    {
+      "i": -11,
+      "key": "3",
+      "tick": 171,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 290
+    },
+    {
+      "i": -10,
+      "key": "2",
+      "tick": 197,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 308
+    },
+    {
+      "i": -9,
+      "key": "1",
+      "tick": 212,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 332
+    },
+    {
+      "i": -8,
+      "key": "3",
+      "tick": 224,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 346
+    },
+    {
+      "i": -7,
+      "key": "2",
+      "tick": 247,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 384
+    },
+    {
+      "i": -6,
+      "key": "1",
+      "tick": 263,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 414
+    },
+    {
+      "i": -5,
+      "key": "3",
+      "tick": 275,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 426
+    },
+    {
+      "i": -4,
+      "key": "2",
+      "tick": 286,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 448
+    },
+    {
+      "i": -3,
+      "key": "1",
+      "tick": 299,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 472
+    },
+    {
+      "i": -2,
+      "key": "3",
+      "tick": 308,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 481
+    },
+    {
+      "i": -1,
+      "key": "2",
+      "tick": 321,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 507
+    },
+    {
+      "i": 1,
+      "key": "1",
+      "tick": 1805,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3474
+    },
+    {
+      "i": 2,
+      "key": "3",
+      "tick": 1812,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3481
+    },
+    {
+      "i": 3,
+      "key": "2",
+      "tick": 1819,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3495
+    },
+    {
+      "i": 4,
+      "key": "1",
+      "tick": 1827,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3511
+    },
+    {
+      "i": 5,
+      "key": "3",
+      "tick": 1835,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3520
+    },
+    {
+      "i": 6,
+      "key": "2",
+      "tick": 1845,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3540
+    },
+    {
+      "i": 7,
+      "key": "1",
+      "tick": 1853,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3554
+    },
+    {
+      "i": 8,
+      "key": "3",
+      "tick": 1860,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3561
+    },
+    {
+      "i": 9,
+      "key": "2",
+      "tick": 1868,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3577
+    },
+    {
+      "i": 10,
+      "key": "1",
+      "tick": 1877,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3594
+    },
+    {
+      "i": 11,
+      "key": "3",
+      "tick": 1889,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3607
+    },
+    {
+      "i": 12,
+      "key": "2",
+      "tick": 1897,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3623
+    },
+    {
+      "i": 13,
+      "key": "1",
+      "tick": 1906,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3640
+    },
+    {
+      "i": 14,
+      "key": "3",
+      "tick": 1913,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3647
+    },
+    {
+      "i": 15,
+      "key": "2",
+      "tick": 1921,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3663
+    },
+    {
+      "i": 16,
+      "key": "1",
+      "tick": 1929,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3679
+    },
+    {
+      "i": 17,
+      "key": "3",
+      "tick": 1937,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3688
+    },
+    {
+      "i": 18,
+      "key": "2",
+      "tick": 1946,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3706
+    },
+    {
+      "i": 19,
+      "key": "1",
+      "tick": 1954,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3721
+    },
+    {
+      "i": 20,
+      "key": "3",
+      "tick": 1962,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3730
+    },
+    {
+      "i": 21,
+      "key": "2",
+      "tick": 1978,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3762
+    },
+    {
+      "i": 22,
+      "key": "1",
+      "tick": 1988,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3780
+    },
+    {
+      "i": 23,
+      "key": "3",
+      "tick": 1996,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3789
+    },
+    {
+      "i": 24,
+      "key": "2",
+      "tick": 2005,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3807
+    },
+    {
+      "i": 25,
+      "key": "1",
+      "tick": 2014,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3823
+    },
+    {
+      "i": 26,
+      "key": "3",
+      "tick": 2023,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3834
+    },
+    {
+      "i": 27,
+      "key": "2",
+      "tick": 2033,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3854
+    },
+    {
+      "i": 28,
+      "key": "1",
+      "tick": 2041,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3870
+    },
+    {
+      "i": 29,
+      "key": "3",
+      "tick": 2049,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3879
+    },
+    {
+      "i": 30,
+      "key": "2",
+      "tick": 2059,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3899
+    },
+    {
+      "i": 31,
+      "key": "1",
+      "tick": 2079,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3936
+    },
+    {
+      "i": 32,
+      "key": "3",
+      "tick": 2089,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3948
+    },
+    {
+      "i": 33,
+      "key": "2",
+      "tick": 2100,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3970
+    },
+    {
+      "i": 34,
+      "key": "1",
+      "tick": 2109,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3986
+    },
+    {
+      "i": 35,
+      "key": "3",
+      "tick": 2117,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 3994
+    },
+    {
+      "i": 36,
+      "key": "2",
+      "tick": 2124,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4008
+    },
+    {
+      "i": 37,
+      "key": "1",
+      "tick": 2134,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4026
+    },
+    {
+      "i": 38,
+      "key": "3",
+      "tick": 2142,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4035
+    },
+    {
+      "i": 39,
+      "key": "2",
+      "tick": 2149,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4049
+    },
+    {
+      "i": 40,
+      "key": "1",
+      "tick": 2158,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4066
+    },
+    {
+      "i": 41,
+      "key": "3",
+      "tick": 2170,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4080
+    },
+    {
+      "i": 42,
+      "key": "2",
+      "tick": 2178,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4096
+    },
+    {
+      "i": 43,
+      "key": "1",
+      "tick": 2191,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4117
+    },
+    {
+      "i": 44,
+      "key": "3",
+      "tick": 2199,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4127
+    },
+    {
+      "i": 45,
+      "key": "2",
+      "tick": 2212,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4153
+    },
+    {
+      "i": 46,
+      "key": "1",
+      "tick": 2226,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4177
+    },
+    {
+      "i": 47,
+      "key": "3",
+      "tick": 2236,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4189
+    },
+    {
+      "i": 48,
+      "key": "2",
+      "tick": 2246,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4207
+    },
+    {
+      "i": 49,
+      "key": "1",
+      "tick": 2256,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4225
+    },
+    {
+      "i": 50,
+      "key": "3",
+      "tick": 2264,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4234
+    },
+    {
+      "i": 51,
+      "key": "2",
+      "tick": 2281,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4268
+    },
+    {
+      "i": 52,
+      "key": "1",
+      "tick": 2292,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4288
+    },
+    {
+      "i": 53,
+      "key": "3",
+      "tick": 2304,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4302
+    },
+    {
+      "i": 54,
+      "key": "2",
+      "tick": 2318,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4330
+    },
+    {
+      "i": 55,
+      "key": "1",
+      "tick": 2329,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4348
+    },
+    {
+      "i": 56,
+      "key": "3",
+      "tick": 2339,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4360
+    },
+    {
+      "i": 57,
+      "key": "2",
+      "tick": 2350,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4382
+    },
+    {
+      "i": 58,
+      "key": "1",
+      "tick": 2361,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4402
+    },
+    {
+      "i": 59,
+      "key": "3",
+      "tick": 2369,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4410
+    },
+    {
+      "i": 60,
+      "key": "2",
+      "tick": 2380,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4432
+    },
+    {
+      "i": 61,
+      "key": "1",
+      "tick": 2393,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4457
+    },
+    {
+      "i": 62,
+      "key": "3",
+      "tick": 2401,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4466
+    },
+    {
+      "i": 63,
+      "key": "2",
+      "tick": 2411,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4486
+    },
+    {
+      "i": 64,
+      "key": "1",
+      "tick": 2422,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4506
+    },
+    {
+      "i": 65,
+      "key": "3",
+      "tick": 2431,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4517
+    },
+    {
+      "i": 66,
+      "key": "2",
+      "tick": 2439,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4533
+    },
+    {
+      "i": 67,
+      "key": "1",
+      "tick": 2449,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4551
+    },
+    {
+      "i": 68,
+      "key": "3",
+      "tick": 2459,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4563
+    },
+    {
+      "i": 69,
+      "key": "2",
+      "tick": 2469,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4583
+    },
+    {
+      "i": 70,
+      "key": "1",
+      "tick": 2479,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4601
+    },
+    {
+      "i": 71,
+      "key": "3",
+      "tick": 2492,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4616
+    },
+    {
+      "i": 72,
+      "key": "2",
+      "tick": 2507,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4646
+    },
+    {
+      "i": 73,
+      "key": "1",
+      "tick": 2519,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4668
+    },
+    {
+      "i": 74,
+      "key": "3",
+      "tick": 2532,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4683
+    },
+    {
+      "i": 75,
+      "key": "2",
+      "tick": 2543,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4705
+    },
+    {
+      "i": 76,
+      "key": "1",
+      "tick": 2555,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4726
+    },
+    {
+      "i": 77,
+      "key": "3",
+      "tick": 2567,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4742
+    },
+    {
+      "i": 78,
+      "key": "2",
+      "tick": 2581,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4768
+    },
+    {
+      "i": 79,
+      "key": "1",
+      "tick": 2593,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4789
+    },
+    {
+      "i": 80,
+      "key": "3",
+      "tick": 2602,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4799
+    },
+    {
+      "i": 81,
+      "key": "2",
+      "tick": 2614,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4823
+    },
+    {
+      "i": 82,
+      "key": "1",
+      "tick": 2624,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4841
+    },
+    {
+      "i": 83,
+      "key": "3",
+      "tick": 2632,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4850
+    },
+    {
+      "i": 84,
+      "key": "2",
+      "tick": 2642,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4870
+    },
+    {
+      "i": 85,
+      "key": "1",
+      "tick": 2651,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4886
+    },
+    {
+      "i": 86,
+      "key": "3",
+      "tick": 2659,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4895
+    },
+    {
+      "i": 87,
+      "key": "2",
+      "tick": 2670,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4917
+    },
+    {
+      "i": 88,
+      "key": "1",
+      "tick": 2680,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4935
+    },
+    {
+      "i": 89,
+      "key": "3",
+      "tick": 2688,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4944
+    },
+    {
+      "i": 90,
+      "key": "2",
+      "tick": 2699,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 4964
+    },
+    {
+      "i": 91,
+      "key": "1",
+      "tick": 2722,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5006
+    },
+    {
+      "i": 92,
+      "key": "3",
+      "tick": 2731,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5017
+    },
+    {
+      "i": 93,
+      "key": "2",
+      "tick": 2744,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5041
+    },
+    {
+      "i": 94,
+      "key": "1",
+      "tick": 2752,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5056
+    },
+    {
+      "i": 95,
+      "key": "3",
+      "tick": 2761,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5066
+    },
+    {
+      "i": 96,
+      "key": "2",
+      "tick": 2771,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5086
+    },
+    {
+      "i": 97,
+      "key": "1",
+      "tick": 2781,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5106
+    },
+    {
+      "i": 98,
+      "key": "3",
+      "tick": 2791,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5118
+    },
+    {
+      "i": 99,
+      "key": "2",
+      "tick": 2799,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5134
+    },
+    {
+      "i": 100,
+      "key": "1",
+      "tick": 2810,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5152
+    },
+    {
+      "i": 101,
+      "key": "3",
+      "tick": 2821,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5164
+    },
+    {
+      "i": 102,
+      "key": "2",
+      "tick": 2832,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5186
+    },
+    {
+      "i": 103,
+      "key": "1",
+      "tick": 2846,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5213
+    },
+    {
+      "i": 104,
+      "key": "3",
+      "tick": 2855,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5224
+    },
+    {
+      "i": 105,
+      "key": "2",
+      "tick": 2864,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5242
+    },
+    {
+      "i": 106,
+      "key": "1",
+      "tick": 2873,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5259
+    },
+    {
+      "i": 107,
+      "key": "3",
+      "tick": 2881,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5267
+    },
+    {
+      "i": 108,
+      "key": "2",
+      "tick": 2890,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5285
+    },
+    {
+      "i": 109,
+      "key": "1",
+      "tick": 2898,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5300
+    },
+    {
+      "i": 110,
+      "key": "3",
+      "tick": 2905,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5307
+    },
+    {
+      "i": 111,
+      "key": "2",
+      "tick": 2916,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5329
+    },
+    {
+      "i": 112,
+      "key": "1",
+      "tick": 2924,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5343
+    },
+    {
+      "i": 113,
+      "key": "3",
+      "tick": 2931,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5350
+    },
+    {
+      "i": 114,
+      "key": "2",
+      "tick": 2942,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5372
+    },
+    {
+      "i": 115,
+      "key": "1",
+      "tick": 2951,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5388
+    },
+    {
+      "i": 116,
+      "key": "3",
+      "tick": 2962,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5402
+    },
+    {
+      "i": 117,
+      "key": "2",
+      "tick": 2972,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5422
+    },
+    {
+      "i": 118,
+      "key": "1",
+      "tick": 2984,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5443
+    },
+    {
+      "i": 119,
+      "key": "3",
+      "tick": 2992,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5451
+    },
+    {
+      "i": 120,
+      "key": "2",
+      "tick": 3002,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5471
+    },
+    {
+      "i": 121,
+      "key": "1",
+      "tick": 3014,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5493
+    },
+    {
+      "i": 122,
+      "key": "3",
+      "tick": 3022,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5501
+    },
+    {
+      "i": 123,
+      "key": "2",
+      "tick": 3030,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5517
+    },
+    {
+      "i": 124,
+      "key": "1",
+      "tick": 3039,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5533
+    },
+    {
+      "i": 125,
+      "key": "3",
+      "tick": 3047,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5542
+    },
+    {
+      "i": 126,
+      "key": "2",
+      "tick": 3056,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5560
+    },
+    {
+      "i": 127,
+      "key": "1",
+      "tick": 3065,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5576
+    },
+    {
+      "i": 128,
+      "key": "3",
+      "tick": 3075,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5588
+    },
+    {
+      "i": 129,
+      "key": "2",
+      "tick": 3084,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5606
+    },
+    {
+      "i": 130,
+      "key": "1",
+      "tick": 3094,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5624
+    },
+    {
+      "i": 131,
+      "key": "3",
+      "tick": 3106,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5637
+    },
+    {
+      "i": 132,
+      "key": "2",
+      "tick": 3113,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5651
+    },
+    {
+      "i": 133,
+      "key": "1",
+      "tick": 3123,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5669
+    },
+    {
+      "i": 134,
+      "key": "3",
+      "tick": 3132,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5680
+    },
+    {
+      "i": 135,
+      "key": "2",
+      "tick": 3139,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5694
+    },
+    {
+      "i": 136,
+      "key": "1",
+      "tick": 3149,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5712
+    },
+    {
+      "i": 137,
+      "key": "3",
+      "tick": 3158,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5723
+    },
+    {
+      "i": 138,
+      "key": "2",
+      "tick": 3167,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5741
+    },
+    {
+      "i": 139,
+      "key": "1",
+      "tick": 3176,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5757
+    },
+    {
+      "i": 140,
+      "key": "3",
+      "tick": 3186,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5768
+    },
+    {
+      "i": 141,
+      "key": "2",
+      "tick": 3198,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5792
+    },
+    {
+      "i": 142,
+      "key": "1",
+      "tick": 3206,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5808
+    },
+    {
+      "i": 143,
+      "key": "3",
+      "tick": 3213,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5815
+    },
+    {
+      "i": 144,
+      "key": "2",
+      "tick": 3220,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5829
+    },
+    {
+      "i": 145,
+      "key": "1",
+      "tick": 3228,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5845
+    },
+    {
+      "i": 146,
+      "key": "3",
+      "tick": 3236,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5853
+    },
+    {
+      "i": 147,
+      "key": "2",
+      "tick": 3246,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5873
+    },
+    {
+      "i": 148,
+      "key": "1",
+      "tick": 3256,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5891
+    },
+    {
+      "i": 149,
+      "key": "3",
+      "tick": 3265,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5901
+    },
+    {
+      "i": 150,
+      "key": "2",
+      "tick": 3274,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5919
+    },
+    {
+      "i": 151,
+      "key": "1",
+      "tick": 3290,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5949
+    },
+    {
+      "i": 152,
+      "key": "3",
+      "tick": 3297,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5957
+    },
+    {
+      "i": 153,
+      "key": "2",
+      "tick": 3305,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5973
+    },
+    {
+      "i": 154,
+      "key": "1",
+      "tick": 3313,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5987
+    },
+    {
+      "i": 155,
+      "key": "3",
+      "tick": 3320,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 5994
+    },
+    {
+      "i": 156,
+      "key": "2",
+      "tick": 3327,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6008
+    },
+    {
+      "i": 157,
+      "key": "1",
+      "tick": 3334,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6022
+    },
+    {
+      "i": 158,
+      "key": "3",
+      "tick": 3343,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6033
+    },
+    {
+      "i": 159,
+      "key": "2",
+      "tick": 3352,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6051
+    },
+    {
+      "i": 160,
+      "key": "1",
+      "tick": 3361,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6067
+    },
+    {
+      "i": 161,
+      "key": "3",
+      "tick": 3372,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6078
+    },
+    {
+      "i": 162,
+      "key": "2",
+      "tick": 3383,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6100
+    },
+    {
+      "i": 163,
+      "key": "1",
+      "tick": 3392,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6117
+    },
+    {
+      "i": 164,
+      "key": "3",
+      "tick": 3399,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6124
+    },
+    {
+      "i": 165,
+      "key": "2",
+      "tick": 3408,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6142
+    },
+    {
+      "i": 166,
+      "key": "1",
+      "tick": 3417,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6158
+    },
+    {
+      "i": 167,
+      "key": "3",
+      "tick": 3424,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6166
+    },
+    {
+      "i": 168,
+      "key": "2",
+      "tick": 3436,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6188
+    },
+    {
+      "i": 169,
+      "key": "1",
+      "tick": 3448,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6208
+    },
+    {
+      "i": 170,
+      "key": "3",
+      "tick": 3457,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6218
+    },
+    {
+      "i": 171,
+      "key": "2",
+      "tick": 3470,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6244
+    },
+    {
+      "i": 172,
+      "key": "1",
+      "tick": 3479,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6260
+    },
+    {
+      "i": 173,
+      "key": "3",
+      "tick": 3487,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6269
+    },
+    {
+      "i": 174,
+      "key": "2",
+      "tick": 3494,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6283
+    },
+    {
+      "i": 175,
+      "key": "1",
+      "tick": 3503,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6299
+    },
+    {
+      "i": 176,
+      "key": "3",
+      "tick": 3510,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6306
+    },
+    {
+      "i": 177,
+      "key": "2",
+      "tick": 3519,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6324
+    },
+    {
+      "i": 178,
+      "key": "1",
+      "tick": 3528,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6340
+    },
+    {
+      "i": 179,
+      "key": "3",
+      "tick": 3536,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6349
+    },
+    {
+      "i": 180,
+      "key": "2",
+      "tick": 3545,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6367
+    },
+    {
+      "i": 181,
+      "key": "1",
+      "tick": 3561,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6397
+    },
+    {
+      "i": 182,
+      "key": "3",
+      "tick": 3568,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6404
+    },
+    {
+      "i": 183,
+      "key": "2",
+      "tick": 3576,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6420
+    },
+    {
+      "i": 184,
+      "key": "1",
+      "tick": 3584,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6436
+    },
+    {
+      "i": 185,
+      "key": "3",
+      "tick": 3592,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6445
+    },
+    {
+      "i": 186,
+      "key": "2",
+      "tick": 3601,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6463
+    },
+    {
+      "i": 187,
+      "key": "1",
+      "tick": 3608,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6477
+    },
+    {
+      "i": 188,
+      "key": "3",
+      "tick": 3615,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6484
+    },
+    {
+      "i": 189,
+      "key": "2",
+      "tick": 3622,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6498
+    },
+    {
+      "i": 190,
+      "key": "1",
+      "tick": 3629,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6512
+    },
+    {
+      "i": 191,
+      "key": "3",
+      "tick": 3638,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6522
+    },
+    {
+      "i": 192,
+      "key": "2",
+      "tick": 3645,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6536
+    },
+    {
+      "i": 193,
+      "key": "1",
+      "tick": 3654,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6552
+    },
+    {
+      "i": 194,
+      "key": "3",
+      "tick": 3661,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6559
+    },
+    {
+      "i": 195,
+      "key": "2",
+      "tick": 3669,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6575
+    },
+    {
+      "i": 196,
+      "key": "1",
+      "tick": 3677,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6591
+    },
+    {
+      "i": 197,
+      "key": "3",
+      "tick": 3685,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6600
+    },
+    {
+      "i": 198,
+      "key": "2",
+      "tick": 3692,
+      "mode": "walk",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6614
+    },
+    {
+      "i": 199,
+      "key": "1",
+      "tick": 3702,
+      "mode": "map",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6632
+    },
+    {
+      "i": 200,
+      "key": "3",
+      "tick": 3709,
+      "mode": "inspect",
+      "progress": 1,
+      "target": "F-07",
+      "frame": 6639
+    }
+  ],
+  "environment": {
+    "online": false,
+    "visibility": "visible",
+    "protocol": "file:",
+    "hash": "#test",
+    "buffer": [
+      1366,
+      768
+    ],
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "reduced": false
+  },
+  "summary": {
+    "min": 39,
+    "max": 74,
+    "last": 3711,
+    "nonFinite": 0,
+    "contextLost": 0,
+    "hidden": 0
+  },
+  "counts": {
+    "contexts": 1,
+    "destroyed": 0,
+    "started": 0,
+    "closed": 0,
+    "nodes": 44,
+    "removed": 0
+  }
+}

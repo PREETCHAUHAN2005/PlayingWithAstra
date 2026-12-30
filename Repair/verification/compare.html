@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Last Ferry · Frame review</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #0b1b25;
+      color: #ffefd4;
+      font:
+        15px/1.5 system-ui,
+        sans-serif;
+      margin: auto;
+      max-width: 1500px;
+      padding: clamp(14px, 3vw, 42px);
+    }
+    header,
+    nav,
+    footer,
+    .labels {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    header {
+      border-bottom: 1px solid #334650;
+      padding-bottom: 17px;
+    }
+    h1 {
+      font: normal clamp(26px, 3vw, 42px) Georgia;
+      margin: 0;
+    }
+    small {
+      font-weight: 600;
+      color: #ffcc7c;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    a {
+      color: #ffcc7c;
+      text-underline-offset: 4px;
+    }
+    nav {
+      justify-content: flex-start;
+      margin: 19px 0;
+      gap: 7px;
+    }
+    button {
+      cursor: pointer;
+      background: #152f3d;
+      border: 1px solid #34505e;
+      color: #ffefd4;
+      border-radius: 7px;
+      padding: 9px 14px;
+      font: inherit;
+    }
+    button[aria-pressed='true'] {
+      background: #ffcc7c;
+      color: #10232f;
+      border-color: transparent;
+    }
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 3px;
+    }
+    figure {
+      margin: 0;
+      position: relative;
+      line-height: 0;
+      isolation: isolate;
+      --cut: 50%;
+      overflow: hidden;
+      border-radius: 9px;
+    }
+    img {
+      display: block;
+      width: 100%;
+    }
+    #new {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 0 0 var(--cut));
+    }
+    figure:after {
+      content: '';
+      position: absolute;
+      left: var(--cut);
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      box-shadow: 0 0 7px #000;
+      background: #ffda92;
+      pointer-events: none;
+    }
+    input {
+      display: block;
+      width: 100%;
+      accent-color: #ffcc7c;
+      margin: 10px 0;
+      cursor: ew-resize;
+    }
+    .labels {
+      color: #a5bbc8;
+      font-size: 13px;
+    }
+    footer {
+      color: #b6cad4;
+      align-items: baseline;
+    }
+    p {
+      max-width: 85ch;
+      margin: 12px 0;
+    }
+    details {
+      border-top: 1px solid #334650;
+      margin-top: 14px;
+      padding-top: 14px;
+    }
+    summary {
+      cursor: pointer;
+    }
+    .photos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+      gap: 12px;
+      margin: 12px 0;
+    }
+    .photos img {
+      border-radius: 7px;
+    }
+  </style>
+  <header>
+    <div>
+      <small>Pier 03 · Frame review</small>
+      <h1>The Last Ferry</h1>
+    </div>
+    <a href="../dist/index.html">Open the harbour ↗</a>
+  </header>
+  <nav aria-label="Select a captured moment"></nav>
+  <div class="labels">
+    <a id="before">Original ↗</a><span id="tick"></span><a id="after">Repair ↗</a>
+  </div>
+  <figure><img id="old" alt="First candidate" /><img id="new" alt="Repair candidate" /></figure>
+  <input
+    type="range"
+    min="0"
+    max="100"
+    value="50"
+    aria-label="Reveal original on the left and repair on the right"
+  />
+  <footer>
+    <p id="caption" aria-live="polite"></p>
+    <span>Slide to compare · Open either image for full size</span>
+  </footer>
+  <details>
+    <summary>Third-person Walk · New in this build</summary>
+    <p>
+      Press V or tap the FPP / TPP button in Walk. The same character can reach the switch and call F-07
+      in either view.
+    </p>
+    <div class="photos">
+      <img loading="lazy" alt="Behind the walker" src="after/third-person.jpg" /><img
+        loading="lazy"
+        alt="Walking towards the ferry"
+        src="after/stride.jpg"
+      /><img loading="lazy" alt="Within reach of the call box" src="after/switch.jpg" />
+    </div>
+  </details>
+  <p class="labels">
+    Offline WebGL captures · Seed 731 · Matched simulation ticks · Controlled replay for visual
+    comparison only
+  </p>
+  <script>
+    const shots = [
+      [
+        'street',
+        'Street',
+        0,
+        'The warm ferry cabins catch the eye first. The walking hint points to the amber bell above the call box at right.',
+      ],
+      [
+        'chart',
+        'Map',
+        235,
+        'The awning is quieter at chart scale. Look for the cream F-07 tag and amber call box.',
+      ],
+      [
+        'approach',
+        'Approach',
+        365,
+        'The F-07 marker clears the wheelhouse, the label identifies Pier 03 and the blue player dot has more room.',
+      ],
+      ['descent', 'Descent', 400, 'The view turns toward the moving ferry as the chart fades.'],
+      ['inbound', 'Wake', 540, 'The pale wake trails the ferry as it passes the amber signal.'],
+      [
+        'close',
+        'Inspection',
+        622,
+        'The roof ribs and vents catch the light. The bridge trim no longer shimmers where two surfaces overlapped.',
+      ],
+      [
+        'berth',
+        'At the pier',
+        659,
+        'Four ticks before docking. The cream hull, dark waterline and amber signal read against the darker water.',
+      ],
+      ['arrival', 'Arrival', 667, 'The wake settles and green light spills onto the planks.'],
+      [
+        'wide-703',
+        'Interruption',
+        703,
+        'After 3 → 1 → 2 → 3 the camera follows the ferry through the arc. The original loses it below the controls.',
+      ],
+      ['narrow-703', 'Resize', 703, 'The same interruption with a resize to 1024 × 768 after tick 694.'],
+    ];
+    const $ = (s) => document.querySelector(s);
+    const cut = () => $('figure').style.setProperty('--cut', $('input').value + '%');
+    $('input').oninput = cut;
+    for (const [key, name, tick, description] of shots) {
+      const button = document.createElement('button');
+      button.textContent = name;
+      button.onclick = () => {
+        for (const item of document.querySelectorAll('nav button'))
+          item.setAttribute('aria-pressed', String(item === button));
+        $('#old').src = $('#before').href = 'before/' + key + '.jpg';
+        $('#new').src = $('#after').href = 'after/' + key + '.jpg';
+        $('#caption').textContent = description;
+        $('#tick').textContent =
+          'Tick ' + tick + ' · ' + (key.startsWith('narrow') ? '1024' : '1366') + ' × 768';
+      };
+      $('nav').append(button);
+    }
+    $('nav button').click();
+  </script>
+</html>

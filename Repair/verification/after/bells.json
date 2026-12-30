@@ -1,0 +1,940 @@
+{
+  "log": {
+    "requests": [],
+    "errors": [],
+    "warnings": [],
+    "version": "159.0.4402.78"
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "before": {
+        "tick": 650,
+        "service": "Cruising",
+        "contextTime": 5.941333333333334,
+        "bells": 0,
+        "attacks": 0,
+        "rms": 0.021768758333192462,
+        "db392": -60.89643096923828,
+        "db784": -66.07679748535156,
+        "db932": -68.07269287109375,
+        "maxPartialGain": 0
+      },
+      "afterRequest": {
+        "tick": 1121,
+        "service": "Called",
+        "contextTime": 13.810666666666666,
+        "bells": 0,
+        "attacks": 0,
+        "rms": 0.02763958102780739,
+        "db392": -59.017555236816406,
+        "db784": -66.81179809570312,
+        "db932": -64.1630630493164,
+        "maxPartialGain": 0
+      },
+      "approach": {
+        "tick": 2365,
+        "service": "Called",
+        "contextTime": 34.57066666666667,
+        "bells": 0,
+        "attacks": 0,
+        "rms": 0.018976652953242395,
+        "db392": -64.76019287109375,
+        "db784": -64.87610626220703,
+        "db932": -78.03153228759766,
+        "maxPartialGain": 0
+      },
+      "dock": {
+        "tick": 2432,
+        "service": "Docked",
+        "contextTime": 35.672,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.07735741648474462,
+        "db392": -36.587989807128906,
+        "db784": -38.0637092590332,
+        "db932": -45.82695007324219,
+        "maxPartialGain": 0.22684365510940552
+      },
+      "at130": {
+        "tick": 2563,
+        "service": "Docked",
+        "contextTime": 37.84,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.026636421229498955,
+        "db392": -56.82683563232422,
+        "db784": -61.987308502197266,
+        "db932": -61.984107971191406,
+        "maxPartialGain": 0.0006514099077321589
+      },
+      "at290": {
+        "tick": 2765,
+        "service": "Departing",
+        "contextTime": 41.192,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.024092196622995235,
+        "db392": -61.79652404785156,
+        "db784": -64.72801971435547,
+        "db932": -69.46176147460938,
+        "maxPartialGain": 0
+      },
+      "at930": {
+        "tick": 2834,
+        "service": "Departing",
+        "contextTime": 42.33866666666667,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.022759765738274283,
+        "db392": -75.15558624267578,
+        "db784": -77.16989135742188,
+        "db932": -66.82002258300781,
+        "maxPartialGain": 0
+      },
+      "at2180": {
+        "tick": 2942,
+        "service": "Departing",
+        "contextTime": 44.152,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.01928365358516212,
+        "db392": -61.850318908691406,
+        "db784": -73.15133666992188,
+        "db932": -70.84191131591797,
+        "maxPartialGain": 0
+      },
+      "departure": {
+        "tick": 2987,
+        "service": "Departing",
+        "contextTime": 44.90133333333333,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.01762207333704883,
+        "db392": -76.65272521972656,
+        "db784": -69.06612396240234,
+        "db932": -70.38835144042969,
+        "maxPartialGain": 0
+      },
+      "clear": {
+        "tick": 3206,
+        "service": "Cruising",
+        "contextTime": 48.552,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.03034744934250033,
+        "db392": -63.761932373046875,
+        "db784": -62.95833969116211,
+        "db932": -60.316871643066406,
+        "maxPartialGain": 0
+      }
+    },
+    {
+      "cycle": 2,
+      "before": {
+        "tick": 3289,
+        "service": "Cruising",
+        "contextTime": 49.94133333333333,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.000013584413216057465,
+        "db392": -130.41220092773438,
+        "db784": -131.30259704589844,
+        "db932": -135.91615295410156,
+        "maxPartialGain": 0
+      },
+      "afterRequest": {
+        "tick": 3361,
+        "service": "Called",
+        "contextTime": 51.13066666666667,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0,
+        "db392": null,
+        "db784": null,
+        "db932": null,
+        "maxPartialGain": 0
+      },
+      "approach": {
+        "tick": 4473,
+        "service": "Called",
+        "contextTime": 69.656,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0,
+        "db392": null,
+        "db784": null,
+        "db932": null,
+        "maxPartialGain": 0
+      },
+      "dock": {
+        "tick": 4539,
+        "service": "Docked",
+        "contextTime": 70.76,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0,
+        "db392": null,
+        "db784": null,
+        "db932": null,
+        "maxPartialGain": 0
+      },
+      "at130": {
+        "tick": 4549,
+        "service": "Docked",
+        "contextTime": 70.91733333333333,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0,
+        "db392": null,
+        "db784": null,
+        "db932": null,
+        "maxPartialGain": 0
+      },
+      "at290": {
+        "tick": 4565,
+        "service": "Docked",
+        "contextTime": 71.18133333333333,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.023787877753421092,
+        "db392": -61.218570709228516,
+        "db784": -60.566009521484375,
+        "db932": -67.54326629638672,
+        "maxPartialGain": 0
+      },
+      "at930": {
+        "tick": 4615,
+        "service": "Docked",
+        "contextTime": 72.02133333333333,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.018148734935068633,
+        "db392": -66.43387603759766,
+        "db784": -64.2955551147461,
+        "db932": -73.33194732666016,
+        "maxPartialGain": 0
+      },
+      "at2180": {
+        "tick": 4715,
+        "service": "Docked",
+        "contextTime": 73.68,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.01956491546074099,
+        "db392": -61.0611686706543,
+        "db784": -61.0333251953125,
+        "db932": -69.26197052001953,
+        "maxPartialGain": 0
+      },
+      "departure": {
+        "tick": 4782,
+        "service": "Departing",
+        "contextTime": 74.8,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.02187101706016923,
+        "db392": -56.305179595947266,
+        "db784": -63.33049011230469,
+        "db932": -64.09062194824219,
+        "maxPartialGain": 0
+      },
+      "clear": {
+        "tick": 5213,
+        "service": "Cruising",
+        "contextTime": 82.392,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.019340758648828206,
+        "db392": -64.00987243652344,
+        "db784": -73.37456512451172,
+        "db932": -70.41384887695312,
+        "maxPartialGain": 0
+      }
+    },
+    {
+      "cycle": 3,
+      "before": {
+        "tick": 5226,
+        "service": "Cruising",
+        "contextTime": 82.6,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.018684277937596337,
+        "db392": -64.32118225097656,
+        "db784": -62.114871978759766,
+        "db932": -70.43378448486328,
+        "maxPartialGain": 0
+      },
+      "afterRequest": {
+        "tick": 5251,
+        "service": "Called",
+        "contextTime": 83.02133333333333,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.01977126712462911,
+        "db392": -59.989742279052734,
+        "db784": -61.59119415283203,
+        "db932": -71.29683685302734,
+        "maxPartialGain": 0
+      },
+      "approach": {
+        "tick": 6463,
+        "service": "Called",
+        "contextTime": 103.26133333333334,
+        "bells": 1,
+        "attacks": 7,
+        "rms": 0.03179015781804403,
+        "db392": -62.34284973144531,
+        "db784": -62.578765869140625,
+        "db932": -60.41857147216797,
+        "maxPartialGain": 0
+      },
+      "dock": {
+        "tick": 6537,
+        "service": "Docked",
+        "contextTime": 104.49066666666667,
+        "bells": 2,
+        "attacks": 14,
+        "rms": 0.06322067773280908,
+        "db392": -37.912193298339844,
+        "db784": -40.197593688964844,
+        "db932": -47.874481201171875,
+        "maxPartialGain": 0.1879330575466156
+      },
+      "at130": {
+        "tick": 6555,
+        "service": "Docked",
+        "contextTime": 104.76266666666666,
+        "bells": 2,
+        "attacks": 14,
+        "rms": 0.03592874008710064,
+        "db392": -44.29554748535156,
+        "db784": -48.539825439453125,
+        "db932": -56.162750244140625,
+        "maxPartialGain": 0.08859509229660034
+      },
+      "at290": {
+        "tick": 6575,
+        "service": "Docked",
+        "contextTime": 105.10133333333333,
+        "bells": 2,
+        "attacks": 14,
+        "rms": 0.02489527665521731,
+        "db392": -50.77464294433594,
+        "db784": -55.281715393066406,
+        "db932": -62.30458068847656,
+        "maxPartialGain": 0.0358814001083374
+      },
+      "at930": {
+        "tick": 6616,
+        "service": "Docked",
+        "contextTime": 105.792,
+        "bells": 2,
+        "attacks": 14,
+        "rms": 0.020788749622730588,
+        "db392": -56.779483795166016,
+        "db784": -67.30455017089844,
+        "db932": -69.82463836669922,
+        "maxPartialGain": 0.005514751188457012
+      },
+      "at2180": {
+        "tick": 6699,
+        "service": "Docked",
+        "contextTime": 107.21066666666667,
+        "bells": 2,
+        "attacks": 14,
+        "rms": 0.019476279762724966,
+        "db392": -69.07049560546875,
+        "db784": -61.05919647216797,
+        "db932": -63.1980094909668,
+        "maxPartialGain": 0.00011772655125241727
+      },
+      "departure": {
+        "tick": 6800,
+        "service": "Departing",
+        "contextTime": 108.86133333333333,
+        "bells": 2,
+        "attacks": 14,
+        "rms": 0.016945689201263884,
+        "db392": -70.17459106445312,
+        "db784": -71.94939422607422,
+        "db932": -71.50867462158203,
+        "maxPartialGain": 0
+      },
+      "clear": {
+        "tick": 7218,
+        "service": "Cruising",
+        "contextTime": 115.84,
+        "bells": 2,
+        "attacks": 14,
+        "rms": 0.022143815331350482,
+        "db392": -58.70326614379883,
+        "db784": -68.05760192871094,
+        "db932": -70.69973754882812,
+        "maxPartialGain": 0
+      }
+    }
+  ],
+  "environment": {
+    "online": false,
+    "visibility": "visible",
+    "protocol": "file:",
+    "hash": "#test",
+    "buffer": [
+      1024,
+      768
+    ],
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "reduced": false
+  },
+  "setup": {
+    "sampleRate": 48000,
+    "appNodes": 43,
+    "fft": 4096
+  },
+  "reach": {
+    "tick": 625,
+    "seed": 731,
+    "player": {
+      "x": 3.249202942892173,
+      "z": 1.8460621127381565,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "ship": {
+      "x": 3.308333333328733,
+      "z": -10.4,
+      "heading": 0,
+      "speed": 0.86
+    },
+    "state": "Cruising",
+    "arrivals": 0,
+    "eventId": 0,
+    "gust": 0.5171582375043227,
+    "sweep": 1.1542973007507946,
+    "mode": "walk",
+    "thirdPerson": false,
+    "walker": false,
+    "target": "F-07",
+    "progress": 1,
+    "camera": [
+      0.9944925627484974,
+      0,
+      -0.10480716882888248,
+      0,
+      -0.008793452562281092,
+      0.9964740739761475,
+      -0.08343916997078862,
+      0,
+      0.10443762650482243,
+      0.0839012508451408,
+      0.9909860555409747,
+      0,
+      3.249202942892173,
+      2.6399999999999997,
+      1.8460621127381565,
+      1
+    ],
+    "fov": 61.38264105068478,
+    "near": true,
+    "sounds": {
+      "enabled": true,
+      "state": "running",
+      "nodes": 43,
+      "bells": 0
+    },
+    "memory": {
+      "geometries": 42,
+      "textures": 7
+    },
+    "programs": 26,
+    "calls": 54,
+    "triangles": 131172,
+    "benchmark": {
+      "active": false,
+      "completed": 0,
+      "elapsed": 0
+    },
+    "background": 0,
+    "dropped": 0.5833333333333334
+  },
+  "attacks": [
+    {
+      "partial": 0,
+      "at": 35.589333333333336,
+      "tick": 2428,
+      "event": 2
+    },
+    {
+      "partial": 1,
+      "at": 35.589333333333336,
+      "tick": 2428,
+      "event": 2
+    },
+    {
+      "partial": 2,
+      "at": 35.589333333333336,
+      "tick": 2428,
+      "event": 2
+    },
+    {
+      "partial": 3,
+      "at": 35.589333333333336,
+      "tick": 2428,
+      "event": 2
+    },
+    {
+      "partial": 4,
+      "at": 35.589333333333336,
+      "tick": 2428,
+      "event": 2
+    },
+    {
+      "partial": 5,
+      "at": 35.589333333333336,
+      "tick": 2428,
+      "event": 2
+    },
+    {
+      "partial": 6,
+      "at": 35.589333333333336,
+      "tick": 2428,
+      "event": 2
+    },
+    {
+      "partial": 0,
+      "at": 104.32799999999999,
+      "tick": 6528,
+      "event": 10
+    },
+    {
+      "partial": 1,
+      "at": 104.32799999999999,
+      "tick": 6528,
+      "event": 10
+    },
+    {
+      "partial": 2,
+      "at": 104.32799999999999,
+      "tick": 6528,
+      "event": 10
+    },
+    {
+      "partial": 3,
+      "at": 104.32799999999999,
+      "tick": 6528,
+      "event": 10
+    },
+    {
+      "partial": 4,
+      "at": 104.32799999999999,
+      "tick": 6528,
+      "event": 10
+    },
+    {
+      "partial": 5,
+      "at": 104.32799999999999,
+      "tick": 6528,
+      "event": 10
+    },
+    {
+      "partial": 6,
+      "at": 104.32799999999999,
+      "tick": 6528,
+      "event": 10
+    }
+  ],
+  "inputs": [
+    {
+      "ms": 19853,
+      "type": "click",
+      "key": "action",
+      "trusted": true,
+      "tick": 973,
+      "eventIdBefore": 0,
+      "service": "Cruising"
+    },
+    {
+      "ms": 19876.899999976158,
+      "type": "keydown",
+      "key": "KeyE",
+      "repeat": false,
+      "trusted": true,
+      "tick": 973,
+      "eventIdBefore": 1,
+      "service": "Called"
+    },
+    {
+      "ms": 20148.799999952316,
+      "type": "keydown",
+      "key": "KeyE",
+      "repeat": true,
+      "trusted": true,
+      "tick": 984,
+      "eventIdBefore": 1,
+      "service": "Called"
+    },
+    {
+      "ms": 20844.200000047684,
+      "type": "keydown",
+      "key": "KeyE",
+      "repeat": true,
+      "trusted": true,
+      "tick": 1033,
+      "eventIdBefore": 1,
+      "service": "Called"
+    },
+    {
+      "ms": 21985.799999952316,
+      "type": "keyup",
+      "key": "KeyE",
+      "repeat": false,
+      "trusted": true,
+      "tick": 1101,
+      "eventIdBefore": 1,
+      "service": "Called"
+    },
+    {
+      "ms": 59324.10000002384,
+      "type": "keydown",
+      "key": "KeyE",
+      "repeat": false,
+      "trusted": true,
+      "tick": 3341,
+      "eventIdBefore": 4,
+      "service": "Cruising"
+    },
+    {
+      "ms": 59349,
+      "type": "keyup",
+      "key": "KeyE",
+      "repeat": false,
+      "trusted": true,
+      "tick": 3343,
+      "eventIdBefore": 5,
+      "service": "Called"
+    },
+    {
+      "ms": 91238.70000004768,
+      "type": "keydown",
+      "key": "KeyE",
+      "repeat": false,
+      "trusted": true,
+      "tick": 5233,
+      "eventIdBefore": 8,
+      "service": "Cruising"
+    },
+    {
+      "ms": 91357.60000002384,
+      "type": "keyup",
+      "key": "KeyE",
+      "repeat": false,
+      "trusted": true,
+      "tick": 5240,
+      "eventIdBefore": 9,
+      "service": "Called"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "type": "Called",
+      "tick": 973,
+      "readAt": 974,
+      "atAudioTime": 11.370666666666667,
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 0
+      },
+      "ship": {
+        "x": 8.905618313165803,
+        "z": -10.4,
+        "heading": 0,
+        "speed": 1.3909600897175738
+      }
+    },
+    {
+      "id": 2,
+      "type": "Docked",
+      "tick": 2428,
+      "readAt": 2428,
+      "atAudioTime": 35.58133333333333,
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      }
+    },
+    {
+      "id": 3,
+      "type": "Departing",
+      "tick": 2668,
+      "readAt": 2670,
+      "atAudioTime": 39.6,
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "ship": {
+        "x": 7.600012413372326,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0.0011148904582070258
+      }
+    },
+    {
+      "id": 4,
+      "type": "Cruising",
+      "tick": 3100,
+      "readAt": 3100,
+      "atAudioTime": 46.792,
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "ship": {
+        "x": 22.5,
+        "z": -10.399999999999999,
+        "heading": 0,
+        "speed": 2.8
+      }
+    },
+    {
+      "id": 5,
+      "type": "Called",
+      "tick": 3341,
+      "readAt": 3343,
+      "atAudioTime": 50.832,
+      "sounds": {
+        "enabled": false,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "ship": {
+        "x": 31.33245795995278,
+        "z": -16.401759530039882,
+        "heading": 1.1936855141177574,
+        "speed": 2.801112655304371
+      }
+    },
+    {
+      "id": 6,
+      "type": "Docked",
+      "tick": 4539,
+      "readAt": 4539,
+      "atAudioTime": 70.74133333333333,
+      "sounds": {
+        "enabled": false,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      }
+    },
+    {
+      "id": 7,
+      "type": "Departing",
+      "tick": 4779,
+      "readAt": 4779,
+      "atAudioTime": 74.752,
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      }
+    },
+    {
+      "id": 8,
+      "type": "Cruising",
+      "tick": 5211,
+      "readAt": 5211,
+      "atAudioTime": 82.352,
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "ship": {
+        "x": 22.5,
+        "z": -10.399999999999999,
+        "heading": 0,
+        "speed": 2.8
+      }
+    },
+    {
+      "id": 9,
+      "type": "Called",
+      "tick": 5233,
+      "readAt": 5234,
+      "atAudioTime": 82.74133333333333,
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 1
+      },
+      "ship": {
+        "x": 23.571052809463744,
+        "z": -10.460569621034336,
+        "heading": 0.11298261950923616,
+        "speed": 2.800279121360778
+      }
+    },
+    {
+      "id": 10,
+      "type": "Docked",
+      "tick": 6528,
+      "readAt": 6528,
+      "atAudioTime": 104.352,
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 2
+      },
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      }
+    },
+    {
+      "id": 11,
+      "type": "Departing",
+      "tick": 6768,
+      "readAt": 6768,
+      "atAudioTime": 108.32,
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 2
+      },
+      "ship": {
+        "x": 7.599999999999994,
+        "z": -7.18,
+        "heading": 0,
+        "speed": 0
+      }
+    },
+    {
+      "id": 12,
+      "type": "Cruising",
+      "tick": 7200,
+      "readAt": 7200,
+      "atAudioTime": 115.53066666666666,
+      "sounds": {
+        "enabled": true,
+        "state": "running",
+        "nodes": 43,
+        "bells": 2
+      },
+      "ship": {
+        "x": 22.5,
+        "z": -10.399999999999999,
+        "heading": 0,
+        "speed": 2.8
+      }
+    }
+  ],
+  "final": {
+    "tick": 7345,
+    "seed": 731,
+    "player": {
+      "x": 3.249202942892173,
+      "z": 1.8460621127381565,
+      "yaw": 0.105,
+      "pitch": -0.084
+    },
+    "ship": {
+      "x": 28.708835879198595,
+      "z": -12.709703968182103,
+      "heading": 0.7122807017546028,
+      "speed": 2.8
+    },
+    "state": "Cruising",
+    "arrivals": 3,
+    "eventId": 12,
+    "lastEvent": {
+      "id": 12,
+      "type": "Cruising",
+      "tick": 7200
+    },
+    "gust": 0.5047509894598691,
+    "sweep": 5.723886615063215,
+    "mode": "walk",
+    "thirdPerson": false,
+    "walker": false,
+    "target": "F-07",
+    "progress": 1,
+    "camera": [
+      0.9944925627484974,
+      0,
+      -0.10480716882888248,
+      0,
+      -0.008793452562281092,
+      0.9964740739761475,
+      -0.08343916997078862,
+      0,
+      0.10443762650482243,
+      0.0839012508451408,
+      0.9909860555409747,
+      0,
+      3.249202942892173,
+      2.6399999999999997,
+      1.8460621127381565,
+      1
+    ],
+    "fov": 61.38264105068478,
+    "near": true,
+    "sounds": {
+      "enabled": true,
+      "state": "running",
+      "nodes": 43,
+      "bells": 2
+    },
+    "memory": {
+      "geometries": 42,
+      "textures": 7
+    },
+    "programs": 26,
+    "calls": 48,
+    "triangles": 105476,
+    "benchmark": {
+      "active": false,
+      "completed": 0,
+      "elapsed": 0
+    },
+    "background": 0,
+    "dropped": 1
+  }
+}
